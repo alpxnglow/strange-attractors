@@ -166,7 +166,7 @@ const episodes = [
   },
   {
     number: "19",
-    title: "19",
+    title: "the prince of the desert",
     date: "2026",
     audio: "audio/episode-19.mp3",
     artwork: "assets/cover.jpg",
@@ -175,7 +175,7 @@ const episodes = [
 
   {
     number: "20",
-    title: "20",
+    title: "why privacy is impossible",
     date: "2026",
     audio: "audio/episode-20.mp3",
     artwork: "assets/cover.jpg",
@@ -184,7 +184,7 @@ const episodes = [
 
   {
     number: "21",
-    title: "why is everyone so obsessed with claude code?",
+    title: "why is everyone obsessed with claude code?",
     date: "2026",
     audio: "audio/episode-21.mp3",
     artwork: "assets/cover.jpg",
@@ -201,7 +201,7 @@ const episodes = [
 
   {
     number: "23",
-    title: "23",
+    title: "the most alien place on earth",
     date: "2026",
     audio: "audio/episode-23.mp3",
     artwork: "assets/cover.jpg",
@@ -210,7 +210,7 @@ const episodes = [
 
   {
     number: "24",
-    title: "24",
+    title: "how media pacifies the people",
     date: "2026",
     audio: "audio/episode-24.mp3",
     artwork: "assets/cover.jpg",
