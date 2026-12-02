@@ -1,0 +1,259 @@
+[A door opens, footsteps enter the room, a chair is pulled across the floor, and a glass is placed on a table. A computerized voice subsequently identifies each of the sounds: “Door. Footsteps. Chair. Glass.”]
+
+Now, imagine that every time you looked at something, a little rectangle appeared around it, accompanied by a description of what it was and a percentage representing how confident you were in that description.
+
+You look at your desk.
+
+Laptop. Ninety-eight percent.
+
+Coffee mug. Ninety-six percent.
+
+An unidentified object that could conceivably be either a stapler or a particularly ugly computer mouse. Forty-three percent.
+
+This would presumably be an extraordinarily irritating way of experiencing the world. But interestingly enough, it's becoming a rather desirable aesthetic.
+
+I've recently noticed a growing number of digital artists incorporating the visual language of computer vision into their work. Rectangles surrounding people's bodies, networks of points tracing the movement of their hands, coordinates updating in real time, little numerical indicators superimposed over otherwise ordinary environments.
+
+These are things that a programmer might ordinarily include in a piece of software to verify that it's functioning properly.
+
+But increasingly, they're becoming the things we're actually interested in looking at.
+
+I'm Sanjaya, and today I'll be talking about the aestheticization of machine perception, and what our apparent fascination with the inner workings of technology might reveal about our relationship with it.
+
+I'd like to begin with something that has absolutely nothing to do with artificial intelligence.
+
+In 1998, Apple released the original iMac.
+
+One of its defining characteristics was its translucent plastic exterior. Rather than encasing the computer in an opaque beige box, Apple allowed users to glimpse some of the components responsible for its operation.
+
+And throughout the late nineties and early two-thousands, similar design choices appeared in all sorts of consumer electronics. Game Boys, telephones, computer mice, even television sets.
+
+Now, what's interesting about owning a transparent Game Boy is that you're not necessarily gaining any particularly useful information about how your Game Boy works.
+
+I mean, unless you've got a fairly extensive understanding of electrical engineering, looking at its circuit board probably isn't going to provide you with much insight into how it manages to run Pokémon.
+
+But it does change the way you perceive the object.
+
+The circuitry, which would otherwise have been hidden away as an unfortunate consequence of the object's construction, has become something worth looking at in its own right.
+
+Fast-forward a couple of decades, and we've seen a resurgence of this design philosophy.
+
+In 2022, a technology company called Nothing released a smartphone with a transparent glass back, allowing users to see various components and an arrangement of lights that could communicate information about incoming calls, notifications, and charging.
+
+And I think it's a genuinely beautiful piece of industrial design.
+
+But there's something rather amusing about the construction of the phone.
+
+When the repair specialists at iFixit took it apart, they discovered that many of the things visible through its transparent exterior were actually decorative covers concealing the functional components underneath them.
+
+Furthermore, the elaborate arrangement of these components made certain repairs considerably more laborious.
+
+So, despite being able to see into the phone, you're not necessarily any better equipped to understand it, and you might actually have a harder time accessing the components that make it work.
+
+It's a rather peculiar form of transparency.
+
+And I think this distinction between being able to see something and being able to understand it becomes considerably more interesting when we move from hardware to software.
+
+In 2011, a British artist named James Bridle began collecting examples of a visual phenomenon he referred to as the New Aesthetic.
+
+Bridle was interested in the ways that the characteristics of digital technology were beginning to manifest themselves in the physical world.
+
+Pixelation, satellite imagery, distorted three-dimensional reconstructions of buildings, and the peculiar visual artifacts produced by digital imaging systems.
+
+These weren't necessarily things anybody had deliberately designed to be aesthetically pleasing. They were often incidental consequences of the limitations and internal processes of computers.
+
+But by encountering them repeatedly, we'd begun to develop an aesthetic vocabulary around them.
+
+And I think the recent fascination with computer vision represents a particularly interesting continuation of this phenomenon.
+
+Consider the little rectangles you've probably seen surrounding objects in demonstrations of self-driving cars.
+
+They're called bounding boxes, and their purpose is relatively straightforward. They communicate where an object detection system believes a particular object exists within an image.
+
+Now, ordinarily, when you're designing a piece of software, you want to eliminate as much of this extraneous information as possible.
+
+When I'm editing a photograph, I don't particularly want to know the numerical values of every pixel. I want to make the photograph a little brighter.
+
+A substantial part of interface design involves determining how much of the underlying complexity of a system can be concealed without compromising somebody's ability to use it.
+
+But when a digital artist incorporates bounding boxes into a music video, they're doing precisely the opposite.
+
+They're deliberately introducing information that serves virtually no functional purpose for the person watching the video.
+
+And in doing so, they're allowing us to inhabit something resembling the perspective of the machine.
+
+Except, there's a slight problem with that characterization.
+
+Computers don't actually see bounding boxes.
+
+A bounding box is a visualization we've constructed to communicate some aspect of a computational process to another human being.
+
+Much of the actual computation taking place involves enormous arrays of numbers being transformed through mathematical operations. The computer doesn't need to draw a little green rectangle around your face to recognize that you're there.
+
+The rectangle is for us.
+
+And I think this is a particularly important distinction. What we're interpreting as the perspective of a machine is, in fact, a human designer's interpretation of the perspective of a machine.
+
+To illustrate what I mean, I'd like to try a little experiment.
+
+Imagine I've developed a piece of software that tracks the movement of my hand and converts its position into sound.
+
+When I move my hand upward, the pitch increases. When I move it from left to right, the sound moves from one ear to the other.
+
+[Using hand-tracking software, map the vertical position of a fingertip to the frequency of a synthesizer and its horizontal position to stereo panning. Slowly move your hand around, then briefly obscure it or move it outside the camera's field of view, allowing the sound to cut out.]
+
+What's interesting about interacting with a computer in this way is that you develop a surprisingly intimate awareness of what it's capable of perceiving.
+
+I can hear it lose track of my hand. I can hear it recover. I can begin to develop an intuition for the kinds of movements it's capable of following.
+
+And because the feedback is instantaneous, the interaction feels remarkably natural.
+
+But there are an enormous number of things about the software that this experience doesn't communicate to me.
+
+I don't necessarily know how it learned to recognize my hand, what kinds of hands it was trained to recognize, or how it would perform under circumstances substantially different from the ones in which I'm currently using it.
+
+I've been afforded a window into one aspect of its operation, and the responsiveness of that window might encourage me to develop confidence in the system as a whole.
+
+This becomes particularly problematic when the information being communicated appears more precise than it actually is.
+
+Suppose an object detection system identifies something with ninety-seven percent confidence.
+
+What does that mean?
+
+Presumably, if the system makes a hundred predictions with ninety-seven percent confidence, I'd expect approximately ninety-seven of them to be correct.
+
+But in 2017, researchers examining the calibration of neural networks found that many modern models exhibited considerable discrepancies between their reported confidence and the actual likelihood of their predictions being correct.
+
+In other words, a machine could be extremely confident about something it was frequently wrong about.
+
+And unless somebody had taken the trouble to evaluate and calibrate its predictions, displaying those percentages could actually encourage a rather misleading interpretation of its capabilities.
+
+I find it interesting that something can acquire an appearance of scientific credibility simply by being expressed numerically.
+
+Imagine I describe a painting as being relatively beautiful.
+
+Now imagine I describe that same painting as being eighty-seven point four percent beautiful.
+
+The second assessment sounds considerably more sophisticated, despite being an essentially meaningless statement.
+
+What have I measured? Relative to what? How did I arrive at that number?
+
+The precision with which I've expressed my assessment has very little to do with the quality of the assessment itself.
+
+But there's an even more fundamental question we can ask about the information being presented by computer vision systems.
+
+Who decided what the computer was supposed to recognize in the first place?
+
+In 2019, a researcher named Kate Crawford and an artist named Trevor Paglen collaborated on a project called ImageNet Roulette.
+
+ImageNet is an enormous collection of labeled images that has played an important role in the development of computer vision.
+
+Crawford and Paglen developed a website that allowed people to upload photographs of themselves and be classified by a model trained on ImageNet's categories relating to people.
+
+The website would return your photograph with a rectangle surrounding your face and a label describing what the computer thought you were.
+
+Now, if you've used image recognition software before, you might expect to receive a description of something visually apparent.
+
+Perhaps you're wearing glasses. Perhaps you've got a beard.
+
+But ImageNet Roulette frequently returned descriptions that were considerably more strange, offensive, or seemingly arbitrary. It attempted to classify people according to characteristics that couldn't reasonably be inferred from a photograph of their face.
+
+And that's precisely what made the project interesting.
+
+Crawford and Paglen were drawing attention to the assumptions embedded within the very process of organizing information for machine learning.
+
+Before an image recognition system can learn to distinguish between certain categories of things, somebody needs to decide that those categories exist, what they mean, and which images belong to them.
+
+And those decisions are frequently much more subjective than the mathematical processes that follow them.
+
+Take something as seemingly straightforward as teaching a computer to identify a chair.
+
+What exactly constitutes a chair?
+
+Is a tree stump that somebody is sitting on a chair? What about a beanbag? What about a rock that somebody has deliberately positioned beside a fire?
+
+These aren't necessarily questions that admit particularly satisfying answers.
+
+Nevertheless, if we're developing a system to classify objects into discrete categories, we have to make decisions about some of them.
+
+And when we start applying that same process to human beings, the implications become considerably more consequential.
+
+In 2018, Joy Buolamwini and Timnit Gebru published a study evaluating three commercial systems that attempted to classify people's gender from photographs.
+
+They found substantial differences in the systems' performance across different groups of people. In the most extreme case, the error rate for darker-skinned women approached thirty- five percent, whereas the highest error rate observed for lighter-skinned men was less than one percent.
+
+These weren't differences that would necessarily have been apparent to somebody casually experimenting with one of the systems.
+
+A person for whom the technology worked particularly well might have walked away from the experience with a completely different impression of its capabilities than somebody for whom it didn't.
+
+And so, interestingly enough, some of the most important information about how a computer perceives the world isn't visible in the individual predictions it makes.
+
+It's visible in the relationships between thousands of those predictions, and in the circumstances under which they fail.
+
+Now, I want to introduce another example that I find particularly fascinating, because it demonstrates how easily the aesthetic appeal of machine perception can become intertwined with the process of developing it.
+
+In 2016, Google released a little online game called Quick, Draw!
+
+The premise was that you were given twenty seconds to draw an object, and a neural network attempted to guess what you were drawing before you finished.
+
+[Audio from a round of Quick, Draw! using the sound of a pencil rapidly scratching across paper, accompanied by a computerized voice making increasingly accurate guesses: “I see a line. A circle. A wheel. Oh, I know! It's a bicycle.”]
+
+Part of what made the game entertaining was that it gave people an opportunity to witness the process through which a computer appeared to develop an understanding of something they were doing.
+
+It felt surprisingly conversational.
+
+But the game was simultaneously accomplishing something else.
+
+It was generating an enormous collection of labeled drawings that could be used for machine- learning research.
+
+In 2017, Google publicly released fifty million of them.
+
+Now, Google was quite explicit about the research component of the project. I'm not suggesting that people were being covertly exploited by some elaborate conspiracy involving doodles of bicycles.
+
+But I find the arrangement fascinating nonetheless.
+
+A process that might otherwise have required somebody to spend hours manually producing and categorizing training examples had become a form of entertainment.
+
+The machine's attempts to understand us were sufficiently amusing that millions of people were willing to participate in teaching it.
+
+And I wonder how much of our relationship with artificial intelligence will eventually come to resemble that interaction.
+
+Because there's an interesting ambiguity to the experience of being recognized by a machine.
+
+On the one hand, being able to see a computer tracking my body makes me considerably more conscious of the fact that it's tracking me.
+
+On the other hand, if the resulting interaction is sufficiently entertaining, it might actually make me more enthusiastic about being tracked.
+
+The same technology that makes surveillance possible can also produce some extraordinarily compelling forms of artistic expression.
+
+And sometimes, the difference between those applications has relatively little to do with the technology itself. It has more to do with who controls it, what information is retained, and what happens to that information afterward.
+
+None of which is necessarily apparent from the little rectangle surrounding my face.
+
+I don't think we should become any less enthusiastic about incorporating these technologies into art. In fact, I think that experimenting with them can be a wonderful way of developing an intuition for things that would otherwise remain extraordinarily abstract.
+
+But I do want to reconsider what we're asking for when we ask for greater technological transparency.
+
+Perhaps there are several different things we're conflating.
+
+There's the ability to observe what a machine is doing.
+
+There's the ability to understand why it's doing it.
+
+And then there's the ability to determine whether it should be doing it at all, and to intervene if we decide that it shouldn't.
+
+I suspect that the first of those things is considerably easier to turn into an attractive design feature than the other two.
+
+And as the technologies we interact with become increasingly complicated, I wonder whether the appearance of understanding will itself become something that companies can sell us.
+
+Not unlike a transparent smartphone that allows me to admire its internal components without necessarily granting me any greater access to them.
+
+What's particularly ironic about this aesthetic is that it seems to have emerged, at least in part, from a desire to see past the illusion of technological magic.
+
+For decades, designers attempted to make the complexity of technology disappear behind increasingly seamless interfaces.
+
+Now, we're fascinated by interfaces that appear to reveal that complexity.
+
+But perhaps, in doing so, we've simply developed a different aesthetic vocabulary for concealing it.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

@@ -1,0 +1,281 @@
+[An audience applauding. Initially, the claps are completely irregular, but they gradually converge into a single, synchronized rhythm. Allow this to play for a few seconds.]
+
+Hear that?
+
+Somewhere in that audience are hundreds of people, none of whom have been told when to clap, how quickly to clap, or whose rhythm to follow. And yet, within a matter of seconds, they've managed to arrive at a collective rhythm.
+
+Who's conducting them?
+
+Well, nobody, actually.
+
+Now, what if I told you that this phenomenon shares some rather interesting characteristics with the formation of traffic jams, the growth of fungi, and even the reason some musicians become extraordinarily famous while others remain virtually unheard of?
+
+I'm Sanjaya, and today I'll be talking about emergence, or how incredibly complex patterns can arise from the interactions of relatively simple things.
+
+And I'd like to begin with something slightly less pleasant than a round of applause.
+
+[Highway ambience. The steady sound of moving cars gradually deteriorates into intermittent braking, idling engines, and impatient honking.]
+
+I'm sure you've had the experience of being stuck in traffic for an extraordinarily long time, only to arrive at what appears to be the source of the traffic jam and discover absolutely nothing.
+
+No accident. No construction. Not even a particularly inconvenient traffic light.
+
+Where did the traffic jam come from?
+
+In 2008, a group of Japanese researchers led by physicist Yuki Sugiyama published the results of a rather amusing experiment.
+
+They placed 22 cars on a circular track with a circumference of 230 meters. There were no intersections, no opportunities to change lanes, and no obstructions whatsoever. The drivers were simply instructed to travel at roughly 30 kilometers per hour while maintaining a safe distance from one another.
+
+For the first little while, everything went reasonably well.
+
+But within minutes, the researchers had managed to produce a traffic jam on a road that quite literally led nowhere.
+
+Here's what happened.
+
+Suppose one driver momentarily slows down. The driver behind them notices this and applies their brakes, perhaps slightly more than necessary. The driver behind them does the same, and so on.
+
+By the time this disturbance has propagated through several cars, somebody has been forced to come to a complete stop.
+
+And as more cars approach the stationary vehicles, the location of the traffic jam gradually moves backward along the road, despite every individual car traveling forward.
+
+I find this particularly fascinating because the traffic jam has developed a direction of motion of its own, independent of the objects that constitute it.
+
+Think about a stadium wave. Nobody actually runs around the perimeter of the stadium. Each individual simply stands up and sits back down. Nevertheless, something travels around the stadium.
+
+In this case, that something is a traffic jam.
+
+And what's particularly frustrating about these phantom traffic jams is that virtually everybody involved is doing something perfectly reasonable. They're attempting to avoid hitting the car in front of them.
+
+The problem arises not necessarily from the behavior of any individual driver, but from the way that behavior interacts with the behavior of everyone else.
+
+Now, interestingly enough, we can observe a somewhat similar mechanism producing an almost opposite result in nature.
+
+If you've ever witnessed a murmuration of starlings, you'll probably understand why scientists are so fascinated by them.
+
+Thousands of birds congregate into an enormous, continuously transforming mass. The flock stretches, contracts, splits into separate groups, and folds back into itself. A change in direction at one end can ripple through the entire flock in a remarkably short amount of time.
+
+And somehow, the vast majority of these birds manage to avoid flying directly into one another.
+
+How?
+
+Well, in 1986, a computer programmer named Craig Reynolds approached this problem from the perspective of computer animation. He wanted to simulate the movement of a flock of birds without having to manually animate every single bird.
+
+Rather than programming the movement of the flock itself, Reynolds developed a set of instructions for an individual simulated bird, which he called a boid.
+
+The model was based on three fundamental behaviors.
+
+First, separation: if you're getting too close to another bird, move away from it.
+
+Second, alignment: try to fly in roughly the same direction as the birds immediately surrounding you.
+
+And third, cohesion: if you're drifting away from your neighbors, move back toward them.
+
+That's pretty much it.
+
+By creating a large number of these boids and allowing them to interact, Reynolds was able to produce remarkably convincing simulations of flocking behavior.
+
+There was no central object instructing the birds to turn. There was no predetermined shape that the flock was attempting to assume. The shape was simply a consequence of these instructions being executed repeatedly.
+
+Now, real birds are obviously a little more complicated than computer simulations. But in 2008, researchers studying actual starling murmurations in Rome discovered something particularly interesting about how they coordinate.
+
+Using multiple cameras, the researchers reconstructed the three-dimensional positions of thousands of birds and examined the relationships between their movements.
+
+They found evidence suggesting that individual starlings primarily respond to approximately six or seven neighboring birds.
+
+And more interestingly, it wasn't necessarily the physical distance between the birds that mattered. A starling appeared to maintain interactions with roughly the same number of neighbors even as the density of the flock changed.
+
+So, even in a flock consisting of several thousand birds, each individual might only need to concern itself with a handful of them.
+
+Information can then propagate throughout the flock through a succession of these local interactions.
+
+What's fascinating about this is that, from the perspective of any individual starling, the movements of the flock as a whole may be largely imperceptible.
+
+The intricate shapes that we're admiring from the ground aren't necessarily being conceived of by any of the things responsible for producing them.
+
+Okay, so let's make things a little more complicated.
+
+Instead of coordinating movement, what if we wanted a group of organisms to collectively solve a mathematical problem?
+
+Let's say we've got an ant colony, a source of food, and two paths connecting them. One path is twice as long as the other.
+
+How might an ant colony determine which path is shorter?
+
+An interesting series of experiments conducted in the late 1980s explored precisely this question using Argentine ants.
+
+Many species of ants leave behind chemical substances called pheromones as they travel. Other ants can detect these chemicals and are generally more inclined to follow paths along which greater quantities of these pheromones have accumulated.
+
+Initially, when the ants encounter the two paths, there's no particularly compelling reason for them to favor either one.
+
+But the ants traveling along the shorter path return sooner.
+
+Because they're completing their journeys more quickly, pheromones begin accumulating more rapidly along that path. Other ants become increasingly likely to follow it, depositing additional pheromones and making it even more attractive to subsequent ants.
+
+Eventually, much of the colony converges on the shorter route.
+
+This is what's known as a positive feedback loop. An initial advantage produces consequences that amplify that very advantage.
+
+Meanwhile, pheromones gradually dissipate, allowing unused paths to become less attractive over time.
+
+The colony has effectively solved a problem that none of the individual ants necessarily needed to understand.
+
+There's even a class of computational algorithms inspired by this behavior, called ant colony optimization, which can be used to find good solutions to complicated routing and scheduling problems.
+
+In other words, mathematicians and computer scientists have found it worthwhile to imitate the behavior of an organism whose brain is considerably smaller than a grain of rice.
+
+But before we get too impressed with ants, I want to introduce you to something called an ant mill.
+
+Occasionally, groups of army ants can become trapped in a circular trail. Each ant continues following the pheromones deposited by the ants ahead of it, while simultaneously reinforcing the trail for the ants behind it.
+
+They can continue marching in circles until they become exhausted, sometimes fatally.
+
+The very mechanism that ordinarily enables these ants to navigate their environment has produced a situation from which they struggle to escape.
+
+And I think this illustrates a fairly important characteristic of positive feedback.
+
+It doesn't inherently distinguish between something worth reinforcing and something that isn't.
+
+Now, so far, everything we've discussed has involved organisms or objects that are independently mobile. Cars, birds, ants.
+
+But beneath our feet exists another kind of system that accomplishes similarly impressive things without any of its constituent parts being able to walk around.
+
+When you encounter a mushroom in the woods, what you're seeing is often only a small part of a much larger organism.
+
+Extending through the surrounding soil or wood is a network of microscopic filaments called hyphae. As these filaments grow, branch, and sometimes fuse with one another, they form a structure known as a mycelium.
+
+And the architecture of some of these networks is surprisingly sophisticated.
+
+In 2007, a group of researchers led by Daniel Bebber examined the growth of a wood-decaying fungus called Phanerochaete velutina.
+
+They introduced blocks of wood into trays of soil and observed how the fungal network developed as it encountered new sources of nutrients.
+
+Initially, the fungus spread outward through numerous fine branches. Over time, however, certain connections developed into thicker bundles, while other connections diminished.
+
+When the fungus encountered another block of wood, it developed particularly substantial pathways connecting the two resources.
+
+What's interesting about these networks is that they balance two somewhat contradictory objectives.
+
+Ideally, you'd like to transport nutrients between different locations as efficiently as possible without dedicating an excessive amount of energy and material to constructing the network.
+
+But you'd also like the network to remain functional if part of it gets damaged.
+
+Imagine designing a subway system. The cheapest way of connecting several stations might be to give each station only one possible connection to the rest of the network.
+
+Unfortunately, if something goes wrong along one of those connections, you might completely isolate an entire neighborhood.
+
+Additional connections provide alternative routes, but they also cost money.
+
+How do you determine how much redundancy is worthwhile, and where to put it?
+
+The fungi examined by Bebber and his colleagues developed networks that exhibited both efficient transport and resilience to damage, while becoming relatively less costly to construct as they grew.
+
+And there's another experiment that takes this comparison with transportation infrastructure quite literally.
+
+In 2010, a group of researchers in Japan placed small pieces of food in positions corresponding to Tokyo and several of the surrounding cities.
+
+They then introduced an organism called Physarum polycephalum, a species of slime mold. Despite its appearance and rather unfortunate name, it isn't actually a fungus.
+
+It has no brain or nervous system. Nevertheless, as it moves and grows, it develops a network of interconnected tubes through which material flows.
+
+Over time, the slime mold developed a transportation network that was comparable to the existing Tokyo railway system in several measures of efficiency, construction cost, and resistance to disruption.
+
+It didn't reproduce the railway system exactly. But it had arrived at a rather effective solution to a problem that human engineers had devoted considerable time and resources to solving.
+
+Instead of planning the network before constructing it, the organism was effectively discovering its architecture through the process of construction itself.
+
+And I think there's something quite profound about that distinction.
+
+We're accustomed to thinking of complex structures as manifestations of equally complex plans. Before we construct a building, we develop a blueprint. Before we organize a project, we establish a hierarchy and distribute responsibilities.
+
+But an ant colony doesn't necessarily need an equivalent of Google Maps to discover an efficient route. A fungus doesn't need a blueprint of the forest floor.
+
+Sometimes, a system can solve a problem simply by continuously responding to the consequences of its own behavior.
+
+Which brings me to a rather interesting question.
+
+What happens when the individual components of an emergent system are human beings?
+
+[A brief montage of notification sounds, followed by an original musical phrase that gradually becomes more prominent as the other sounds disappear.]
+
+In 2006, three researchers, Matthew Salganik, Peter Dodds, and Duncan Watts, conducted an experiment involving more than 14,000 people.
+
+They created a website where participants could listen to and download songs by relatively unknown musicians.
+
+Some participants could only see the names of the artists and their songs, and had to make their decisions independently.
+
+Others could also see how many times each song had previously been downloaded.
+
+But here's the really cool part.
+
+The researchers divided the participants who could see the download counts into eight separate groups. Each group had access to the same collection of songs, but could only see the download counts generated by members of its own group.
+
+They had essentially created eight parallel versions of the same music industry.
+
+Every group began with identical songs and no established history of popularity. The question was whether the same musicians would become successful in each of these parallel universes.
+
+They didn't.
+
+While the quality of a song still appeared to play a role in its success, a song that became extraordinarily popular in one group could perform relatively poorly in another.
+
+Furthermore, making the popularity of the songs more apparent to participants tended to increase both the disparity between successful and unsuccessful songs and the unpredictability of which songs would ultimately succeed.
+
+Does this remind you of anything?
+
+When an ant follows a trail, it deposits additional pheromones, increasing the likelihood of another ant following that same trail.
+
+When I download a song, I increase its download count, potentially increasing the likelihood of somebody else listening to it.
+
+The more people do something, the more visible or attractive that thing can become to everyone else.
+
+And the interesting consequence is that something as seemingly insignificant as the preferences of the first handful of listeners can influence the eventual distribution of popularity across an entire population.
+
+I wonder how many cultural phenomena that we now regard as having been inevitable were actually contingent upon similarly insignificant events.
+
+If we were to somehow reset the history of popular music and allow it to unfold again, would the Beatles still become the Beatles? Or would a different group of musicians, whose names we currently have no reason to know, come to define an entire era of music?
+
+Obviously, the experiment doesn't give us a definitive answer to that question. But it does make the apparent inevitability of cultural history a little more questionable.
+
+There's one final aspect of emergence that I want to explore, and to do that, I want to return to the traffic jam we discussed earlier.
+
+In 2018, researchers conducted another series of experiments on a circular track with more than 20 vehicles.
+
+This time, however, one of the cars was equipped with an automated system designed to regulate its speed differently from the other drivers.
+
+Instead of closely reproducing every acceleration and deceleration of the car ahead of it, the automated vehicle could maintain a smoother speed, allowing gaps to open and close more gradually.
+
+And remarkably, controlling the speed of that one vehicle was sufficient to substantially dampen the stop-and-go waves traveling throughout the entire group of cars.
+
+The researchers had altered the collective behavior of the system without needing to directly control the overwhelming majority of its constituents.
+
+Now, I think that's a particularly interesting way of thinking about problems like congestion, resource consumption, or even the spread of misinformation.
+
+We often attempt to change the behavior of a population by persuading each individual within it to behave differently.
+
+But perhaps, in certain circumstances, it would be more productive to change the conditions under which these individuals interact.
+
+Instead of attempting to make every driver better at driving, can we make their collective behavior less susceptible to the amplification of disturbances?
+
+Instead of attempting to make everybody on the internet more discerning, can we change the mechanisms by which information acquires visibility?
+
+The latter problem, of course, is considerably more complicated than regulating the speed of a car. But I find the change in perspective rather compelling.
+
+[Return to the audience applause from the opening. The clapping synchronizes, holds briefly, and gradually dissolves back into irregular applause.]
+
+In 2000, researchers studying synchronized applause discovered that people tended to halve the frequency at which they were clapping in order to synchronize with one another.
+
+Eventually, however, as members of the audience attempted to express their enthusiasm by clapping more rapidly, the synchronization began to deteriorate.
+
+The audience could transition repeatedly between order and disorder over the course of a single round of applause.
+
+And I find it amusing that, throughout this entire process, virtually nobody in that audience is consciously contemplating the mathematical relationships between their own behavior and that of the people around them.
+
+They're just clapping.
+
+I think one of the more humbling implications of studying emergent systems is that it becomes increasingly difficult to regard ourselves exclusively as observers of the patterns around us.
+
+The traffic jam I'm complaining about might, in part, be a consequence of the way I'm driving. The music industry I'm criticizing might, in part, be a consequence of the music I'm listening to. And the cultural norms I find myself constrained by might, in part, be sustained by my own attempts to accommodate them.
+
+We spend much of our lives attempting to understand and navigate systems that we are simultaneously participating in the creation of.
+
+And like a starling somewhere in the middle of an enormous flock, I wonder how much of the shape we're collectively producing is even visible to us.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

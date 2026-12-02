@@ -1,0 +1,311 @@
+[SFX: A phone notification, followed by a voice reading a text message: “Hey, how'd your math test go?” A second person responds with a long, exhausted sigh. Repeat the exact same sigh three times, with identical timing.]
+
+Now, if this conversation had taken place over text, there's a pretty good chance that instead of describing my experience taking the math test, I would've sent something like a three-second clip of a cartoon character collapsing onto the floor.
+
+And interestingly enough, the person receiving that clip might have developed a more accurate understanding of how the test went than if I'd actually taken the trouble to describe it.
+
+What's particularly bizarre about this form of communication is that I've effectively enlisted the services of an animator, a voice actor, and an entire television production company to express an emotion on my behalf, potentially decades after they finished working on the cartoon.
+
+And the technology that enables me to do this was originally developed in 1987 to make it a little easier for computers to download pictures of things like weather maps.
+
+I'm Sanjaya, and today I'll be talking about the history of the GIF, and how an extraordinarily outdated piece of technology managed to become a component of human language.
+
+And before anybody takes issue with my pronunciation of the word, yes, I'm aware that its creator would disagree with me.
+
+Okay, so let's begin in 1987.
+
+At the time, one of the largest commercial online services in the United States was a company called CompuServe.
+
+Subscribers could access news articles, participate in discussion forums, exchange messages, and download files through their computers.
+
+But transmitting images presented a fairly substantial technical challenge.
+
+For one thing, different computers had different capabilities when it came to displaying graphics. And perhaps more importantly, internet connections were extraordinarily slow by modern standards.
+
+[SFX: A dial-up modem establishing a connection.]
+
+Imagine attempting to send somebody a photograph consisting of a million pixels. If you were to describe the color of each individual pixel using three bytes of information, you'd need to transmit roughly three megabytes of data.
+
+Over a connection running at twelve hundred bits per second, which wouldn't have been particularly unusual in the 1980s, that could take more than five hours.
+
+And after five hours, you'd better hope it was a pretty interesting photograph.
+
+So, a team at CompuServe, including a computer scientist named Steve Wilhite, developed a new format for representing and transmitting images more efficiently.
+
+They called it the Graphics Interchange Format, or GIF.
+
+One of the clever things about the format was the way it represented color.
+
+Rather than storing the precise combination of red, green, and blue associated with every individual pixel, a GIF could construct a relatively small palette of up to 256 colors.
+
+Each pixel could then be represented by a number referring to one of the colors in that palette.
+
+It's a bit like painting by numbers. Rather than writing out an elaborate description of a particular shade of blue every time you encounter it, you simply refer to it as color number seventeen.
+
+The format also employed a compression algorithm called Lempel-Ziv-Welch, or LZW.
+
+The underlying idea is that if particular sequences of information appear repeatedly within a file, you can develop a shorthand for representing them.
+
+Imagine I'm writing a book in which the phrase “an extraordinarily inconvenient situation” appears several hundred times. Instead of writing out those four words every single time, I could replace them with a little symbol and provide a dictionary explaining what that symbol means.
+
+LZW does something roughly analogous with recurring sequences of data.
+
+And importantly, the compression itself doesn't require you to discard any information. You can reconstruct the original encoded data from its compressed representation.
+
+Of course, if you've already reduced a photograph containing thousands of different colors to a palette of 256, you've sacrificed some information in that earlier process.
+
+This limited palette is responsible for some of the peculiar visual characteristics we associate with old GIFs.
+
+Smooth gradients can become abrupt bands of color. Photographs can acquire a grainy appearance as different colored pixels are arranged beside one another to approximate shades that aren't actually available.
+
+And what's rather amusing is that people now deliberately reproduce some of these artifacts when attempting to make something look like it belongs on the internet in the 1990s.
+
+The technical shortcomings of the format have acquired aesthetic value.
+
+But perhaps the most consequential characteristic of the GIF was that it could contain more than one image.
+
+In the original specification, there wasn't necessarily any meaningful way of determining how long each of those images should be displayed.
+
+An updated version of the format, developed in 1989, introduced the ability to specify a delay between successive images.
+
+And in 1995, the developers of the Netscape Navigator web browser introduced a mechanism that allowed the sequence of images to repeat.
+
+And so, with a few relatively mundane technical additions to a file format, we arrived at something that would become fundamental to the culture of the early internet: the indefinitely repeating animation.
+
+Now, one of my favorite manifestations of this is something called the Hampster Dance.
+
+In 1998, a Canadian student named Deidre LaCarte created a website dedicated to her pet hamster, Hampton.
+
+The website consisted largely of rows and rows of little animated cartoon hamsters, all dancing in place, accompanied by an incredibly obnoxious piece of sped-up music that played on repeat.
+
+[AUDIO: Create a deliberately ridiculous, high-pitched, nine-second dance loop inspired by the general atmosphere of early internet animations. Allow it to repeat twice.]
+
+Imagine hundreds of cartoon hamsters dancing to that.
+
+That's the website.
+
+There wasn't really anything else to do there. You couldn't play a game, read an article, or interact with the hamsters in any particularly meaningful way.
+
+Nevertheless, by the following year, the page had become an enormous internet phenomenon, spawning imitations involving everything from dancing fish to dancing politicians.
+
+I think it's worth considering how strange this must have seemed at the time.
+
+Here was a global telecommunications network, the development of which had involved decades of extraordinarily sophisticated engineering, being used to distribute a website full of dancing rodents.
+
+And what I particularly like about the Hampster Dance is that nobody needed to develop a complicated infrastructure to make it happen.
+
+LaCarte had created the page using GeoCities, a service that allowed ordinary people to construct their own websites.
+
+Throughout GeoCities, people adorned their personal websites with rotating globes, flickering flames, little animated mailboxes, and construction workers perpetually digging holes beside signs indicating that a website was still under construction.
+
+There was something rather endearing about this period of internet design.
+
+A website dedicated to somebody's collection of model trains might look completely different from a website dedicated to somebody else's collection of model trains.
+
+People weren't necessarily designing their websites according to an established set of conventions about what an aesthetically pleasing online environment should look like.
+
+They were putting things on them that they thought were cool.
+
+But while all of this was happening, the GIF had become the subject of a rather substantial legal controversy.
+
+Remember that compression algorithm I mentioned earlier?
+
+Lempel-Ziv-Welch?
+
+Well, it was patented.
+
+The patent eventually belonged to a company called Unisys. And at the end of 1994, after the GIF had already become widely adopted, CompuServe and Unisys announced a licensing agreement concerning its use.
+
+Developers of certain kinds of software that supported the GIF format could now find themselves needing to pay licensing fees.
+
+The response from the programming community was rather extraordinary.
+
+Developers collaborated on an alternative image format that didn't rely on the patented compression algorithm. This would eventually become known as PNG, which stands for Portable Network Graphics.
+
+Among developers, the acronym also acquired a rather amusing unofficial interpretation: PNG's Not GIF.
+
+And in 1999, frustrated programmers organized a campaign called Burn All GIFs Day, encouraging people to remove GIFs from their websites and replace them with PNGs.
+
+I find it fascinating that a mathematical procedure for compressing information had become sufficiently culturally and economically consequential to inspire an organized political protest.
+
+But there was something PNG couldn't originally do.
+
+It couldn't produce animations.
+
+And so, despite the availability of alternative formats that were considerably better suited to storing many kinds of still images, the animated GIF managed to retain its little corner of the internet.
+
+By 2004, the relevant Unisys patents had expired internationally. But by then, the GIF's principal function was beginning to change.
+
+Rather than being something you used to decorate a website, it was becoming something you used to communicate with another person.
+
+And I think this is where the history of the GIF becomes particularly interesting.
+
+Consider the limitations of written language.
+
+Suppose I send you a text message that simply says:
+
+[AUDIO: Read each of the following in a distinctly different tone: genuinely enthusiastic, deeply sarcastic, reluctantly accepting, and mildly irritated.]
+
+Great.
+
+Great.
+
+Great.
+
+Great.
+
+In each of those instances, I said exactly the same word.
+
+But depending on the way I said it, I communicated something considerably different.
+
+When we speak to one another, enormous amounts of information are conveyed through things that aren't necessarily part of the words we're using.
+
+The pitch of our voice, the duration of a pause, the movements of our eyebrows, the direction in which we're looking.
+
+And much of that information disappears when we communicate through text.
+
+A GIF provides a rather unusual solution to this problem.
+
+Instead of explaining to you that I'm feeling slightly embarrassed and would like to remove myself from a conversation, I can send you a clip of Homer Simpson gradually backing into a hedge.
+
+I haven't told you anything about how I'm feeling.
+
+I've performed it for you, albeit through somebody else's body.
+
+In 2016, researchers Jackson Tolins and Patrawat Samermit published a study examining how people actually use GIFs in text conversations.
+
+They found that GIFs frequently function as substitutes for the physical gestures and emotional expressions that would ordinarily accompany face-to-face communication.
+
+And there's something particularly interesting about this.
+
+When I use a GIF of Homer Simpson disappearing into a hedge, I'm not necessarily referencing the episode of The Simpsons from which the animation was extracted.
+
+In fact, I might have absolutely no idea what happened in the original episode.
+
+The gesture has been detached from the circumstances in which it was performed and incorporated into an entirely different conversation.
+
+It's acquired a meaning that's relatively independent of its original context.
+
+And in some ways, this isn't entirely dissimilar to how words develop.
+
+Words acquire new meanings through the circumstances in which people repeatedly use them. Sometimes, their original meanings become virtually irrelevant to the people using them.
+
+Perhaps the GIF is a particularly literal manifestation of this process. We've taken a fragment of human behavior, extracted it from its surroundings, and transformed it into something resembling a unit of vocabulary.
+
+But there's another characteristic of the GIF that makes this process especially effective.
+
+The loop.
+
+Imagine watching a film in which somebody opens a door, enters a room, looks around, and realizes they've walked into the wrong place.
+
+Within the film, that expression of confusion might occupy approximately half a second. The character subsequently leaves the room, and the story progresses.
+
+But if we extract that half-second and turn it into a GIF, the expression of confusion can persist indefinitely.
+
+We've taken an event that was originally a brief component of a narrative and transformed it into a state of being.
+
+The character is now perpetually confused.
+
+And I find this particularly fascinating because, in conventional filmmaking, an individual moment acquires much of its significance from the things that happen before and after it.
+
+The GIF can eliminate both of those things.
+
+It allows us to inhabit a particular moment for an arbitrarily long period of time, without ever progressing beyond it.
+
+Now, in 2013, two entrepreneurs named Alex Chung and Jace Cooke founded a company called Giphy.
+
+They'd noticed that despite the growing popularity of reaction GIFs, finding an animation that communicated a particular sentiment was still a fairly cumbersome process.
+
+People maintained personal collections of GIFs on their computers or searched through blogs and forums to find the particular animation they wanted.
+
+Giphy attempted to organize this enormous, decentralized collection of moving images into a searchable database.
+
+Rather than knowing where a particular GIF came from, you could simply describe the feeling you wanted to communicate.
+
+And there's something rather interesting about the process of searching for a GIF.
+
+Suppose my friend tells me they've just failed their driving test.
+
+I might open a GIF keyboard and type in the word “sympathy.”
+
+The keyboard then presents me with a series of possible emotional responses, arranged according to some ranking system.
+
+In other words, I'm effectively outsourcing the process of determining how to express my sympathy to a search engine.
+
+And presumably, thousands of other people searching for the same word are being presented with a similar collection of responses.
+
+Which makes me wonder whether the commercialization of GIFs has inadvertently standardized some of the ways in which we express ourselves.
+
+There was something rather personal about the process of maintaining a collection of GIFs that you'd accumulated over several years.
+
+Perhaps you'd extracted them from obscure films you'd watched, found them on websites you enjoyed visiting, or received them from friends.
+
+Your collection reflected, to some extent, your own particular experiences of the internet.
+
+A centralized search engine provides everybody with access to a considerably larger vocabulary, but it also means that we're often drawing from the same collection of highly ranked expressions.
+
+And the economic significance of controlling that vocabulary is considerably greater than you might imagine.
+
+In 2020, Facebook, now Meta, acquired Giphy.
+
+The acquisition subsequently became the subject of an investigation by the United Kingdom's Competition and Markets Authority.
+
+Among the regulator's concerns was the possibility that Meta could restrict competing social media platforms' access to GIFs, making those platforms less appealing to their users.
+
+In 2022, the authority ordered Meta to sell the company.
+
+And the following year, Giphy was acquired by Shutterstock for 53 million dollars.
+
+Think about how far we've come.
+
+In 1999, programmers were protesting the ownership of an algorithm that allowed them to transmit little animated pictures.
+
+More than twenty years later, regulators were intervening in the ownership of a company that helped people decide which little animated pictures to send to one another.
+
+The infrastructure of online expression had itself become an enormously valuable commercial asset.
+
+But there's one final irony to the history of the GIF.
+
+There's a decent chance that the next GIF you send to somebody won't actually be a GIF.
+
+As video compression techniques have become more sophisticated, it's become possible to store short animations in formats like MP4 and WebM considerably more efficiently.
+
+In one demonstration published by Google, an animation originally occupying 3.7 megabytes as a GIF occupied approximately 550 kilobytes as an MP4 and 340 kilobytes as a WebM video.
+
+The animation was still recognizable, but it required less than a tenth of its original storage space in the smallest version.
+
+And so, many services simply deliver short videos that behave like GIFs.
+
+They begin playing automatically, they don't produce any sound, and they repeat indefinitely.
+
+We've retained the experience of the GIF while abandoning much of the technology that originally made that experience possible.
+
+And I think that's a rather extraordinary example of the relationship between technology and culture.
+
+The reason GIFs were originally silent, short, and visually simple had quite a bit to do with the technical limitations of computers several decades ago.
+
+But throughout the intervening years, we've developed ways of communicating and expressing ourselves that depend on precisely those characteristics.
+
+The limitations have become conventions.
+
+In fact, we've reached a point where we deliberately disable some of the capabilities of modern video formats in order to reproduce the behavior of an inferior one.
+
+And in some ways, I wonder whether the GIF anticipated an enormous amount of contemporary internet culture.
+
+The short, automatically playing, indefinitely repeating videos we now spend hours consuming on platforms like Instagram and TikTok bear a rather striking resemblance to the little animations that populated the early internet.
+
+Except that we now have sophisticated algorithms dedicated to determining which animations we'll encounter next.
+
+I suppose those dancing hamsters were considerably ahead of their time.
+
+But what I find most compelling about the history of the GIF is how little of it appears to have been intentional.
+
+CompuServe wanted to transmit images more efficiently. Netscape wanted to allow animations to repeat. People making personal websites wanted to decorate them. People participating in online conversations wanted to communicate something they couldn't quite articulate through words.
+
+And through the accumulation of all of these relatively ordinary decisions, we arrived at an entirely new form of expression.
+
+Nobody sat down in 1987 and decided to invent a new component of human language.
+
+They were just trying to make a picture download a little faster.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

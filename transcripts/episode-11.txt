@@ -1,0 +1,243 @@
+[AUDIO: Play the original Windows 95 startup sound. Allow the final note to dissipate completely before speaking.]
+
+In April of 2025, the Library of Congress selected 25 recordings to be added to the National Recording Registry, an archive dedicated to preserving sounds of particular cultural, historical, or aesthetic significance.
+
+Among the selections were Elton John's Goodbye Yellow Brick Road, Amy Winehouse's Back to Black, the original Broadway recording of Hamilton, and the six seconds of music you just heard.
+
+Interestingly enough, those six seconds were composed by one of the most influential experimental musicians of the twentieth century, at a point in his career when he'd more or less run out of ideas.
+
+I'm Sanjaya, and today I'll be talking about the Microsoft startup sound, and the rather peculiar intersection of music, technology, and human psychology that it occupies.
+
+To understand why Microsoft commissioned this piece of music in the first place, we need to go back to 1995.
+
+At the time, Microsoft was attempting to fundamentally change the public's perception of personal computers. Computers had already become fairly commonplace in offices, but for much of the population, they were still relatively intimidating pieces of technology.
+
+Windows 95 introduced several features intended to make computers considerably more intuitive to operate, including the taskbar and the Start menu, both of which would eventually become virtually synonymous with Windows.
+
+Microsoft accompanied the release with an enormous advertising campaign. They licensed the Rolling Stones' song Start Me Up, produced an instructional video featuring actors from Friends, and generated the sort of public excitement that you'd ordinarily associate with the release of a major Hollywood film.
+
+But one of the more subtle aspects of their marketing strategy concerned what would happen after somebody had actually purchased the product.
+
+What should a computer sound like when you turn it on?
+
+[AUDIO: A short sequence of sounds from an older computer booting up — mechanical switches, spinning fans, disk activity, and a harsh electronic beep. Contrast this with an original, soft, welcoming synthesizer chord.]
+
+The first collection of sounds provides some information about the physical processes taking place inside the computer. But the second sound, despite having very little to do with those processes, can completely change the character of the experience.
+
+And to accomplish precisely this, Microsoft commissioned a musician named Brian Eno.
+
+Eno had spent much of his career exploring the relationship between music and the environments in which people experience it.
+
+His 1978 album Music for Airports, for instance, was conceived as music that could coexist with the activities of people passing through an airport. It didn't necessarily demand their attention, and it didn't require them to listen from beginning to end.
+
+Rather than constructing music around the expectation that somebody would sit down and listen to it, Eno was interested in constructing music that people could effectively inhabit.
+
+And in some ways, Microsoft's request wasn't particularly different. They were asking Eno to develop the acoustic equivalent of an entrance to a digital environment.
+
+There was, however, one rather substantial complication.
+
+The agency working with Microsoft had sent Eno a list of characteristics they wanted the music to embody. It was supposed to be uplifting, futuristic, sentimental, emotionally compelling, and broadly appealing.
+
+And at the bottom of this extraordinarily ambitious list was another requirement.
+
+The music could only be three and a quarter seconds long.
+
+Now, I want to spend a little bit of time contemplating how ridiculous that request is.
+
+Three and a quarter seconds is roughly the amount of time it takes me to say this sentence.
+
+How exactly do you communicate all of those emotions within that period of time?
+
+You can't really establish a musical theme, develop it, introduce a contrasting section, and subsequently return to the original idea. You barely have enough time to establish the theme in the first place.
+
+So, to demonstrate the problem, I've created a little musical phrase of my own.
+
+[AUDIO: Play an original three-second sequence of notes. Repeat the same sequence with three contrasting treatments: a dry, mechanical synthesizer; a soft, reverberant piano; and a darker, slightly detuned synthesizer.]
+
+The notes in each of those recordings were identical.
+
+But the instruments I used, the way each note began and ended, and the apparent acoustic spaces in which those notes existed were considerably different.
+
+And I suspect that your emotional response to each version was somewhat different as well.
+
+What's interesting about composing something as short as a startup sound is that these relatively subtle characteristics become disproportionately important.
+
+In an ordinary piece of music, I might have several minutes to establish a particular atmosphere. If the first chord doesn't quite communicate what I want it to, I've got plenty of opportunities to clarify things subsequently.
+
+Eno didn't have that luxury.
+
+The distinction between a note fading away over half a second and a note fading away over a full second might represent a substantial portion of the entire composition.
+
+And apparently, he became completely fascinated by this problem.
+
+In a 1996 interview with the San Francisco Chronicle, Eno explained that he'd been experiencing considerable difficulty developing ideas for his own music when Microsoft approached him.
+
+Being presented with such an unusually specific problem was actually quite refreshing.
+
+He ended up composing 84 different pieces of music for Microsoft to choose from.
+
+And somewhat ironically, the one they ultimately selected was nearly twice as long as they'd originally requested.
+
+There's another amusing detail about the composition. In a 2009 BBC interview, Eno revealed that he'd produced the Windows startup sound on a Macintosh computer.
+
+So there's a good chance that one of the most recognizable advertisements for Microsoft's operating system was created using the operating system it was competing against.
+
+But what I find considerably more interesting about this story is what happened to Eno's music afterward.
+
+He explained that, after spending so much time scrutinizing these microscopic compositions, returning to the process of composing music that lasted three minutes felt like being presented with an enormous amount of creative freedom.
+
+The commission had helped him overcome the very creative block he'd been experiencing before it.
+
+And I think there's something particularly interesting about the relationship between constraints and creativity.
+
+Suppose I give you a guitar and ask you to compose a piece of music.
+
+Where do you begin?
+
+You could play virtually anything. There are thousands of possible combinations of notes, an enormous range of rhythms, and an almost limitless number of ways to structure them.
+
+Now, suppose I tell you that you're only allowed to use three notes, and that your composition can only last four seconds.
+
+Suddenly, you've got a much more tangible problem to solve.
+
+You might start experimenting with the relationship between those three notes, the spacing between them, or the different sounds you can extract from the guitar without introducing any additional notes.
+
+In restricting certain dimensions of the creative process, you've been encouraged to explore others considerably more thoroughly.
+
+And interestingly enough, Eno had already developed a system for deliberately introducing constraints into his own creative process.
+
+In 1975, he and the artist Peter Schmidt published a deck of cards called Oblique Strategies. Each card contained a short instruction or suggestion intended to disrupt the way somebody approached a creative problem.
+
+When confronted with a piece of music that wasn't developing particularly well, a musician could draw a card and use its instruction to reconsider their approach.
+
+You might suddenly be encouraged to emphasize an imperfection you'd been attempting to eliminate, or to remove an element you'd previously regarded as essential.
+
+Rather than attempting to generate a better idea within the same set of assumptions, you'd temporarily change the assumptions themselves.
+
+I find it rather amusing that, twenty years later, Microsoft inadvertently subjected Eno to something resembling his own creative technique.
+
+Now, we've primarily been discussing the Microsoft sound as a piece of music. But there's another way of understanding it that I find equally fascinating.
+
+It's a component of a user interface.
+
+In 1986, a researcher named William Gaver published a paper exploring how computers could use sounds to communicate information more intuitively.
+
+He proposed something called auditory icons.
+
+Think about the sound of somebody knocking on a door.
+
+Without seeing anything, you can probably make a reasonably accurate inference about what happened. Depending on the characteristics of the sound, you might even be able to infer what kind of material the door was made of.
+
+Human beings are remarkably good at extracting information about physical events from the sounds they produce.
+
+So why not exploit that ability when designing virtual environments?
+
+When I delete a file on my computer, for instance, there isn't actually a piece of paper being crumpled up and thrown into a garbage can.
+
+Nevertheless, a sound resembling crumpled paper can communicate something about what I've just done.
+
+And there's another category of interface sounds that don't necessarily resemble any naturally occurring physical event. Their meaning is something we acquire through repeated exposure.
+
+A short sequence of notes might eventually come to mean that I've received a message, that my computer has finished downloading something, or that somebody has invited me to join a conversation.
+
+The interesting thing is that, after hearing these sounds enough times, I no longer need to consciously interpret them.
+
+I simply know what happened.
+
+And sometimes, the emotional associations I've developed with these sounds become so strong that I experience them before I've even figured out where the sound came from.
+
+I'm sure some of you have had the extraordinarily unpleasant experience of hearing the sound you use for your morning alarm in an entirely unrelated context.
+
+There's nothing inherently distressing about the sequence of notes. In fact, somebody who'd never heard it before might find it quite pleasant.
+
+But for you, that particular combination of frequencies has become inseparable from the experience of being abruptly pulled out of sleep.
+
+Which brings me to something I find particularly fascinating about the evolution of the Windows startup sound.
+
+In 2001, Microsoft released Windows XP.
+
+[AUDIO: Play the Windows XP startup sound, followed by the Windows Vista or Windows 7 startup sound. Leave a short gap between them.]
+
+Compared to the Windows 95 sound, the Windows XP sound feels considerably more orchestral. The Vista and Windows 7 sound, on the other hand, returns to a somewhat more delicate, spacious atmosphere.
+
+But in 2012, with the release of Windows 8, Microsoft made a rather unexpected decision.
+
+They stopped playing a startup sound by default.
+
+And the reason had relatively little to do with the quality of the music.
+
+Consider where somebody might have been using a personal computer in 1995.
+
+Chances are, it was sitting on a desk in their home or office. Turning it on was a fairly deliberate activity. You pressed a physical button, waited for the computer to boot, and subsequently sat down to use it.
+
+By 2012, however, people were opening their laptops in classrooms, libraries, coffee shops, bedrooms, and meetings.
+
+And a computer loudly announcing that somebody was about to use it was becoming considerably less desirable.
+
+Former Microsoft designer Jensen Harris has described how these changing circumstances informed his decision to eliminate the startup sound.
+
+The interesting thing is that the sound hadn't necessarily become any less aesthetically pleasing.
+
+The relationship between the computer and its user had changed.
+
+In 1995, a musical introduction to the experience of using a computer might have made it feel more inviting. By 2012, people were interacting with computers so frequently that such an introduction could feel like an interruption.
+
+What had once been a somewhat ceremonial activity had become an extraordinarily mundane one.
+
+But Microsoft eventually reconsidered this decision.
+
+Some users missed the startup sound for sentimental reasons. For others, particularly people with visual impairments, it had served an important practical function by providing an audible indication that the computer was ready to use.
+
+Windows 11, released in 2021, brought the startup chime back.
+
+And I find this little history interesting because it demonstrates how much a seemingly trivial design decision can reveal about the relationship between human beings and a particular technology.
+
+There's one final thing I want to touch on, though, because I think it might help explain why these sounds have become so culturally significant.
+
+In 2007, researchers studying music-evoked autobiographical memories found that listening to familiar popular music frequently prompted people to recall experiences from their own lives.
+
+Subsequent research found that the nostalgic qualities of a piece of music were strongly associated with its familiarity and its relevance to the listener's personal history.
+
+But what's unusual about something like the Windows startup sound is that, unlike most of the music you listen to, you don't necessarily choose when to hear it.
+
+Perhaps you heard it every morning before beginning work. Perhaps you heard it whenever you got home from school and wanted to play a computer game. Perhaps it was the sound that preceded your first experience of using the internet.
+
+Over the course of several years, an extraordinarily brief piece of music could become associated with thousands of otherwise unrelated experiences.
+
+And eventually, hearing that sound might evoke not one particular memory, but the general atmosphere of an entire period of your life.
+
+I think it's interesting to consider the possibility that some of the most personally significant pieces of music we'll ever encounter are things we never consciously decided to listen to.
+
+And I wonder what sounds we're currently hearing on a daily basis that we'll feel nostalgic for twenty years from now.
+
+The sound of somebody joining a Discord call? The notification that plays when you receive a text message? The little electronic noise your headphones make when they connect to your phone?
+
+At the moment, I probably wouldn't consider any of those sounds particularly interesting pieces of music.
+
+But neither, presumably, did most people using Windows 95.
+
+Yet thirty years later, the sound they heard when they turned on their computers is being preserved by the Library of Congress.
+
+Before I go, I want to play you something.
+
+This is the same piece of music I played at the beginning of the episode, except I've slowed it down by a factor of forty.
+
+[AUDIO: Fade in a pitch-preserving, heavily time-stretched version of the Windows 95 startup sound. Let the extended textures breathe underneath the remaining narration.]
+
+What's particularly beautiful about listening to the sound this way is that you can spend several seconds appreciating musical textures that would ordinarily pass by in a fraction of a second.
+
+The individual notes swell and dissipate. The harmonies linger. And what was originally designed to accompany an activity that would last considerably longer than the music itself has become something you could quite comfortably spend several minutes listening to.
+
+We've essentially transformed the startup sound into a piece of ambient music.
+
+Which seems like a rather fitting thing to have done to a composition by Brian Eno.
+
+In his interview in 1996, Eno described the process of composing such short pieces as being like making a tiny jewel.
+
+I wonder whether some of the other sounds we encounter on a daily basis might be similarly fascinating if we afforded them a little more attention.
+
+Or, at the very least, a little more time.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.
+
+[Allow the ambient soundscape to continue briefly before fading out.]

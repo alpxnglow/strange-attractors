@@ -1,0 +1,343 @@
+[SFX: A few keystrokes, followed by a mechanical keyboard's Enter key. A soft electronic ticking sound begins, gradually building into a satisfying video game completion sound.]
+
+It's one in the morning. You opened your computer four hours ago with the intention of fixing a button on your website.
+
+The button has been fixed.
+
+You've also redesigned the website, implemented an entirely unnecessary achievement system, developed a custom animation library, and begun working on a mobile application that you had absolutely no intention of making when you sat down.
+
+And you're currently contemplating whether to go to bed or ask Claude to implement one more feature.
+
+Now, what's particularly interesting about this scenario is that, until relatively recently, spending four consecutive hours in a terminal was something most people would have considered extraordinarily unpleasant.
+
+And yet, we've somehow managed to turn it into something people have difficulty pulling themselves away from.
+
+I'm Sanjaya, and today I'll be talking about Claude Code, and how artificial intelligence might have inadvertently gamified the process of creating things.
+
+In February of 2025, Anthropic introduced Claude Code, a tool that allowed users to interact with its language models directly from their computer's terminal.
+
+Unlike a conventional chatbot, which might provide you with a piece of code and leave it up to you to figure out what to do with it, Claude Code can interact with the files on your computer, modify them, execute commands, examine the results, and make subsequent modifications.
+
+Essentially, it can participate in much of the actual process of developing software.
+
+And while this is obviously a fairly significant technological accomplishment, what I'm more interested in is the experience of using it.
+
+Because it reminds me of something that has virtually nothing to do with programming.
+
+Minecraft.
+
+Think about what makes Minecraft entertaining.
+
+You begin with a relatively empty inventory and an enormous environment in which you're capable of doing practically anything. You collect some wood, construct a few tools, build yourself a little house, and gradually begin contemplating more ambitious projects.
+
+Perhaps you construct an automated farm. Then you decide the farm would look considerably better with a little village surrounding it. And naturally, the village needs a railway system.
+
+The completion of one objective provides you with the resources, knowledge, or inspiration necessary to formulate another.
+
+And because there's no particularly definitive point at which you've finished playing Minecraft, you could conceivably continue this process indefinitely.
+
+Now, compare that to building an application with Claude Code.
+
+You begin by describing something relatively simple. A few minutes later, that thing exists. And upon interacting with it, you begin noticing all sorts of things you could add to it.
+
+Each improvement creates a collection of new possibilities that weren't necessarily apparent to you before the improvement had been made.
+
+And I think this is one of the more interesting characteristics of generative AI: rather than simply helping us accomplish our existing objectives, it continually provides us with opportunities to develop new ones.
+
+In 2006, psychologists Richard Ryan, Scott Rigby, and Andrew Przybylski published a series of studies investigating what makes video games psychologically appealing.
+
+They approached the question through something called self-determination theory, which proposes that human motivation is influenced by several fundamental psychological needs.
+
+Two of those needs are autonomy and competence.
+
+Autonomy refers to the experience of having meaningful control over your actions. Competence refers to the experience of being capable of accomplishing things.
+
+The researchers found that players' perceptions of autonomy and competence within video games were closely associated with how much they enjoyed playing them.
+
+And I think this provides a particularly interesting way of understanding the appeal of AI coding tools.
+
+Claude Code affords me an enormous degree of autonomy over what I want to create, while simultaneously reducing many of the technical limitations that would ordinarily prevent me from creating it.
+
+Suppose I want to develop a little application that uses the camera on my computer to identify the movement of my hands and turn those movements into music.
+
+Previously, I might have needed to spend several days developing an understanding of computer vision, researching audio synthesis libraries, and figuring out how to integrate the two.
+
+And there's a decent chance that, somewhere along the way, I'd have lost interest in the original idea.
+
+Now, however, I might be able to produce a functional prototype within the span of an afternoon.
+
+That's an extraordinarily gratifying experience.
+
+I've taken something that existed exclusively within my imagination and afforded it a tangible existence.
+
+And unlike Minecraft, the things I'm creating actually exist outside the environment in which I'm creating them.
+
+I can send the application to my friends. I can put it on the internet. Somebody on the other side of the planet could conceivably find it useful.
+
+In some ways, Claude Code resembles a sandbox game in which the things you construct are real.
+
+But there's another category of video games that I think bears an even more amusing resemblance to the experience of agentic coding.
+
+Idle games.
+
+In 2013, a French programmer named Julien Thiennot released a browser game called Cookie Clicker.
+
+The premise of the game is that you click on a large cookie, and in doing so, you produce additional cookies.
+
+Once you've accumulated a sufficient number of cookies, you can purchase things that automatically generate more cookies for you.
+
+Eventually, virtually all of the cookies you're producing are being generated independently of your own actions.
+
+And yet, despite having successfully automated the principal activity involved in playing the game, many people continue playing it.
+
+In fact, the automation itself becomes a considerable part of the appeal.
+
+You can watch the consequences of your previous decisions accumulate without having to actively produce each individual consequence.
+
+And there's something particularly satisfying about that.
+
+Think about the process of giving Claude Code a fairly complicated task.
+
+You type out a description of what you want it to do, press Enter, and watch as it begins examining files, modifying things, running tests, encountering problems, and attempting to solve them.
+
+You could potentially go and do something else.
+
+But frequently, you don't.
+
+You just sit there watching it work.
+
+[AUDIO: Re-create a short terminal session using a computerized voice. “Reading files. Updating components. Running tests. Two tests failed. Revising implementation. All tests passed.” Introduce a subtle, increasingly elaborate musical layer as the tasks progress.]
+
+Now, why is that entertaining?
+
+I think part of the answer is that Claude Code makes the process of accomplishing something unusually perceptible.
+
+There's a considerable amount of feedback involved. You can see the files being modified, the tasks being completed, and the system progressing toward an objective you've established.
+
+Even the little loading messages have acquired a somewhat playful character. Depending on the version you're using, Claude might announce that it's cogitating, frolicking, or doing any number of other things that I don't ordinarily associate with a computer performing mathematical operations.
+
+And while there's no particular reason to believe these features were designed to make programming compulsive, they certainly make the experience feel less like waiting for a conventional computer program to finish executing.
+
+In 2011, researchers Teresa Amabile and Steven Kramer published findings from an analysis of thousands of diary entries written by people engaged in creative professional work.
+
+They found that one of the most significant contributors to people's motivation and emotional well-being at work was the experience of making progress on something they considered meaningful.
+
+And importantly, that progress didn't necessarily need to be particularly substantial.
+
+Relatively small accomplishments could have considerable effects on people's motivation.
+
+The interesting thing about Claude Code is that it potentially compresses an enormous number of these little experiences into a relatively short period of time.
+
+Ordinarily, developing a new feature might require several hours of work before you encounter anything resembling a tangible result.
+
+With an agent, you might encounter several little manifestations of progress within a matter of minutes.
+
+And I think this raises a rather interesting question.
+
+What happens when we become accustomed to experiencing the psychological rewards of accomplishing things at a considerably greater frequency than we ordinarily would?
+
+Will writing code manually begin to feel disproportionately tedious? Will we become less patient with projects that don't afford us frequent indications of progress?
+
+I don't necessarily think these consequences are inevitable. But I do find them worth contemplating.
+
+Because the world outside a computer terminal doesn't generally operate at the same speed.
+
+There's another characteristic of Claude Code that I think makes the experience particularly compelling.
+
+You don't always know what you're going to get.
+
+Imagine asking Claude to redesign the homepage of your website.
+
+You have a reasonably elaborate idea of what you want, but there's still an enormous number of decisions you've implicitly delegated to the model.
+
+Perhaps what it produces is disappointing. Perhaps it's completely unusable.
+
+Or perhaps it produces something considerably more interesting than anything you'd initially imagined.
+
+And that last possibility is what makes pressing Enter particularly exciting.
+
+In 2015, researchers Luxi Shen, Ayelet Fishbach, and Christopher Hsee published a paper examining a rather counterintuitive characteristic of human motivation.
+
+In one of their experiments, participants could exert effort toward earning either a guaranteed two dollars or an uncertain reward of one or two dollars.
+
+Now, from a strictly economic standpoint, the guaranteed two dollars is obviously the better option.
+
+But under certain conditions, participants were willing to invest more effort in pursuing the uncertain reward.
+
+The researchers attributed this, in part, to the excitement associated with uncertainty during the process of pursuing something.
+
+There's a fairly substantial industry that has developed around this characteristic of human psychology.
+
+Gambling.
+
+Now, I want to be careful with that comparison. Using Claude Code isn't equivalent to gambling, and I haven't encountered particularly compelling evidence establishing that AI coding tools produce the same psychological or neurological effects.
+
+But there is a structural resemblance that I find interesting.
+
+You invest some amount of resources into an action whose outcome you can't entirely anticipate. And occasionally, the result considerably exceeds your expectations.
+
+Furthermore, if you aren't satisfied with the result, the cost of trying again can feel relatively small.
+
+Perhaps you modify the instructions a little. Perhaps you introduce another constraint. Perhaps you simply ask the model to try again.
+
+And suddenly, you're presented with another opportunity to discover what it might produce.
+
+What's particularly interesting about this process is that, unlike a conventional slot machine, you can actually improve your likelihood of obtaining a desirable outcome by developing a better understanding of the system.
+
+You can become more skilled at describing what you want, identifying problems, and providing the information necessary to solve them.
+
+So the experience combines uncertainty with a genuine opportunity for mastery.
+
+And this makes it particularly difficult to determine when you've crossed the threshold between experimenting productively and simply enjoying the process of experimentation.
+
+Which brings me to one of the more fascinating studies I've encountered on artificial intelligence.
+
+In early 2025, a research organization called METR recruited sixteen experienced open-source software developers and examined their performance on 246 real programming tasks.
+
+For some of the tasks, the developers were allowed to use AI tools. For others, they weren't.
+
+Before conducting the experiment, the developers predicted that access to AI would allow them to complete their work approximately twenty-four percent faster.
+
+After completing the experiment, they estimated that AI had made them approximately twenty percent faster.
+
+The researchers, however, had been measuring how long the tasks actually took.
+
+And under the conditions of that particular experiment, the developers had taken nineteen percent longer when using AI.
+
+[SFX: A satisfying game achievement sound, followed by a brief error tone.]
+
+I find that discrepancy considerably more interesting than the slowdown itself.
+
+These were experienced programmers working on projects they were intimately familiar with. And even after experiencing the effects of the technology firsthand, their subjective assessment of its usefulness diverged substantially from the researchers' measurements.
+
+Now, there are several important qualifications to this study.
+
+It examined tools available during the first half of 2025, primarily Cursor using earlier Claude models, rather than the current version of Claude Code.
+
+And in February of 2026, the researchers acknowledged that subsequent improvements in AI tools had probably resulted in greater productivity gains, although methodological difficulties prevented them from reliably establishing their magnitude.
+
+So I'm certainly not suggesting that AI coding tools make people less productive.
+
+What interests me is the possibility that the experience of working with them can feel substantially different from what we're actually accomplishing.
+
+Consider two different ways of spending an hour programming.
+
+In the first, I spend forty-five minutes contemplating a particularly difficult problem. I read some documentation, sketch out a few diagrams, and eventually write fifteen lines of code that solve it.
+
+In the second, an AI agent modifies twelve files, writes several hundred lines of code, runs a collection of tests, and produces an elaborate summary of everything it's accomplished. I subsequently spend some time correcting its mistakes.
+
+Which of those experiences feels more productive?
+
+And which actually was?
+
+It's extraordinarily difficult to answer the second question without knowing quite a bit about the problem.
+
+But I suspect it's considerably easier to answer the first.
+
+The second experience contains a much greater number of things that resemble productivity.
+
+And I wonder whether, as AI becomes increasingly capable of producing visible manifestations of work, we'll have to become considerably better at distinguishing activity from progress.
+
+Now, there's another complication to all of this.
+
+When the cost of implementing an idea decreases, the number of ideas worth implementing increases.
+
+In December of 2025, Anthropic published a study of how its own engineers and researchers were using Claude.
+
+One of the more interesting findings was that employees estimated that approximately twenty- seven percent of their AI-assisted work consisted of things they wouldn't otherwise have done.
+
+These included minor improvements, experimental projects, internal tools, and various other tasks that wouldn't previously have justified the time necessary to complete them.
+
+And I think that's a fairly compelling argument in favor of these technologies.
+
+We're gaining access to an enormous collection of possibilities that were previously economically impractical.
+
+But consider what this means from the perspective of an individual person.
+
+Suppose I'm making a website for my podcast. I've already accomplished the things I originally intended to accomplish. People can listen to episodes, read transcripts, and navigate between different sections of the website.
+
+Now, I could stop.
+
+Or I could add a little animation to the episode titles.
+
+And once I've done that, I might decide that the animation would look considerably better if it responded to the movement of the cursor.
+
+And while I'm at it, perhaps I should redesign the entire navigation system.
+
+Previously, the amount of effort associated with implementing each of these ideas would have provided me with a fairly compelling reason to stop.
+
+But now, there's a much larger collection of potentially desirable improvements that I can plausibly justify spending time on.
+
+And what's particularly amusing about this is that I could spend several hours working on my podcast website in order to avoid doing something considerably more important to the podcast.
+
+Like recording an episode.
+
+It's a rather peculiar form of procrastination, because I'm genuinely accomplishing things. They're just not necessarily the things I ought to be accomplishing.
+
+And unlike scrolling through Instagram, the process provides me with a fairly convincing justification for continuing.
+
+There's one final aspect of this technology that I find particularly fascinating, and it concerns our sense of ownership over the things we create.
+
+In 2012, researchers Michael Norton, Daniel Mochon, and Dan Ariely published a series of experiments examining what they called the IKEA effect.
+
+They found that people tended to assign greater value to objects they'd successfully participated in constructing.
+
+The researchers demonstrated this with IKEA furniture, origami, and Lego structures.
+
+People who'd constructed relatively mediocre objects sometimes regarded their creations as considerably more valuable than other people did.
+
+Now, what interests me about applying this idea to artificial intelligence is that the distribution of effort becomes considerably more ambiguous.
+
+Suppose I spend three hours working with Claude to develop an application. I've determined what it should do, made decisions about its appearance, identified things I don't like, and repeatedly modified its behavior.
+
+But I've written virtually none of the code.
+
+Have I made the application?
+
+In June of 2026, Anthropic published an analysis of approximately four hundred thousand Claude Code sessions. The researchers estimated that people made roughly seventy percent of the planning decisions in a typical session, but only twenty percent of the execution decisions.
+
+In other words, users were generally determining what they wanted to accomplish, while Claude was making most of the decisions about how to accomplish it.
+
+And while there's obviously nothing unprecedented about this distribution of labor — it's how architects, film directors, and countless other people have worked for generations — it's becoming accessible to people who previously couldn't afford to delegate that kind of work.
+
+Perhaps one of the things people find particularly gratifying about Claude Code is that it affords them the experience of directing a creative process substantially larger than the one they'd be capable of executing independently.
+
+And I think there's an enormous amount of value in that.
+
+But it also makes me wonder which aspects of the creative process I actually enjoy.
+
+Do I enjoy writing music, or do I enjoy having written music?
+
+Do I enjoy figuring out how to program something, or do I enjoy interacting with the thing I've programmed?
+
+Because for much of my life, I've had relatively little opportunity to distinguish between those things.
+
+If I wanted the result, I had to participate in the process responsible for producing it.
+
+And frequently, it was through participating in that process that I developed an appreciation for the activity itself.
+
+Now, we're gradually acquiring the ability to separate those experiences.
+
+We can retain the pleasure of developing an idea and witnessing its realization, while delegating an increasingly substantial portion of the work occurring between those two moments.
+
+And perhaps we'll discover that some of the things we've been doing for years were things we never particularly enjoyed doing in the first place.
+
+But perhaps we'll also discover that some of the things we thought we enjoyed accomplishing were actually things we enjoyed struggling to accomplish.
+
+I don't know that Claude Code is particularly unique in this respect. I suspect many of the psychological characteristics I've described will become increasingly prevalent across all sorts of AI-powered tools.
+
+What I do find interesting, however, is the apparent disappearance of a distinction that's been fairly fundamental to the way we've organized our lives.
+
+The distinction between work and play.
+
+For a considerable amount of time, video games have attempted to simulate the satisfying aspects of accomplishing something. They provide us with objectives, resources, opportunities for experimentation, and continuous indications of our progress.
+
+And now, we're developing tools for accomplishing actual things that increasingly resemble video games.
+
+It's difficult to tell which direction this convergence is occurring in.
+
+But I wonder whether, at some point, the principal challenge associated with creating something won't be figuring out how to make it.
+
+It'll be figuring out when you've made enough.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

@@ -1,0 +1,293 @@
+[AUDIO: Play a short excerpt of the original Auto-Tuned recording of “Tahoultine” by Mdou Moctar. Initially, filter the recording to resemble the sound coming out of an inexpensive mobile phone speaker, then gradually restore its full frequency range.]
+
+Sometime around 2009, this song began appearing on mobile phones throughout parts of West Africa.
+
+You could hear it coming out of somebody's phone in northern Mali, acquire a copy of it, travel several hundred kilometers, and discover that somebody there already had it.
+
+There wasn't a record label promoting the song. There wasn't a music video accompanying it. And there certainly wasn't an algorithm recommending it to people based on their listening habits.
+
+In fact, some of the people listening to it didn't even know who had made it.
+
+And when an American music collector eventually attempted to track down the musician responsible for the recording, he found a man who'd originally taught himself to play guitar using a piece of wood and some bicycle brake cables.
+
+I'm Sanjaya, and today I'll be talking about Mdou Moctar, one of the most fascinating guitarists I've come across, and the rather extraordinary circumstances that have informed the development of his music.
+
+And somewhat unexpectedly, I'd like to begin with uranium.
+
+In northern Niger, there's a city called Arlit.
+
+Unlike many of the region's settlements, which developed around trade routes that had existed for centuries, Arlit emerged relatively recently around the discovery and extraction of uranium.
+
+French-led mining operations began producing uranium there in 1971, establishing an industry that would supply fuel for nuclear reactors abroad.
+
+The economic opportunities associated with mining attracted people from across the region, including members of the Tuareg, a group of peoples whose traditional territories extend across considerable portions of the Sahara.
+
+And among the people who spent part of their youth in Arlit was a boy named Mahamadou Souleymane, who would eventually become known as Mdou Moctar.
+
+While studying there, Moctar encountered the music of a guitarist named Abdallah Oumbadougou.
+
+He became absolutely fascinated by the instrument. Unfortunately, acquiring one presented him with a couple of fairly substantial problems.
+
+For one thing, guitars weren't particularly accessible where he lived. And even if he'd managed to find one, he wouldn't necessarily have been able to afford it.
+
+Furthermore, his parents were concerned about the associations between professional musicianship and a lifestyle they considered incompatible with their religious beliefs.
+
+So, Moctar began teaching himself in secret.
+
+He constructed a rudimentary guitar out of wood, using strands of wire extracted from bicycle brake cables as strings.
+
+It only had four strings, but it was sufficient for him to begin developing an understanding of the instrument.
+
+And there's something particularly interesting about the music he was attempting to reproduce on it.
+
+Because the guitar itself, despite having originated outside the Sahara, had become an extraordinarily significant instrument in the development of modern Tuareg identity.
+
+To understand why, we need to rewind a few decades.
+
+Throughout much of their history, Tuareg communities participated in extensive networks of trade, migration, and pastoralism across the Sahara.
+
+The establishment of colonial territories, and subsequently independent nation-states, imposed political boundaries across many of these existing relationships.
+
+And during the 1970s and 1980s, a series of severe droughts contributed to the displacement of considerable numbers of people throughout the region.
+
+Many young Tuareg men traveled to countries such as Algeria and Libya in search of employment.
+
+This generation became known as the ishumar, a term derived from the French word chômeur, meaning an unemployed person.
+
+And amid these circumstances, a rather distinctive musical movement began to develop.
+
+One of its pioneers was a musician named Ibrahim Ag Alhabib, who would eventually establish a band called Tinariwen.
+
+Interestingly enough, Ibrahim had also constructed his first guitar using bicycle wire. He'd been inspired to do so after watching a Western film in which a cowboy played the instrument.
+
+Tinariwen combined the musical traditions they'd grown up with, including Tuareg poetry and rhythms, with elements of rock, blues, and other popular music they'd encountered during their travels.
+
+Much of their early music dealt with displacement, political resistance, and the experience of being separated from one's homeland.
+
+And one of the technologies that made this musical movement possible was the cassette tape.
+
+[SFX: A cassette being inserted into a tape player. Brief mechanical whirring, followed by the characteristic hiss of a tape recording.]
+
+A cassette was relatively inexpensive, portable, and, most importantly, reproducible.
+
+You didn't need to own a recording studio or maintain a relationship with a record label to distribute your music. If somebody had a copy of a recording and access to the appropriate equipment, they could make another copy.
+
+And that copy could travel with them.
+
+Tinariwen's music circulated extensively through these informal networks, allowing songs to reach communities separated from one another by enormous geographical distances and political borders.
+
+What's particularly interesting to me is that the geographical distribution of the music resembled the geographical distribution of the people themselves.
+
+It wasn't being transmitted outward from some centralized cultural institution.
+
+It was traveling along the routes people were already taking.
+
+And by the time Mdou Moctar began recording his own music, another technology was beginning to replace the cassette.
+
+The mobile phone.
+
+But before we get to that, I want to discuss a rather unexpected influence on Moctar's early music.
+
+Auto-Tune.
+
+Now, when Auto-Tune was introduced in 1997, its principal purpose was to correct inaccuracies in the pitch of vocal performances.
+
+A singer might have performed a note slightly flatter than intended, and the software could gradually adjust the frequency of their voice toward the correct pitch.
+
+But if you significantly increase the speed at which the software makes those adjustments, something interesting happens.
+
+[AUDIO: Record yourself singing a short, original melodic phrase with a few deliberate slides between notes. Play it first without processing, then with subtle pitch correction, and finally with extremely fast pitch correction.]
+
+Rather than moving smoothly between frequencies, the voice begins jumping abruptly from one note to another.
+
+The software's attempt to make the voice more conventionally musical has actually made it sound considerably less human.
+
+And musicians around the world began finding all sorts of creative applications for that effect.
+
+By the mid-to-late 2000s, Moctar had become fascinated with the electronic sounds being used in Nigerian popular music.
+
+He wondered whether he could produce something similar using the Tuareg guitar music he'd grown up with.
+
+So, in 2008, he recorded an album called Anar in Nigeria, combining his guitar playing with electronic percussion and heavily processed vocals.
+
+One of the songs on that album was Tahoultine.
+
+What I particularly enjoy about this recording is how difficult it is to reconcile with the image of Saharan music that somebody unfamiliar with the region might have developed.
+
+There's the repetitive, interlocking quality of the guitar melody. But there's also this unmistakably electronic rhythm, and a voice that seems to be occupying some peculiar territory between a human being and a synthesizer.
+
+And what's important to recognize is that Moctar wasn't necessarily making this music with the intention of appealing to European or American listeners.
+
+He was experimenting with sounds that he thought people in his own community might enjoy.
+
+As it turns out, quite a few of them did.
+
+Now, to understand how Tahoultine became popular, I want you to imagine a somewhat different version of Spotify.
+
+There's no central collection of songs. There's no search bar, no comprehensive database of musicians, and no company responsible for delivering the music to you.
+
+Instead, every person you encounter potentially possesses a little collection of music that you don't have.
+
+If you hear somebody playing a song you enjoy, you can ask them to transfer it to your phone using Bluetooth.
+
+And Bluetooth doesn't require an internet connection.
+
+You could be somewhere without cellular reception, without access to the wider internet, and still exchange music with the person sitting beside you.
+
+Furthermore, there were businesses throughout the region that maintained extensive collections of music and could load songs onto your phone's memory card for a fee.
+
+The owners of these businesses were effectively operating little local music distribution services.
+
+And the interesting thing about this arrangement is that it didn't require everybody to be connected to a single network at the same time.
+
+The network could move.
+
+A song could be transferred between two people at a market, travel hundreds of kilometers in somebody's pocket, and subsequently be transferred to a completely different collection of people.
+
+The movement of human beings had become part of the infrastructure of a digital network.
+
+And from the perspective of the music industry, this arrangement presented a rather interesting problem.
+
+How do you determine whether a song is popular when nobody is counting how often it's being played?
+
+There aren't necessarily any sales figures, streaming statistics, or authoritative rankings.
+
+And because the song can circulate independently of the information identifying its creator, it's possible for the music to become considerably better known than the musician.
+
+Which is precisely what Christopher Kirkley discovered when he traveled to northern Mali.
+
+Kirkley, an American music collector who would eventually establish the record label Sahel Sounds, had originally traveled to the region intending to make field recordings.
+
+But he became increasingly interested in the music people were already carrying around with them.
+
+He began exchanging songs with people, acquiring copies of recordings from their phones and occasionally giving them music from his own collection in return.
+
+And there was one particular song he kept encountering.
+
+Tahoultine.
+
+He eventually found a copy of the file containing a little piece of identifying information: Mdou.
+
+With help from people familiar with regional variations in the Tamasheq language, Kirkley established that the musician was likely from Niger. He began contacting people online and eventually obtained Moctar's phone number.
+
+Moctar has recalled that when this foreigner called him, claiming to run a record label, he initially assumed that one of his cousins was playing a joke on him.
+
+Their subsequent collaboration would considerably expand the audience for his music.
+
+In 2011, Tahoultine appeared on a compilation called Music from Saharan Cellphones, bringing some of the music circulating through this informal network to an international audience.
+
+And I find the compilation particularly fascinating because it challenges some of the assumptions we tend to make about how music from other parts of the world ought to sound.
+
+Alongside Tuareg guitar music were electronic hip-hop, synthesizer music, and dance tracks.
+
+These weren't recordings of musical traditions that had remained isolated from the developments occurring elsewhere in the world.
+
+They were evidence of musicians actively participating in those developments.
+
+And I think this distinction is quite important.
+
+When we describe a particular piece of music as being authentically African, or authentically Saharan, what exactly are we expecting it to sound like?
+
+Would the introduction of a drum machine make it less authentic?
+
+What about a guitar? An instrument that wasn't originally developed in the Sahara?
+
+What about the software Moctar used to modify his voice?
+
+At what point does something stop being representative of a culture because the people belonging to that culture have decided to experiment with it?
+
+Interestingly enough, Moctar and Kirkley would explore a somewhat similar question through an entirely different medium.
+
+Film.
+
+In 2015, they released a film inspired by Prince's 1984 musical drama Purple Rain.
+
+It follows a fictionalized version of Moctar as he attempts to establish himself within the competitive guitar scene of Agadez, navigating his relationships with other musicians, his family, and the people around him.
+
+There was, however, one fairly amusing problem with adapting the original film's title.
+
+Tamasheq doesn't have a directly corresponding conventional word for purple.
+
+So the film became known in English as Rain the Color of Blue with a Little Red in It.
+
+Which might be one of my favorite film titles of all time.
+
+But what's particularly interesting about the adaptation is that it wasn't simply an attempt to reproduce an American film in a different geographical setting.
+
+It incorporated the actual experiences of musicians working in Niger, and was conceived with a Tuareg audience in mind.
+
+The conflicts surrounding musicianship, the importance of weddings and local performances, and the relationships between competing guitarists all became central to the story.
+
+An American film had provided a framework through which musicians in Niger could communicate something about their own lives.
+
+And several decades earlier, an entirely different American film had apparently inspired Ibrahim Ag Alhabib to construct his first guitar.
+
+I find the circularity of these cultural exchanges particularly wonderful.
+
+But there's another form of exchange that I want to return to, and it concerns the material we began this episode discussing.
+
+Uranium.
+
+In 2024, Moctar and his band released an album called Funeral for Justice.
+
+And the music sounds rather different from the little electronic love song that had originally brought him to Kirkley's attention.
+
+[AUDIO: Play a short excerpt from “Funeral for Justice” or “Oh France,”. Contrast the intensity of the live instrumentation and distorted guitar with the opening excerpt of “Tahoultine.”]
+
+The guitars are considerably more aggressive. The drums sound almost as though they're struggling to contain the energy of the other instruments.
+
+And the lyrics address the political circumstances of Niger and the broader region with remarkable directness.
+
+In the album's title track, Moctar criticizes African leaders for failing to protect the interests of their own populations and calls upon them to reclaim control over their countries' resources.
+
+Another song, Oh France, specifically addresses the enduring consequences of French involvement in Africa.
+
+And one of the things Moctar has expressed frustration about in interviews is the discrepancy between Niger's natural resources and the living conditions experienced by many of its inhabitants.
+
+Think about the town where he began learning guitar.
+
+An entire city had developed around the extraction of a material valuable enough to help generate electricity thousands of kilometers away.
+
+Yet a young musician growing up there had been unable to obtain a conventional guitar.
+
+Of course, the relationship between mining, poverty, infrastructure, and international trade is considerably more complicated than that one juxtaposition might suggest.
+
+But I think it's a particularly striking way of contemplating the different kinds of value that can move across international borders.
+
+And Moctar's own relationship with those borders became extraordinarily apparent in July of 2023.
+
+While he and his bandmates were touring North America, a military coup occurred in Niger. The subsequent closure of the country's borders prevented the three Nigerien members of the band from returning home as planned.
+
+They eventually appealed to their international audience for financial assistance while they waited.
+
+And there's a somewhat unsettling irony to this.
+
+For much of Moctar's career, his music had demonstrated an extraordinary capacity to move between places that were otherwise difficult to travel between.
+
+It had crossed borders on cassettes, memory cards, mobile phones, and eventually the internet.
+
+But its creator couldn't always follow it.
+
+By the following year, the band was performing at Glastonbury, one of the largest music festivals in the world.
+
+And whenever I encounter somebody describing Moctar's journey from his homemade guitar to these enormous international stages, I'm struck by the language we tend to use.
+
+We say that Christopher Kirkley discovered him.
+
+That the Western music industry introduced his music to the world.
+
+But to the people who'd been exchanging copies of Tahoultine throughout the Sahara, Moctar's music had already been discovered.
+
+It had already become significant enough to be carried around, listened to repeatedly, and shared with other people.
+
+The infrastructure responsible for that success just wasn't particularly visible to us.
+
+And I wonder how many other musical movements exist under similar circumstances.
+
+How many extraordinary musicians are we unaware of, not because they haven't found an audience, but because we haven't found their audience?
+
+Perhaps what we tend to regard as the global music industry is really just the portion of the world's musical activity that we've developed the infrastructure to observe.
+
+And somewhere beyond the boundaries of that infrastructure, somebody is probably making music that will eventually force us to reconsider what we thought we knew about the place it came from.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

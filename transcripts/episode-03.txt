@@ -1,0 +1,151 @@
+[An ordinary alarm clock goes off. Footsteps, a door opening, the ambience of a school hallway. Gradually, the sounds become warped and unfamiliar. The school bell morphs into an alarm clock, abruptly waking the listener up.]
+
+Imagine you're at school. Except your school is also somehow your grandmother's house. You're having a conversation with someone you've never met before, but you're absolutely convinced that you've known them for your entire life. And for whatever reason, you've suddenly forgotten how to walk.
+
+What's particularly strange about this experience is that, up until the moment you wake up, virtually none of it strikes you as being particularly unusual.
+
+Now, from an evolutionary standpoint, dreaming is a pretty bizarre phenomenon. Every night, your brain dedicates a considerable amount of its activity to producing experiences that aren't actually happening. And by the time you've finished brushing your teeth the following morning, you've probably forgotten most of them.
+
+Why would our brains go through the trouble of doing this?
+
+Well, a potential answer to this question comes from a rather unexpected field of study: machine learning.
+
+I'm Sanjaya, and today I'll be talking about why we dream, and how the problems we've encountered while developing artificial intelligence might give us some insight into our own intelligence.
+
+Okay, so let's begin with a little experiment.
+
+Let's say I'm trying to develop an artificial intelligence that can recognize the sound of a dog barking. To do this, I collect a bunch of audio recordings of my neighbor's dog.
+
+[Three short recordings of a dog barking, each with the same distinctive doorbell sound immediately preceding the bark.]
+
+Now, unbeknownst to me, my neighbor recorded every single one of these by ringing his doorbell and getting his dog to bark.
+
+I train my model, test it on the recordings, and discover that it's doing extraordinarily well. Fantastic!
+
+Except, when I give it this:
+
+[A doorbell ringing without any barking, followed by a dog barking without a doorbell.]
+
+It identifies the doorbell as a dog, and completely misses the actual dog.
+
+What's happened here?
+
+Well, I've inadvertently taught my model that the sound of a doorbell is a characteristic of a dog barking. And given the information it had access to, that was actually a perfectly reasonable conclusion to come to.
+
+This illustrates one of the fundamental challenges in machine learning: generalization. How do you get a model to learn something that's applicable beyond the specific examples it's been exposed to?
+
+A related problem is something called overfitting. A model can become so precisely adapted to its training data that it performs exceptionally well on familiar examples but poorly on unfamiliar ones.
+
+It's a bit like memorizing the answers to a practice exam without learning the material. Technically, you've gotten very good at taking an exam. Unfortunately, it's one particular exam.
+
+One technique programmers use to combat this is called data augmentation. Rather than simply exposing a model to the same examples repeatedly, we artificially introduce variations into those examples.
+
+In the case of my dog recognition model, I could change the pitch of the recordings, introduce background noises, or obtain versions of the bark without the doorbell.
+
+By varying the circumstances surrounding the bark, I encourage the model to learn the characteristics of the bark itself.
+
+Now, here's where things get interesting.
+
+In 2021, a neuroscientist named Erik Hoel published a paper proposing that the human brain might face a similar problem.
+
+Think about how astonishingly repetitive your life is.
+
+You probably encounter many of the same people every day. You navigate the same handful of environments, participate in the same activities, and have conversations that draw from a relatively limited pool of experiences.
+
+Yet somehow, your brain needs to prepare you for an enormous range of situations that you've never actually encountered before.
+
+How does it do that?
+
+Hoel's theory, known as the overfitted brain hypothesis, proposes that dreaming provides a biological counterpart to some of the techniques we use to improve artificial intelligence.
+
+Rather than faithfully reproducing the day's events, the sleeping brain introduces distortions, removes details, and combines things that ordinarily have very little to do with one another.
+
+And the resulting experiences could help the brain develop a more flexible understanding of the world.
+
+Take your grandmother's house, for instance.
+
+You recognize it regardless of whether the lights are on, whether you're approaching it from a different direction, or whether somebody's rearranged the furniture.
+
+Somewhere in your brain exists a representation of that house that is considerably more abstract than any individual experience you've had inside it.
+
+Perhaps dreams, by disrupting the relationships between familiar things, help us develop these abstractions.
+
+Now, there's actually some really fascinating research into the way our experiences find their way into our dreams.
+
+In 2000, a group of researchers led by Robert Stickgold had participants spend several hours playing Tetris. They subsequently asked them to report what they were experiencing as they began falling asleep.
+
+Sure enough, participants described seeing falling blocks and rotating geometric shapes.
+
+What's particularly interesting, though, is that the experiment included people with severe amnesia.
+
+Three of these patients experienced Tetris-related imagery as they were falling asleep, despite being unable to consciously recall having played the game in the first place.
+
+Their brains had evidently retained something about the experience, even though they couldn't retrieve the experience itself as an ordinary memory.
+
+A decade later, another group of researchers conducted a similar experiment, this time having participants navigate a virtual three-dimensional maze.
+
+Some of the participants were allowed to take an afternoon nap before attempting the maze again.
+
+Of those who napped, the four participants who spontaneously reported dreams involving the maze improved, on average, ten times as much as the other sleeping participants.
+
+Admittedly, four people is a very small sample. And we can't necessarily conclude that the dreams themselves caused the improvement. But a subsequent overnight study found a similar association.
+
+What I find particularly interesting about the original experiment is that the participants weren't necessarily dreaming about the actual maze. Some experienced entirely different maze-like environments. Others reported hearing fragments of the game's music.
+
+Their brains appeared to be picking apart and rearranging aspects of the experience.
+
+Which raises an interesting question: could there be an advantage to remembering something inaccurately?
+
+Well, in 2022, researchers at the University of Bern and their collaborators approached a related question by building a computer model inspired by the human brain.
+
+They gave their model three distinct modes of operation, loosely corresponding to wakefulness and two different stages of sleep.
+
+During its simulated waking hours, the model learned from images.
+
+During one simulated sleep stage, it revisited distorted versions of previous experiences. During the other, it generated entirely new combinations of them.
+
+The researchers found that these artificial dreaming processes helped the model develop more robust internal representations and organize what it had learned into meaningful categories.
+
+In other words, exposing the model to experiences that had never actually happened helped it make better sense of the ones that had.
+
+Of course, a computer simulation isn't necessarily representative of what happens inside a human brain. But it does demonstrate that something resembling dreaming can serve a computationally useful purpose.
+
+And this got me thinking about another aspect of human intelligence: creativity.
+
+In 2023, researchers used a device called Dormio to experimentally introduce a particular subject into people's dreams as they drifted off to sleep.
+
+The subject they chose was a tree.
+
+[A soft, prerecorded voice instructs the listener to think about a tree. The sound of rustling leaves gradually blends into a few increasingly abstract sounds — wooden percussion, a creaking door, a pencil scratching across paper.]
+
+After waking up, participants were given a series of creativity tasks involving trees, such as inventing unconventional uses for one or writing a creative story about one.
+
+The participants who had been encouraged to dream about trees generally performed more creatively than those who had simply been thinking about them while awake. They also outperformed participants who slept without receiving the tree prompt.
+
+This is particularly intriguing because creativity, in many ways, involves breaking the associations that ordinarily constrain our thinking.
+
+If I ask you what you can do with a brick, the first thing that probably comes to mind is building a house.
+
+But the relationship between a brick and a house is something you've learned through repeated exposure. There's nothing inherent about a brick that restricts it to being a building material. It could just as easily be a paperweight, a percussion instrument, or a particularly inconvenient birthday present.
+
+The better we become at associating objects with their conventional functions, the harder it can sometimes be to imagine alternative ones.
+
+Perhaps the peculiar absence of logic in our dreams gives our brains an opportunity to temporarily escape some of these associations.
+
+And if Hoel's theory is correct, I wonder whether other things we do might serve a somewhat similar purpose.
+
+When you read a novel, for instance, you spend hours inhabiting circumstances that might bear absolutely no resemblance to your own life. When you watch a surreal film, you're exposed to relationships between ideas and objects that you might never have encountered otherwise.
+
+Could our fascination with fictional worlds be, in part, a fascination with the novelty they provide our brains?
+
+Hoel himself has suggested that fiction might serve as a sort of waking counterpart to dreaming.
+
+Of course, we still have a long way to go before we can confidently explain why we dream. There are competing theories involving memory consolidation, emotional regulation, the rehearsal of threatening situations, and the possibility that some aspects of dreams are simply byproducts of other processes taking place during sleep.
+
+And these explanations aren't necessarily mutually exclusive.
+
+But what I find most compelling about the overfitted brain hypothesis is that it challenges a rather intuitive assumption about intelligence: that the more accurately we absorb reality, the better equipped we become to navigate it.
+
+Perhaps, in order to develop a useful understanding of reality, we occasionally need to get it wrong.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

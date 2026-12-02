@@ -1,0 +1,267 @@
+[A few seconds of an intentionally generic short-form meme video — perhaps a dog knocking something over, accompanied by a ridiculous sound effect. A computerized text-to-speech voice then reads an advertisement for a fictional Japanese television series. Repeat with an entirely different meme, followed by the exact same advertisement.]
+
+Now, I don't know what that advertisement has to do with a dog falling off a couch. And frankly, I don't think the person responsible for uploading the video particularly cares either.
+
+I recently came across a video documenting a rather peculiar phenomenon on Instagram. The creator had noticed that dozens of seemingly unrelated meme accounts were posting videos accompanied by identical Japanese captions. The captions advertised an anime series, despite having absolutely nothing to do with the contents of the videos.
+
+Looking further back through the accounts' histories revealed advertisements for various other products and services, similarly divorced from the contents of the posts.
+
+Now, there's no way of knowing from these observations alone precisely who's operating these accounts, how they're being operated, or whether somebody is actually paying for those captions.
+
+But the phenomenon does raise a rather interesting question.
+
+How much of the internet do we engage with under the assumption that there's another human being on the other end of it?
+
+And how would our experience of the internet change if that assumption were wrong?
+
+I'm Sanjaya, and today I'll be talking about the dead internet theory.
+
+In January of 2021, an anonymous user going by the name IlluminatiPirate published a lengthy post on an obscure internet forum called Agora Road's Macintosh Cafe.
+
+The author proposed that the internet had effectively died sometime around 2016 or 2017. Much of the activity we were witnessing online, they argued, was being artificially manufactured by bots and organizations attempting to manipulate public perception.
+
+The post goes on to make some considerably more ambitious claims involving governments, corporations, and the fabrication of public figures, for which there isn't particularly compelling evidence.
+
+What's interesting, however, is that you can discard virtually all of the conspiratorial elements of the theory and still arrive at a rather unsettling possibility.
+
+Because, as it turns out, there are some extraordinarily compelling economic incentives to manufacture the appearance of human activity on the internet.
+
+And I'd like to begin by exploring one of them.
+
+Imagine you've spent the last few months developing a rather mediocre skincare product.
+
+You create a website for it, hire somebody to photograph it, and establish a social media presence. Unfortunately, nobody knows who you are, and nobody has any particular reason to trust your product.
+
+Now, suppose somebody offers to give your Instagram account the appearance of having a hundred thousand followers.
+
+What exactly are you purchasing?
+
+You're not purchasing a hundred thousand potential customers. You're purchasing the impression, among actual potential customers, that a hundred thousand other human beings have found your product worth paying attention to.
+
+And there's an enormous difference between the two.
+
+In 2019, the Federal Trade Commission announced a settlement with an American company called Devumi, which had been selling fake indicators of popularity across a variety of social media platforms.
+
+According to the FTC's complaint, the company's customers included musicians, athletes, motivational speakers, lawyers, and investment professionals. It had processed more than 58,000 orders for fake Twitter followers alone.
+
+I find it particularly amusing that some of the people selling advice on how to become successful were apparently purchasing the appearance of having been successful.
+
+But what's especially interesting about fake followers is that their economic value depends almost entirely on the behavior of real people.
+
+To understand why, consider the following.
+
+[Approximately five seconds of a comedy bit, followed by complete silence. Repeat the identical recording, this time with a substantial audience laughing in the background.]
+
+Did you find it any funnier the second time?
+
+Television producers have been exploiting our sensitivity to other people's reactions for decades. The inclusion of a laugh track can change our experience of a joke without changing the joke itself.
+
+And in some ways, that's what a like count is. It's a numerical equivalent of a laugh track.
+
+Before we've even decided what we think about something, we've already been presented with what appears to be everybody else's assessment of it.
+
+In 2013, three researchers, Lev Muchnik, Sinan Aral, and Sean Taylor, conducted a five-month experiment on a website where users could vote on one another's comments.
+
+They randomly selected newly published comments and artificially gave some of them an initial upvote, some an initial downvote, and left others alone.
+
+The difference between a comment in the first group and an otherwise identical comment in the control group was effectively the opinion of one nonexistent person.
+
+And yet, the comments that received the initial artificial upvote went on to receive final ratings that were, on average, 25 percent higher.
+
+Interestingly, the same effect wasn't observed to the same extent in the opposite direction. Users were more inclined to compensate for artificially negative ratings.
+
+But think about what happened to the positive ratings.
+
+A fake vote influenced the behavior of a real person, whose vote could subsequently influence the behavior of another real person.
+
+At some point, the distinction between manufactured popularity and genuine popularity becomes a little complicated.
+
+If an artificial indication that something is popular causes it to actually become popular, is its popularity still artificial?
+
+And more importantly, how would we know?
+
+Now, until relatively recently, there was a fairly obvious limitation to automating activity on social media.
+
+You could program a computer to repost something a thousand times, or to repeatedly follow and unfollow people. But developing a convincing online personality required considerably more effort.
+
+Generative artificial intelligence has changed the economics of that problem.
+
+It has become possible to produce enormous quantities of novel-looking images, videos, articles, and comments at a relatively low cost.
+
+And some of the ways in which people have begun exploiting this technology are genuinely bizarre.
+
+In 2024, researchers Renée DiResta and Josh Goldstein published a study examining 125 Facebook pages that regularly posted AI-generated images.
+
+Among the various categories of images proliferating across these pages were elaborate sculptures supposedly constructed by impoverished children, impossibly intricate works of art made from everyday objects, and bizarre religious imagery.
+
+One particularly memorable genre involved Jesus Christ being depicted as, or surrounded by, shrimp.
+
+Why shrimp?
+
+I have absolutely no idea.
+
+But I'm also not convinced that the people responsible for generating these images needed to have a particularly good answer to that question.
+
+Some of the pages studied by the researchers appeared to be experimenting with different kinds of imagery to attract attention, accumulate followers, or direct people toward external websites.
+
+The researchers also found that Facebook was recommending some of these images to people who hadn't chosen to follow the pages responsible for them.
+
+And this is where I think the nature of content creation begins to change in a rather fundamental way.
+
+Ordinarily, when somebody creates a piece of art, there is something they're attempting to communicate. They then present that artwork to an audience, whose reaction may inform what they create subsequently.
+
+But imagine reversing the process.
+
+Instead of beginning with something you want to communicate, you begin with the objective of maximizing the reaction of an audience. You generate hundreds of different images, observe which ones perform well, and continue producing variations of those images.
+
+Eventually, you might arrive at something that nobody would have independently conceived of creating, but which happens to be extraordinarily effective at eliciting a particular response from human beings.
+
+Which, I suppose, is one possible explanation for shrimp Jesus.
+
+There doesn't necessarily need to be any coherent artistic intention behind the image.
+
+Its existence might simply be a consequence of the process by which it was selected.
+
+And that reminds me of some of the emergent systems I discussed in a previous episode. You can arrive at surprisingly elaborate outcomes without anybody explicitly attempting to produce them.
+
+Perhaps the internet is undergoing a sort of evolutionary process in which the characteristic most conducive to an object's survival is its ability to attract attention.
+
+Whether the object is informative, beautiful, authentic, or even comprehensible is somewhat incidental.
+
+Now, there's a statistic that frequently comes up in conversations about the dead internet theory.
+
+In April of 2025, cybersecurity company Imperva reported that automated activity accounted for approximately 51 percent of the web traffic it analyzed from the previous year.
+
+More than half.
+
+But I want to clarify what that statistic actually means, because it's relatively easy to misinterpret.
+
+Web traffic includes things like automated programs indexing websites for search engines, monitoring whether servers are operational, and attempting to access online services.
+
+It doesn't necessarily involve social media accounts masquerading as human beings.
+
+And it certainly doesn't mean that half of the people you encounter on Instagram are bots.
+
+Nevertheless, the fact that machines are responsible for such a considerable amount of online activity becomes particularly interesting when we consider how artificial intelligence is being developed.
+
+Because where do many of these AI models get the information they use to learn?
+
+From the internet.
+
+And where is an increasing amount of their own output ending up?
+
+Also on the internet.
+
+[A short spoken phrase is played through a deliberately constructed audio feedback loop, becoming progressively less intelligible with each repetition.]
+
+In 2024, a group of researchers published a paper in the scientific journal Nature exploring a phenomenon known as model collapse.
+
+The underlying problem is relatively intuitive.
+
+Imagine that I ask a hundred people to describe their favorite childhood memories.
+
+I'm probably going to receive a fairly diverse collection of responses. Some might describe family vacations or birthday parties. Others might recall something considerably more obscure, like the particular smell of their elementary school library.
+
+Now, suppose I train an AI model on these responses and ask it to generate another hundred childhood memories.
+
+The model might reproduce some of the more prevalent characteristics of the original responses. But there's no guarantee that it will adequately represent the more unusual ones.
+
+Now, instead of giving the next model the original hundred responses, I give it only the hundred responses generated by the first model.
+
+And I repeat this process.
+
+Each subsequent model is developing its understanding of human childhood from the preceding model's approximation of it.
+
+Over time, some of the more unusual characteristics of the original information can disappear entirely, while inaccuracies introduced by earlier generations can accumulate.
+
+The researchers demonstrated versions of this problem in several different kinds of generative models.
+
+Of course, this doesn't mean that the presence of AI-generated material on the internet will inevitably cause all future AI models to deteriorate. Other research suggests that retaining original data alongside synthetic data can substantially mitigate the problem.
+
+But what interests me about model collapse is the possibility of a somewhat analogous phenomenon occurring among human beings.
+
+Think about how much of our understanding of people we've never met, places we've never visited, and experiences we've never had is derived from the internet.
+
+I have a reasonably elaborate conception of what it might be like to live in Japan, despite having never lived there. Much of that conception is informed by things I've read, videos I've watched, and conversations I've encountered online.
+
+Now, imagine that an increasing proportion of these things are being generated by models whose own understanding of Japan is informed by the very same sources.
+
+A person watches an AI-generated depiction of Japanese culture and incorporates aspects of it into their own understanding. They subsequently produce content influenced by that understanding. A future model learns from that content, and generates further depictions of Japanese culture.
+
+At some point, we're no longer exclusively dealing with representations of the world. We're dealing with representations of representations of the world, some of which are beginning to influence the world itself.
+
+And what particularly concerns me isn't necessarily the outright fabrication of information.
+
+It's the gradual disappearance of the unusual, the ambiguous, and the genuinely difficult-to- categorize aspects of human experience.
+
+Because those are precisely the things that can be lost when you repeatedly approximate something from a limited collection of examples.
+
+Of course, humans have been reproducing cultural stereotypes for considerably longer than we've had artificial intelligence. But the scale and speed at which we can now reproduce them is somewhat unprecedented.
+
+There's another aspect of the dead internet theory that I want to explore, though, because so far we've mostly been talking about the content we passively consume.
+
+What happens when we start having conversations?
+
+In April of 2025, the moderators of an online community called Change My View discovered that their members had been unknowingly participating in a research experiment.
+
+Change My View is a forum on Reddit where people present opinions they hold and invite other people to challenge them.
+
+Researchers from the University of Zurich had used undisclosed AI-generated comments to engage with members of the community and investigate whether artificial intelligence could change their opinions.
+
+The moderators hadn't authorized the experiment, the community prohibited undisclosed AI- generated contributions, and participants hadn't knowingly agreed to be involved.
+
+The ensuing controversy led the researchers to abandon their plans to publish the results.
+
+Now, put yourself in the position of somebody who participated in one of these discussions.
+
+Suppose you've spent an hour exchanging comments with somebody about a particularly contentious political issue. You've carefully considered their arguments, attempted to understand their perspective, and perhaps even changed your mind about something.
+
+And several months later, you discover that the person with whom you thought you were having that conversation was part of a research experiment.
+
+Would that invalidate the experience?
+
+If the arguments were genuinely compelling, surely they don't become any less compelling upon discovering their origin.
+
+But I suspect that most of us would nevertheless feel that something fairly significant had been taken away from the interaction.
+
+Because when I have a conversation with another human being, I'm not exclusively interested in the information they're able to communicate.
+
+I'm also interested in why they believe what they believe. What experiences have informed their perspective? What have they struggled with? What are the circumstances of their existence that have led them to interpret the world differently from me?
+
+And when somebody invents the appearance of those circumstances, they're manufacturing something considerably more intimate than a piece of information.
+
+They're manufacturing a perspective.
+
+Now, I don't actually think the internet is dead.
+
+There are billions of real human beings using it, and it continues to facilitate some extraordinary interactions between people who would otherwise have never encountered one another.
+
+But I do wonder whether we've begun to develop a slightly misguided understanding of what the internet tells us about other people.
+
+When I encounter a post with a hundred thousand likes, I tend to interpret that number as evidence of a sentiment shared by a considerable number of human beings.
+
+When I read a comment section full of people expressing similar opinions, I might begin to regard that opinion as more widely held than I'd previously imagined.
+
+And when I encounter the same cultural phenomenon repeatedly, I'm inclined to assume that there exists some corresponding phenomenon in the world beyond my screen.
+
+In all three instances, I'm using something I observe on the internet to make an inference about humanity.
+
+But the mechanisms responsible for producing those observations have become increasingly complicated.
+
+Perhaps the internet's greatest vulnerability isn't that it can be populated by things that aren't human.
+
+It's that human beings continue to interpret it as though it were a reasonably faithful reflection of themselves.
+
+[The electronic voice from the opening returns. Layer several differently pitched versions of the voice over one another, then abruptly remove them, leaving the sound of a person breathing or the natural room tone of the recording space.]
+
+And so I wonder whether the eventual manifestation of the dead internet theory would even be particularly noticeable.
+
+Perhaps we wouldn't wake up one morning to discover that all of our friends had been replaced by robots.
+
+Perhaps we'd continue having relatively ordinary lives, listening to music, developing opinions, making jokes, and participating in conversations.
+
+Only we'd increasingly be doing so in response to an approximation of what other human beings were supposedly thinking and doing.
+
+And through our own responses to that approximation, we'd inadvertently make it a little more accurate.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

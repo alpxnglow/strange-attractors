@@ -1,0 +1,305 @@
+[AUDIO: Two friends having an ordinary conversation while walking through a reverberant, industrial environment. One of them says, “Hang on, I think there's something over here.” Their voice gradually recedes as they walk away. A few seconds later, there's a distant scream, followed by silence.]
+
+What's particularly unsettling about that sequence of events is that I haven't actually told you what happened.
+
+You didn't hear a monster. You didn't hear anybody get attacked. For all you know, that person could have simply fallen down a flight of stairs.
+
+But the sudden disappearance of their voice communicates a rather extraordinary amount of information.
+
+And I think this is one of the most interesting developments in the design of multiplayer horror games over the past few years.
+
+We've figured out how to make the sound of another human being, something that would ordinarily alleviate our sense of fear, responsible for producing it.
+
+I'm Sanjaya, and today I'll be talking about proximity voice chat in horror games, and how the manipulation of something as seemingly ordinary as a conversation can completely transform our experience of a virtual environment.
+
+Now, there's a fairly fundamental problem with designing a multiplayer horror game.
+
+Human beings are considerably less intimidating to encounter than most of the things that inhabit horror games. And the presence of somebody you know can make an otherwise extraordinarily frightening experience feel almost completely mundane.
+
+Consider the difference between watching a horror movie alone in your bedroom and watching that same movie with five of your closest friends.
+
+The movie hasn't changed. But your experience of it has, considerably.
+
+And there's some fascinating research into why this might be the case.
+
+In 2006, a group of researchers led by psychologist James Coan conducted an experiment in which sixteen married women were placed inside an MRI scanner and periodically presented with the possibility of receiving an electric shock.
+
+The researchers examined how their brains responded to the anticipation of that shock under three different circumstances.
+
+While holding nobody's hand, while holding the hand of a stranger, and while holding the hand of their husband.
+
+They found that holding their husband's hand substantially diminished activity in several areas of the brain associated with responding to threats.
+
+A larger follow-up study, published in 2017, found similar effects among people holding the hands of familiar partners, including platonic friends.
+
+What's interesting is that the presence of another person hadn't actually reduced the likelihood of receiving an electric shock.
+
+It had changed the way the participants responded to that possibility.
+
+And perhaps more relevant to video games is another experiment conducted in 2010.
+
+Researchers subjected a group of young girls to a stressful public speaking and arithmetic task. Some were subsequently reunited with their mothers, others were allowed to speak to them over the telephone, and others received neither form of contact.
+
+Interestingly, the girls who had only spoken to their mothers over the telephone exhibited a pattern of hormonal responses resembling that of the girls who'd received physical comfort.
+
+The voice alone had apparently been sufficient to produce measurable physiological effects.
+
+Now, neither of these studies directly examined people playing video games. But they do provide some insight into why having somebody sitting in a Discord call with you might make such a considerable difference to an otherwise frightening experience.
+
+You're being continually reminded that somebody else is there.
+
+And that's a fairly substantial obstacle for a game developer attempting to make you feel isolated.
+
+So, rather than attempting to make their monsters scarier, some developers have taken a much more interesting approach.
+
+They've made companionship itself a game mechanic.
+
+Okay, so let's establish what proximity voice chat actually is.
+
+In a conventional voice call, it doesn't particularly matter where the characters controlled by the people you're talking to happen to be.
+
+Your friend could be standing beside you in the game, or on the opposite side of an enormous map. Their voice would sound virtually identical in either situation.
+
+Proximity voice chat introduces a relationship between the physical location of somebody's character and the sound of their voice.
+
+As they move farther away from you, their voice becomes quieter. If they move around you, the apparent direction from which their voice originates changes. Some games even account for the presence of walls and other obstructions between you.
+
+[AUDIO: Record a friend explaining something completely mundane, such as how to make scrambled eggs. Begin with the voice dry, centered, and close. Repeat the passage with spatial panning, increasing distance attenuation, and eventually a low-pass filter simulating a wall between the speaker and the listener.]
+
+What's fascinating about that second recording is that, despite being unable to see the person speaking, you probably developed some conception of where they were.
+
+And the content of what they were saying had absolutely nothing to do with their location.
+
+Human speech ordinarily contains several different kinds of information. There's the semantic information conveyed by the words somebody is using, but there are also acoustic characteristics that communicate things like their emotional state, their distance from us, and aspects of their surrounding environment.
+
+A conventional voice call retains some of these things while eliminating others.
+
+Proximity voice chat essentially reconstructs some of the information that was lost.
+
+And in doing so, it introduces the possibility of communicating something to a player without anybody actually saying it.
+
+If my friend suddenly sounds farther away, I know they've moved.
+
+If their voice becomes muffled, I might infer that they've entered another room.
+
+And if I can no longer hear them at all, I have several fairly unpleasant possibilities to consider.
+
+One of the earliest widely popular horror games to really capitalize on this was Phasmophobia, released in 2020.
+
+In Phasmophobia, you and several friends investigate a haunted location, collecting evidence in an attempt to identify the type of ghost inhabiting it.
+
+The game encourages you to distribute responsibilities among yourselves. Different players carry different pieces of equipment, investigate different rooms, and communicate their findings to one another.
+
+Consequently, no individual player necessarily has access to all of the information required to complete the investigation.
+
+The group collectively knows considerably more than any of its individual members.
+
+And there's an interesting consequence to designing the game this way.
+
+When one of your friends dies, you're not simply losing somebody who could have helped you move equipment around.
+
+You're potentially losing access to information that only they possessed.
+
+And the game communicates this loss in a particularly elegant way.
+
+After dying, players can generally continue hearing their living teammates, but their living teammates can no longer hear them.
+
+Imagine having figured out exactly what type of ghost is haunting the building, only to die before communicating that information to the rest of your group.
+
+You can follow them around. You can hear them debating which ghost they're dealing with. You can listen to them arriving at an entirely incorrect conclusion.
+
+But you can't interrupt them.
+
+I find this particularly interesting because the experience resembles one of the more frustrating scenarios you encounter in dreams.
+
+Something is happening that you desperately want to communicate to somebody, and for whatever reason, you're completely incapable of making yourself understood.
+
+But the game doesn't necessarily eliminate your ability to communicate altogether.
+
+Dead players can interact with certain objects, allowing them to devise alternative forms of communication with their teammates.
+
+In a video on this subject, the sound designer Scruffy described using a basketball to answer questions after his character died.
+
+His teammates were effectively conducting a séance to communicate with their own friend.
+
+Which is an extraordinarily amusing consequence of the game's design.
+
+The developers had constructed a system in which, rather than simply being told what it feels like to be a ghost, players could encounter the practical problem of actually being one.
+
+And what's particularly interesting is how little of that experience had to be explicitly scripted.
+
+The basketball wasn't necessarily designed to function as a communication device.
+
+Its function emerged from the players' attempts to circumvent a limitation imposed upon them.
+
+Now, another game called In Silence approaches this relationship between communication and danger somewhat differently.
+
+One person plays as a creature called the Rake, which has extremely limited vision but an extraordinary sensitivity to sound.
+
+The remaining players attempt to escape or defeat it.
+
+And because the monster can hear the proximity voice chat, communicating with your friends can inadvertently communicate your location to the thing you're attempting to avoid.
+
+This produces a rather unusual conflict.
+
+Ordinarily, when something goes wrong in a multiplayer game, my instinct is to tell the people I'm playing with.
+
+But in this environment, acting upon that instinct might make the situation considerably worse.
+
+What interests me about this mechanic is that the game has partially extended its rules beyond the boundaries of the screen.
+
+In most video games, I can have a conversation with somebody, sneeze, laugh, or drop something in my bedroom without those events having any particular bearing on what's happening in the game.
+
+But with a live microphone, depending on my voice settings, some of those things can acquire consequences within the virtual environment.
+
+I could be playing the game perfectly well, only for somebody to walk into my bedroom and ask what I want for dinner.
+
+And suddenly, the physical circumstances of my life have become relevant to the survival of a fictional character.
+
+There's something delightfully absurd about that.
+
+But I think the more recent generation of cooperative horror games has capitalized on an even more interesting characteristic of proximity voice chat.
+
+Its capacity to make horrible things extraordinarily funny.
+
+In October of 2023, a developer going by the name Zeekerss released a game called Lethal Company.
+
+The premise is that you and your coworkers have been employed by a corporation to travel to abandoned moons, retrieve valuable pieces of scrap, and sell them in order to meet a constantly looming profit quota.
+
+Unfortunately, the facilities you're exploring tend to be inhabited by things that are considerably less interested in your company's financial performance.
+
+Now, a fairly significant portion of the entertainment value of Lethal Company comes from the fact that the people playing it are often behaving in ways that are completely inappropriate for the environments in which they find themselves.
+
+You've got these incredibly dark industrial facilities, ominous ambient soundscapes, and creatures that could quite comfortably inhabit a conventional survival horror game.
+
+And somewhere down the hallway, there's your friend singing an absolutely horrendous rendition of a song they heard earlier that morning.
+
+Proximity voice chat makes these situations particularly entertaining because the physical environment becomes part of the delivery of the joke.
+
+Think about somebody falling down a flight of stairs.
+
+I don't necessarily find that particularly funny.
+
+But imagine hearing somebody confidently explain that they've figured out how to navigate a dangerous obstacle, followed by their voice abruptly receding into the distance.
+
+The words they're saying are almost incidental.
+
+The changing characteristics of their voice have become the punchline.
+
+And unlike a conventional comedy, nobody necessarily had to write the joke.
+
+It was produced by the interaction between a human being, a physical simulation, and a system for spatializing sound.
+
+I think this is a particularly interesting manifestation of emergent storytelling.
+
+The developers aren't exclusively constructing situations that are funny or scary. They're constructing environments in which players can inadvertently produce both kinds of experiences for one another.
+
+And there's actually some interesting psychological research on the relationship between fear and enjoyment.
+
+In 2020, researchers conducted a study at a haunted-house attraction in Denmark, equipping 110 visitors with heart-rate monitors and subsequently examining their experiences.
+
+They found that enjoyment exhibited a somewhat inverted relationship with fear.
+
+People who experienced very little fear tended to enjoy themselves less than people who experienced a moderate amount of fear. But beyond a certain point, increasing the amount of fear also tended to diminish enjoyment.
+
+There appeared to be something resembling a sweet spot.
+
+And I wonder whether the social dynamics of games like Lethal Company provide players with a mechanism for collectively regulating how frightening the experience becomes.
+
+When things become particularly uncomfortable, somebody makes a joke.
+
+When the environment starts feeling too comfortable, somebody decides to investigate the suspicious noise coming from the basement.
+
+The game provides the circumstances, and the players continually modify one another's emotional responses to them.
+
+Another game, Content Warning, released in 2024, takes this idea even further.
+
+Rather than exclusively attempting to survive encounters with monsters, your objective is to record them using an in-game video camera and subsequently upload the footage to a fictional video-sharing platform.
+
+The more entertaining the resulting footage is to the game's simulated audience, the more successful you can become.
+
+And there's something particularly interesting about the way this changes the function of speech.
+
+You might begin an expedition speaking relatively normally to your friends. But the moment somebody starts recording you, you might adopt an entirely different personality.
+
+You become a performer.
+
+You're no longer exclusively having a frightening experience. You're simultaneously contemplating how entertaining that experience might be to somebody else.
+
+And what's particularly amusing about Content Warning is that it's essentially taken something people were already doing with multiplayer horror games — recording their friends' reactions and uploading them to the internet — and incorporated it into the game itself.
+
+The culture that developed around playing these games has become the subject matter of another game.
+
+But there's one development involving proximity voice chat that I find considerably more unsettling than any of the things we've discussed so far.
+
+And somewhat surprisingly, it wasn't developed by the creators of Lethal Company.
+
+It was developed by members of its community.
+
+In his original video about Phasmophobia and In Silence, Scruffy suggested a mechanic in which monsters might be capable of reproducing recordings of players' voices in order to deceive their teammates.
+
+A couple of years later, modifications to Lethal Company began doing almost precisely that.
+
+One of them, called Skinwalkers, records little fragments of conversations between players and subsequently allows creatures to play those recordings back.
+
+It doesn't even require artificial intelligence.
+
+It's essentially a recording and playback system attached to a monster.
+
+But consider the consequences of introducing that system into the game.
+
+[AUDIO: Using recordings made with a friend's permission, stage a short conversation. The friend says, “I'm over here. Come check this out.” Let the conversation end naturally. Much later in the soundscape, play the exact same recording from a dark, reverberant space, followed by silence.]
+
+Now, throughout this episode, we've been operating under the assumption that hearing somebody's voice constitutes reasonably compelling evidence of their presence.
+
+If I hear my friend speaking to me, I generally assume that my friend is there.
+
+But the introduction of this one relatively simple mechanic makes that inference considerably less reliable.
+
+And once I've encountered a creature reproducing somebody's voice, every subsequent conversation becomes a little more complicated.
+
+Is that actually my friend?
+
+Why haven't they responded to what I just said?
+
+Have I heard them say that exact sentence before?
+
+The voice hasn't necessarily become any more frightening in isolation.
+
+What's changed is my understanding of the possible things responsible for producing it.
+
+And I think there's something particularly fascinating about the way this relates to the development of artificial intelligence outside of video games.
+
+For virtually all of human history, hearing the recognizable voice of another person was fairly compelling evidence that the person themselves had been responsible for producing that sound.
+
+The development of sound recording technologies began disrupting that relationship. And more recently, technologies capable of synthesizing somebody's voice have complicated it even further.
+
+We can now encounter the recognizable voice of somebody we know saying something that they've never actually said.
+
+And in both circumstances, inside a horror game and outside of one, a sound that ordinarily provides us with some sense of familiarity can instead become a source of uncertainty.
+
+Of course, I find the former considerably more entertaining than the latter.
+
+But there's a rather wonderful irony to the whole thing.
+
+The developers of these games spend considerable amounts of time constructing atmospheric soundscapes, recording frightening noises, and designing creatures whose presence is communicated through carefully crafted audio cues.
+
+And yet, one of the most unsettling sounds they can introduce into their game might be a completely ordinary recording of somebody you know saying that they've found something interesting.
+
+I suppose what makes proximity voice chat so compelling is that it allows developers to manipulate things that are already psychologically significant to us.
+
+They don't need to convince us that we're afraid of losing contact with our friends. They don't need to teach us to associate a familiar voice with safety. And they don't need to explain why hearing somebody scream in the distance might be alarming.
+
+We've brought all of those associations with us.
+
+The game simply establishes circumstances under which they can be exploited.
+
+[SFX: Return briefly to the industrial ambience from the opening. A distant voice calls out, “Hey, I'm over here.” Leave several seconds of silence before continuing.]
+
+And I think the most interesting thing about that sound is that, depending on which of these games you're playing, your instinct upon hearing it might be to run toward it, run away from it, or say absolutely nothing.
+
+It's the same voice, expressing the same sentiment.
+
+The only thing that's changed is the set of rules governing the world in which you've heard it.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

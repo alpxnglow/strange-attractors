@@ -1,0 +1,299 @@
+[A coin being flipped into the air, caught, and slapped onto the back of a hand.]
+
+Heads or tails?
+
+Now, before I tell you what I got, I want you to consider something. At what point did the outcome of that coin flip actually become determined?
+
+Was it when the coin landed on my hand? When it left my thumb? Or, perhaps, several billion years before the coin even existed?
+
+As far as I can tell, there are a finite number of things that influenced the outcome of that coin flip: the force exerted by my thumb, the angle at which I released the coin, its distribution of mass, the air resistance it experienced, and so on. And if I had access to sufficiently precise information about all of these things, I could theoretically calculate the outcome of the coin flip before the coin landed.
+
+But let's take that idea a step further.
+
+The force exerted by my thumb was itself a consequence of a series of muscular contractions, which were initiated by electrical signals in my nervous system, which were themselves consequences of a series of physical interactions within my brain.
+
+So, theoretically, I could have predicted the outcome of the coin flip before I'd even decided to flip the coin.
+
+And if we continue extrapolating backward, we arrive at a rather unsettling possibility: that the outcome of this incredibly insignificant coin flip was already determined by the physical state of the universe billions of years ago.
+
+It was tails, by the way.
+
+I'm Sanjaya, and today I'll be talking about fate, quantum mechanics, and the extent to which the future might already exist within the present.
+
+In 1814, a French mathematician named Pierre-Simon Laplace published an essay on probability in which he proposed a rather fascinating thought experiment.
+
+He asked us to imagine an intelligence with access to the complete physical state of the universe at a particular moment in time. It understands all the forces acting upon every object and has sufficient computational capacity to work out their consequences.
+
+Given a single snapshot of the universe, this intelligence could theoretically reconstruct its entire history and calculate its entire future.
+
+This hypothetical intelligence would eventually become known as Laplace's demon.
+
+Now, what's particularly interesting about the demon is that, as far as Laplace was concerned, there was nothing fundamentally random about the universe.
+
+Probability was simply a consequence of our ignorance.
+
+When I assign a fifty percent probability to the outcome of a coin flip, I'm not necessarily describing a property of the coin. I'm describing the limitations of my own knowledge about it.
+
+To Laplace's demon, assigning a probability to a coin flip would be about as ridiculous as assigning a probability to the answer to two plus two.
+
+And there's something quite unsettling about applying this reasoning to human beings.
+
+Suppose Laplace's demon had examined the physical state of the universe several centuries before you were born.
+
+It could have calculated the precise moment at which your parents would meet, every conversation you would ever have, every person you would fall in love with, and the contents of every thought that would eventually cross your mind.
+
+It could have even predicted that, at this particular moment, you'd be listening to a podcast about its own existence.
+
+And potentially, that you'd be contemplating whether to stop listening just to spite it.
+
+The implications of this are a little uncomfortable.
+
+But before we start questioning the nature of our existence, I want to examine whether such an intelligence could actually work.
+
+In the winter of 1961, a meteorologist named Edward Lorenz was running a relatively simple computer simulation of the weather.
+
+At one point, he wanted to revisit a particular portion of the simulation without having to run the entire thing again. So, he retrieved some numbers from a previous printout, entered them into the computer, and went to get a cup of coffee.
+
+When he returned, the weather his computer was simulating bore increasingly little resemblance to the weather it had simulated earlier.
+
+Initially, Lorenz suspected that something had gone wrong with the computer.
+
+But as it turns out, the discrepancy was a consequence of the computer rounding its printed numbers.
+
+Internally, the computer had been using numbers with six decimal places. The printout only displayed three.
+
+One of the numbers Lorenz had entered was zero point five zero six, rather than zero point five zero six one two seven.
+
+A difference of just over one ten-thousandth.
+
+And within a few months of simulated time, that discrepancy had resulted in a completely different sequence of weather patterns.
+
+What's important to recognize here is that there was nothing random about Lorenz's simulation. The computer was following the same set of mathematical instructions in both instances.
+
+The problem was that the system was extraordinarily sensitive to the conditions from which it began.
+
+This phenomenon is known as sensitive dependence on initial conditions, and it's one of the defining characteristics of chaotic systems.
+
+The interesting implication is that a system can be entirely deterministic and still be practically impossible to predict.
+
+And this presents a problem for our demon.
+
+Even if the demon were capable of measuring the position of every particle in the universe to a trillion decimal places, there would still be information it didn't have. In chaotic systems, the consequences of those seemingly negligible omissions could become increasingly significant over time.
+
+Of course, Laplace's original thought experiment grants the demon perfect knowledge, so chaos doesn't actually invalidate the premise. It just makes the possibility of constructing anything resembling the demon considerably less realistic.
+
+But there's a rather elegant way of approaching this problem.
+
+Instead of attempting to simulate the future of the universe once, why not simulate it thousands of times?
+
+Let's return to the weather.
+
+Rather than assuming that we've perfectly measured the temperature, pressure, humidity, and velocity of every relevant parcel of air in the atmosphere, we can introduce small variations into our estimates of those quantities.
+
+We might run fifty simulations, each beginning from slightly different initial conditions.
+
+Perhaps thirty-five of them predict that it'll rain tomorrow, and fifteen predict that it won't.
+
+Instead of trying to determine the precise future of the atmosphere, we've developed an estimate of the likelihood of several possible futures.
+
+This is roughly how a technique called ensemble forecasting works, and it's used extensively in modern meteorology.
+
+Now, imagine applying that technique to the entire universe.
+
+Rather than telling you precisely what you'll be doing on your thirtieth birthday, a slightly less ambitious version of Laplace's demon might be able to assign probabilities to different possible versions of it.
+
+But there's still a potentially fundamental problem with our model.
+
+Everything we've discussed so far operates under the assumption that the universe does, in fact, have a single predetermined future. We're simply incapable of figuring out what it is.
+
+Quantum mechanics introduces the possibility that this assumption itself might be wrong.
+
+And to understand why, I want to introduce another kind of coin flip.
+
+[The original metallic coin flip, followed by a short electronic tone.]
+
+Imagine that, instead of flipping a coin, we're firing an individual photon — a particle of light — at something called a beam splitter.
+
+A beam splitter is essentially an optical device that can transmit light in one direction or reflect it in another.
+
+We're going to place a detector at the end of each of those two paths. If the photon reaches the first detector, we'll call it heads. If it reaches the second, we'll call it tails.
+
+With an ideal fifty-fifty beam splitter, quantum mechanics assigns an equal probability to each outcome.
+
+Now, here's what's peculiar.
+
+According to standard quantum mechanics, even if we prepare the photon in precisely the same quantum state every single time, we can't predict with certainty which detector will register it.
+
+We can predict the distribution of outcomes with extraordinary accuracy. But not necessarily the outcome of an individual experiment.
+
+This is an important distinction from our original coin flip.
+
+In the classical case, probability arises because our description of the system is incomplete. In standard quantum mechanics, probabilities appear even when we've specified the quantum state as completely as the theory allows.
+
+In fact, in 2018, researchers at the National Institute of Standards and Technology demonstrated a technique for generating random numbers using quantum experiments, with a mathematical certification of their unpredictability under specified physical assumptions.
+
+And this brings us to something you've probably encountered before: Heisenberg's uncertainty principle.
+
+In 1927, Werner Heisenberg formulated a principle concerning our ability to simultaneously specify certain properties of a quantum system, most famously position and momentum.
+
+The more precisely a particle's position is defined in its quantum state, the less precisely its momentum can be defined, and vice versa.
+
+Contrary to a fairly common explanation of this principle, it isn't simply that our measuring instruments are too imprecise, or that measuring something inevitably disturbs it.
+
+Quantum mechanics imposes a mathematical limit on how sharply defined both of these properties can simultaneously be.
+
+Which is particularly problematic for an intelligence attempting to reconstruct the universe according to classical mechanics, because knowing where everything is and how everything is moving was precisely the information Laplace wanted it to have.
+
+So, does this mean the universe is fundamentally nondeterministic?
+
+Well, not necessarily.
+
+And this is where quantum mechanics gets really weird.
+
+One of the major objections to quantum mechanics in the twentieth century was that perhaps there were additional properties of particles that we hadn't yet discovered.
+
+Maybe quantum experiments only appeared random because our description of the universe was still incomplete.
+
+In other words, perhaps photons were just exceptionally complicated coins.
+
+In 1964, a physicist named John Bell developed a mathematical way of testing an important class of these explanations.
+
+Bell demonstrated that if measurements of distant particles were governed by local properties satisfying certain assumptions, there would be mathematical limits on how strongly the outcomes of those measurements could be correlated.
+
+Quantum mechanics predicted that those limits could be exceeded.
+
+And subsequent experiments found that they were.
+
+In fact, the 2022 Nobel Prize in Physics was awarded to three scientists whose experiments helped establish this result.
+
+Now, this doesn't rule out every conceivable deterministic explanation of quantum mechanics. But it does mean that we can't simply restore the familiar classical picture of reality by assuming that particles possess some additional, locally determined properties that we haven't yet discovered.
+
+We would have to give up something else.
+
+And there are some fascinating attempts to do exactly that.
+
+One approach, known as Bohmian mechanics, describes particles as having definite positions whose movements are guided deterministically by a quantum wave. But these dynamics are explicitly nonlocal: the motion of a particle can depend on the configuration of other particles with which it's entangled, even across considerable distances.
+
+Another approach, proposed in 1957 by physicist Hugh Everett, is the basis of what's now known as the many-worlds interpretation.
+
+According to this interpretation, the evolution of the universe's quantum state is itself deterministic. But rather than one particular outcome emerging from a quantum measurement, the different outcomes persist in effectively separate branches of the quantum state.
+
+So, in our photon experiment, there would be a version of me who observed heads and another who observed tails.
+
+Both versions would remember initiating the same experiment. Neither would directly experience the other outcome.
+
+And, somewhat ironically, the entire process could unfold according to deterministic equations.
+
+I find it fascinating that two people could agree on the mathematical predictions of an experiment to an extraordinary degree of precision, while holding radically different conceptions of what physically happened during it.
+
+One might believe that the universe randomly selected an outcome. Another might believe that both outcomes occurred.
+
+And another might believe that there was always a single outcome determined by information inaccessible to us.
+
+But let's suppose, for the sake of argument, that the universe really is fundamentally probabilistic.
+
+What does that mean for us?
+
+One objection I've heard to the idea that quantum mechanics has implications for human behavior is that quantum phenomena occur on such a small scale that they're unlikely to have any meaningful effect on our everyday lives.
+
+And while it's true that much of our macroscopic world is remarkably well described by classical physics, I don't think the sheer scale of these phenomena is sufficient reason to dismiss their potential consequences.
+
+In fact, we could construct an experiment that deliberately amplifies a quantum event into something macroscopic.
+
+Suppose I connect our two photon detectors to my phone. If the photon reaches the first detector, my phone plays this note.
+
+[A single, warm piano note, followed by a distinctly different note after the next sentence.]
+
+And if it reaches the second detector, it plays this one.
+
+Depending on the outcome of a quantum measurement, I've now experienced a different sound. That sound has caused a different pattern of electrical activity in my brain.
+
+Perhaps one of the notes reminds me of a song I haven't heard in years. I decide to listen to it, subsequently miss the bus I was intending to catch, and end up having a conversation with somebody I otherwise would never have met.
+
+And who knows what happens after that?
+
+A single microscopic event could, through a succession of entirely ordinary interactions, become responsible for a considerable difference in the course of my life.
+
+This doesn't establish that quantum randomness ordinarily plays a significant role in human decisions. But it demonstrates how easily a microscopic event can acquire macroscopic consequences under the right circumstances.
+
+And given what we know about chaotic systems, the idea that quantum-scale differences might occasionally be amplified into consequential differences elsewhere in nature doesn't strike me as particularly absurd.
+
+But there's something that bothers me about all of this.
+
+Let's return to the question of free will.
+
+Suppose every decision I've ever made was predetermined by the physical state of the universe.
+
+I might find this rather disconcerting because it suggests that, given exactly the same circumstances, I couldn't have done anything differently.
+
+Okay. Let's introduce some quantum randomness into the universe.
+
+Now suppose there exists a microscopic event in my brain whose outcome isn't predetermined, and that the outcome of this event ultimately determines whether I decide to become a mathematician or a musician.
+
+Do I have any more free will than I did before?
+
+I'm not entirely convinced that I do.
+
+Because now, rather than my decision being determined by a sequence of physical events extending back into the distant past, it's partially determined by a random event over which I have no apparent control.
+
+We've replaced inevitability with chance.
+
+But where, exactly, did we introduce freedom?
+
+Philosophers have explored various forms of this problem, sometimes referred to as the luck objection to libertarian free will.
+
+And it makes me wonder whether I've been operating under a rather peculiar conception of what it means to make a decision.
+
+There's a philosophical position known as compatibilism, which proposes that free will and determinism aren't necessarily incompatible.
+
+Consider the following.
+
+Suppose I decide to order a pizza because I'm hungry, I like pizza, and I've spent some time contemplating the relative merits of the other things I could order.
+
+Alternatively, suppose somebody holds me at gunpoint and forces me to order a pizza.
+
+From a strictly deterministic perspective, both events might be equally inevitable given the circumstances that preceded them.
+
+But intuitively, there's a fairly meaningful difference between the two.
+
+In one instance, my behavior is a consequence of my own preferences and reasoning. In the other, it's a consequence of somebody coercing me into doing something.
+
+Perhaps that distinction is more relevant to our everyday conception of freedom than whether the particles in my brain obey deterministic equations.
+
+And perhaps the fact that my preferences have physical causes doesn't make them any less my preferences.
+
+Of course, there's plenty of room to object to this. I didn't necessarily choose the circumstances that produced my personality, my desires, or my particular method of reasoning.
+
+But what would it actually mean to make a decision completely independently of those things? A decision uninfluenced by everything that makes me who I am?
+
+I'm not sure that I'd recognize such a decision as my own.
+
+There's one final distinction I want to make, because I think it's relatively easy to confuse determinism with fatalism.
+
+If everything is predetermined, it might seem reasonable to conclude that there's no point in attempting to influence the future.
+
+Why bother studying for an exam if the grade I'm going to receive has already been determined?
+
+But this reasoning overlooks something fairly important: the act of studying might be one of the events responsible for determining that grade.
+
+Determinism doesn't necessarily imply that an outcome will occur regardless of what you do. It implies that what you do is itself a consequence of prior circumstances.
+
+Your deliberation, your effort, and even your uncertainty about what to do are all physical processes capable of influencing what happens next.
+
+They aren't occurring outside of the system.
+
+They're part of it.
+
+And I find that somewhat reassuring.
+
+Whether the universe has one predetermined future, a collection of possible futures, or a multitude of simultaneously unfolding ones, the process by which I contemplate and make decisions is still something that actually occurs within it.
+
+I still have to think about what to do tomorrow.
+
+And perhaps the most interesting question isn't whether Laplace's demon could predict my decisions before I make them, but whether the ability to predict something necessarily makes it any less meaningful.
+
+After all, knowing precisely why a piece of music makes me feel something doesn't diminish the experience of listening to it.
+
+I'm not entirely sure why the same shouldn't be true of understanding the physical processes responsible for the rest of my life.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

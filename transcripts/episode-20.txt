@@ -1,0 +1,353 @@
+[SFX: A cash register opens, a receipt is printed, and a mobile phone is taken out of its packaging and switched on.]
+
+Suppose, for whatever reason, you've decided that you'd like to use the internet without anybody knowing who you are.
+
+You walk into an electronics store, purchase a relatively inexpensive phone, and pay for it in cash. You haven't provided the cashier with your name, your email address, or any information about your bank account.
+
+As far as you're concerned, there's virtually nothing connecting you to this particular phone.
+
+Except that the store may have a record of the transaction. The phone has identifiers distinguishing it from other phones. There might be surveillance footage of you standing at the cash register at the precise moment the transaction occurred.
+
+Individually, none of these things necessarily tells somebody very much about you.
+
+Collectively, however, they might be sufficient to establish a relationship between you and a device you've never attached your name to.
+
+And what I find particularly interesting about this little thought experiment is that you haven't even connected the phone to the internet yet.
+
+I'm Sanjaya, and today I'll be talking about privacy, and why maintaining anonymity in an increasingly interconnected world has become such a mathematically interesting problem.
+
+Okay, so I'd like to begin with a question.
+
+How much information would somebody actually need to distinguish you from every other person on the planet?
+
+Your name might be a reasonable starting point. But there are presumably other people who share your name. Your date of birth would narrow things down considerably, as would the city in which you were born.
+
+Eventually, by introducing enough information, we'd arrive at a description that applies exclusively to you.
+
+But what's particularly interesting is that none of the information constituting that description necessarily needs to be particularly personal.
+
+To illustrate what I mean, I want to discuss a rather fascinating experiment involving Netflix.
+
+In 2006, Netflix announced a competition offering a million dollars to anybody capable of substantially improving the accuracy of its movie recommendation algorithm.
+
+To facilitate the competition, the company released a dataset containing approximately a hundred million movie ratings from nearly half a million subscribers.
+
+Obviously, there were some concerns about releasing this quantity of information about individual people. So Netflix removed the subscribers' names and replaced them with numerical identifiers.
+
+You could see that user number whatever had given a particular movie four stars, but you didn't know who that user was.
+
+Or at least, that was the idea.
+
+In 2008, two computer scientists, Arvind Narayanan and Vitaly Shmatikov, published a paper demonstrating that some of these supposedly anonymous records could be associated with actual people.
+
+Their reasoning was remarkably straightforward.
+
+While there are probably millions of people who enjoyed The Matrix, there are considerably fewer people who enjoyed The Matrix, gave a mediocre review to a relatively obscure French documentary, and expressed particularly strong opinions about a handful of otherwise unrelated films.
+
+Our individual preferences, despite frequently being shared by other people, can collectively form a combination that is extraordinarily distinctive.
+
+By examining publicly available movie ratings on IMDb, the researchers were able to establish links to certain anonymous Netflix records, potentially revealing information that those users hadn't intended to make public.
+
+And this raises an interesting question about what actually constitutes identifying information.
+
+Is my name identifying information?
+
+Obviously.
+
+But what about my opinion of a French documentary?
+
+Well, under the right circumstances, apparently that is too.
+
+And this phenomenon becomes considerably more interesting when we start examining the ways human beings move around.
+
+In 2013, researchers examined fifteen months of anonymized mobile phone location records associated with approximately one and a half million people.
+
+They wanted to determine how much information about an individual's movements was necessary to distinguish their records from everybody else's.
+
+As it turns out, in that particular dataset, knowing the approximate locations of somebody at just four different moments in time was sufficient to uniquely distinguish ninety-five percent of the mobility records.
+
+Four moments.
+
+Now, uniquely distinguishing someone's records isn't quite the same thing as discovering their name. You still need some additional information connecting those records to an actual person.
+
+Nevertheless, it demonstrates how little information might be necessary to make an individual stand out from an enormous population.
+
+And I find this particularly fascinating because most of the places I visit throughout my day aren't particularly unusual.
+
+I go to school. I go to grocery stores. I go to restaurants that thousands of other people visit.
+
+But the particular combination of places I visit, the times at which I visit them, and the relationships between those visits are considerably more distinctive.
+
+In a sense, my movements constitute a sort of fingerprint.
+
+Except that, unlike an actual fingerprint, I'm continually producing new versions of it as I go about my life.
+
+Now, let's return to the phone we purchased at the beginning of the episode.
+
+One of the more interesting limitations of attempting to make a mobile phone anonymous is that some of its fundamental capabilities depend on establishing relationships with physical infrastructure.
+
+A mobile phone needs to communicate with cellular towers in order to access a cellular network. Wi-Fi requires communication with nearby networking equipment.
+
+These interactions can generate records about the presence of a device in a particular environment, even without an application explicitly requesting your GPS coordinates.
+
+And depending on what information is being collected, retained, and subsequently combined, patterns can begin to emerge.
+
+The phone doesn't necessarily need to know your name to accumulate information about your routine.
+
+Which brings me to a fairly important distinction.
+
+There's a difference between anonymity and confidentiality.
+
+Suppose I'm having a conversation with a friend using a messaging service that employs end- to-end encryption.
+
+Depending on the implementation, the service provider may be incapable of reading the contents of our conversation.
+
+That's a genuinely valuable privacy protection.
+
+But the contents of a conversation aren't necessarily the only interesting things about it.
+
+[AUDIO: Two indistinct, muffled voices having a conversation. Gradually remove the voices, leaving only the sounds of a call connecting, a clock ticking, and the call disconnecting.]
+
+Even if you're incapable of understanding a single word of what was said, information about when the communication occurred, how long it lasted, and which accounts were involved might still tell you something.
+
+This kind of information is generally referred to as metadata.
+
+Imagine discovering that two people who previously communicated only occasionally have begun calling one another every evening.
+
+You don't know what they're talking about.
+
+Nevertheless, you've acquired some potentially meaningful information about their relationship.
+
+And if you were able to observe the corresponding patterns of communication between thousands of other people, you might begin to develop an understanding of the social structure of an entire population without reading the contents of their conversations.
+
+Of course, different messaging services retain different kinds and quantities of metadata. Some are specifically designed to minimize it.
+
+But the underlying distinction is fascinating.
+
+You can learn something about what people are doing without necessarily knowing what they're saying.
+
+And this brings me to a question I've been thinking about.
+
+Why exactly is there such an enormous commercial interest in collecting all of this information?
+
+Well, consider the following.
+
+Suppose I'm operating a coffee shop.
+
+I'm trying to figure out where to establish another location, and somebody offers to sell me information about the movements of several thousand people who regularly visit coffee shops throughout the city.
+
+I might be able to identify neighborhoods containing a substantial number of potential customers, determine which locations are attracting the most business, and develop a more informed understanding of my competition.
+
+From my perspective, this information is extraordinarily valuable.
+
+And there's an entire industry dedicated to acquiring and distributing it.
+
+These companies are generally referred to as data brokers.
+
+Rather than necessarily developing a relationship with the people whose information they're collecting, they can acquire information from other businesses, combine it with existing datasets, and make the resulting information available to their clients.
+
+In January of 2024, the Federal Trade Commission announced a settlement involving a location data broker called X-Mode and its successor, Outlogic.
+
+According to the FTC's complaint, the company had acquired location information from mobile applications, including applications developed by other businesses that incorporated its software.
+
+The resulting data could reveal visits to medical clinics, places of worship, and domestic abuse shelters.
+
+And what's particularly interesting is that the people generating this information might have had virtually no awareness of the existence of the company collecting it.
+
+Their relationship was with an application they'd installed on their phone.
+
+The application, meanwhile, had relationships of its own.
+
+But perhaps one of the more absurd examples of this problem involves a piece of software that many people installed specifically because they were concerned about their privacy.
+
+Antivirus software.
+
+In June of 2024, the FTC finalized a settlement requiring the cybersecurity company Avast to pay sixteen and a half million dollars and prohibiting it from selling or licensing browsing data for advertising purposes.
+
+According to the FTC, Avast had collected detailed information about people's browsing activity through its software and sold that information through a subsidiary, despite having marketed products that would protect users from online tracking.
+
+I find that rather extraordinary.
+
+Imagine purchasing a set of curtains because you're concerned about people looking into your bedroom, only to discover that the curtain manufacturer has been keeping records of what's happening inside it.
+
+But beyond the irony of this particular example, there's a more fundamental problem.
+
+How am I supposed to make an informed decision about the privacy implications of using a particular technology when understanding those implications requires knowledge of a collection of organizations I've never even heard of?
+
+And increasingly, the information those organizations are interested in acquiring isn't limited to information I've explicitly provided.
+
+In 2013, researchers Michal Kosinski, David Stillwell, and Thore Graepel published a study examining the Facebook likes of more than fifty-eight thousand volunteers.
+
+They were interested in determining whether machine-learning models could infer personal characteristics from the things people expressed an interest in online.
+
+And under the conditions of their study, the models were able to make surprisingly effective predictions about characteristics ranging from political affiliation to aspects of people's personalities.
+
+What's particularly interesting about this is that the things somebody likes on Facebook don't necessarily have any obvious relationship to the characteristics being predicted.
+
+The model can identify statistical relationships between preferences and personal attributes that the people expressing those preferences might be completely unaware of.
+
+In other words, I can inadvertently communicate information without understanding that I've communicated it.
+
+But there's another complication here.
+
+What if the information somebody deduces about me is wrong?
+
+Suppose a model analyzes my browsing activity and determines that I'm experiencing some particular medical problem.
+
+Perhaps I've been researching it because a friend was recently diagnosed with it. Perhaps I'm writing an article about it. Perhaps I simply found the subject interesting.
+
+Regardless, the model has developed a conception of me.
+
+And if that conception subsequently informs the advertisements I'm presented with, the products I'm offered, or decisions an institution makes about me, it can acquire consequences in the real world.
+
+Even if it bears very little resemblance to reality.
+
+I find this a particularly interesting inversion of the conventional privacy problem.
+
+Traditionally, we worry about somebody obtaining information about us that we would prefer they didn't know.
+
+But perhaps we should also worry about somebody obtaining information about us that isn't actually true.
+
+Particularly if we're never afforded an opportunity to discover that the information exists, let alone dispute it.
+
+Now, at this point, you might be thinking that none of this is particularly concerning if you haven't done anything wrong.
+
+And I think that's a fairly understandable response.
+
+But I'd like to try another thought experiment.
+
+Imagine that somebody approaches you and offers to pay you a considerable amount of money in exchange for access to a live camera installed in your bedroom.
+
+The camera won't be made available to the public. The person operating it has no intention of blackmailing you, and you can be reasonably certain that nothing illegal is going to happen in your bedroom.
+
+Would you accept the offer?
+
+Maybe, depending on how much money we're talking about.
+
+But I suspect that even if you did accept it, your experience of inhabiting your bedroom would change considerably.
+
+You might behave a little differently. You might become more conscious of the things you say to yourself, the way you move around, or the seemingly insignificant things you spend your time doing.
+
+The camera hasn't physically restricted your ability to do any of those things.
+
+Nevertheless, its presence has altered the circumstances under which you're doing them.
+
+And there's some interesting empirical evidence of a related phenomenon occurring on the internet.
+
+In 2016, legal scholar Jonathon Penney published a study examining traffic to certain Wikipedia articles before and after Edward Snowden's revelations concerning American government surveillance in 2013.
+
+Penney found a significant decline in visits to articles concerning subjects that people might perceive as sensitive in the context of government monitoring.
+
+Now, the study couldn't establish precisely what every individual reader was thinking. But the pattern was consistent with something researchers refer to as a chilling effect.
+
+The possibility of being observed can discourage people from engaging in activities they would otherwise feel comfortable pursuing.
+
+And I find this particularly concerning in relation to intellectual curiosity.
+
+Think about some of the things you might have looked up over the past few years.
+
+You've probably researched arguments you disagree with, unfamiliar political ideologies, strange medical conditions, and all sorts of things that, taken out of context, might communicate a fairly misleading impression of who you are.
+
+But the opportunity to explore those things without having to explain yourself is a rather important component of developing an independent understanding of the world.
+
+If I become increasingly concerned with what my curiosity might communicate about me, I might become a little less curious.
+
+And the interesting thing about that consequence is that it's extraordinarily difficult to measure.
+
+How do you count the questions somebody decided not to ask?
+
+There's a conception of privacy developed by philosopher Helen Nissenbaum that I find particularly useful here.
+
+It's called contextual integrity.
+
+Imagine going to see a doctor and providing them with some fairly intimate information about your body.
+
+You don't necessarily consider that a violation of your privacy. In fact, you're deliberately providing the information because it allows the doctor to help you.
+
+But imagine subsequently discovering that your doctor had been providing that same information to the person responsible for interviewing you for a job.
+
+The information itself hasn't changed. And you've already voluntarily disclosed it to another human being.
+
+What's changed is the context in which it exists.
+
+The relationship between you and your doctor afforded the information a particular purpose, and that purpose doesn't necessarily extend to other people.
+
+Nissenbaum's approach suggests that privacy involves respecting the circumstances under which information is communicated, rather than simply preventing information from being communicated at all.
+
+And I think this is a considerably more useful way of thinking about privacy in a world where refusing to share any information about yourself would make it virtually impossible to participate in society.
+
+I want my doctor to know things about me.
+
+I want my friends to know things about me.
+
+And frankly, I quite appreciate that my music streaming service knows enough about my musical preferences to recommend things I might enjoy.
+
+What I don't necessarily want is for all of those relationships to collapse into a single relationship with an institution capable of combining everything.
+
+Because the things I'm comfortable communicating in one context aren't necessarily things I'm comfortable communicating in another.
+
+But there's one final aspect of privacy that I find particularly fascinating, and it offers a somewhat more optimistic perspective on all of this.
+
+Is it possible to learn something about a population without learning something substantial about the individuals constituting it?
+
+In 2020, the United States Census Bureau faced a version of precisely this problem.
+
+The census collects information that's enormously valuable for understanding the demographic and economic characteristics of the country.
+
+But publishing highly detailed statistics can introduce the possibility of somebody reconstructing information about the individual people who participated in it.
+
+To address this problem, the Census Bureau implemented a mathematical framework known as differential privacy in some of its published data products.
+
+One way of understanding the underlying principle is to imagine the following situation.
+
+I'm conducting a survey of several thousand people, and I'm interested in determining what proportion of them have done something they're uncomfortable admitting to.
+
+Rather than asking everybody to answer the question directly, I give each participant a coin.
+
+If the coin lands on heads, they answer the question truthfully.
+
+If it lands on tails, they flip the coin again and answer yes or no according to that second flip, regardless of the truth.
+
+[SFX: A coin flips and lands. After a brief pause, several more coins are heard being flipped.]
+
+Now, if somebody tells me they've done the thing I'm asking about, I have no way of knowing whether they've actually done it or whether the coin instructed them to say they had.
+
+But if I conduct this experiment with enough people, I can mathematically account for the influence of the random answers and estimate the actual proportion of people who've done it.
+
+I've acquired information about the population while deliberately introducing uncertainty about the individuals constituting it.
+
+This particular technique is called randomized response. Differential privacy formalizes a related principle, limiting how much a released result can reveal about any individual's participation in the underlying dataset.
+
+And I think there's something quite beautiful about this approach.
+
+For much of the history of information technology, we've attempted to develop increasingly sophisticated methods of eliminating uncertainty from information.
+
+But here, we're deliberately introducing uncertainty into it.
+
+Not because we're incapable of obtaining a more precise answer, but because there might be something valuable about our inability to do so.
+
+Of course, the existence of technologies like differential privacy doesn't resolve the enormous collection of economic, political, and social problems associated with surveillance.
+
+But it does suggest that the relationship between technological advancement and the disappearance of privacy isn't necessarily inevitable.
+
+We can make deliberate decisions about what our technologies should and shouldn't allow us to know.
+
+And I think that brings me back to the question we began this episode with.
+
+Is it possible to exist without leaving any trace of your existence?
+
+Probably not, at least if you intend to participate in the modern world.
+
+But I'm not entirely convinced that leaving no trace is what we should be aspiring toward in the first place.
+
+Perhaps the more important question is whether every trace we leave behind ought to be available for somebody to collect, interpret, and incorporate into a permanent conception of who we are.
+
+Because one of the things I find particularly valuable about being a human being is my ability to change.
+
+I can develop an interest in something, subsequently lose interest in it, entertain a ridiculous idea, change my mind about it, and eventually become somebody who bears relatively little resemblance to the person I was several years ago.
+
+And I wonder whether a society extraordinarily proficient at remembering everything about its inhabitants might become considerably less proficient at allowing them to become different people.
+
+Perhaps one of the most important things privacy affords us is the opportunity to become somebody without first having to explain who we were.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

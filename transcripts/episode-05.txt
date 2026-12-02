@@ -1,0 +1,215 @@
+[Footsteps along a gravel path, birds chirping, and the occasional sound of passing cyclists. The sound of irregular splashing becomes increasingly audible as the footsteps slow to a stop.]
+
+You're walking through a park on your way to a friend's birthday party. You've bought yourself a particularly nice pair of shoes for the occasion, and this is your first time wearing them.
+
+As you're walking past a small pond, you notice something moving around in the water. Upon closer inspection, you realize it's a child, probably no more than three or four years old, struggling to keep their head above the surface.
+
+You look around for their parents, but there doesn't seem to be anybody nearby. The pond is shallow enough that you could quite comfortably stand in it. You could save the child in a matter of seconds.
+
+Unfortunately, this would completely ruin your shoes.
+
+What do you do?
+
+Now, I imagine most of you are slightly insulted that I've even bothered asking this question.
+
+But bear with me, because depending on how you answer the next few questions, you might find yourself morally obligated to give away a considerable portion of everything you own.
+
+I'm Sanjaya, and today I'll be talking about a rather unsettling thought experiment devised by the Australian philosopher Peter Singer.
+
+In November of 1971, Singer began writing an essay in response to the humanitarian crisis unfolding in East Bengal, in what would become Bangladesh. Millions of people had been displaced amid war, poverty, and the aftermath of a devastating cyclone. Singer was particularly troubled by the relatively limited response of individuals and governments in wealthier countries.
+
+Rather than constructing an argument around some elaborate philosophical conception of morality, however, he began with two remarkably intuitive assumptions.
+
+The first was that human suffering and preventable death are bad.
+
+The second was that if we have the ability to prevent something bad from happening, and doing so doesn't require us to sacrifice anything of comparable moral importance, we have an obligation to prevent it.
+
+Seems reasonable enough.
+
+And this is where Singer introduces the drowning child. The reason we're obligated to enter the pond is that the value of our clothing is negligible relative to the value of a human life.
+
+But let's start modifying the circumstances a little bit.
+
+Suppose that, instead of being a few feet away from the child, you're standing on the opposite side of the pond. You have to walk around it before you can reach them.
+
+Does this diminish your obligation?
+
+Probably not.
+
+What if the child is considerably farther away, and rather than physically retrieving them yourself, you have the ability to pay somebody nearby to do it for you?
+
+Assuming the cost and outcome remain the same, it seems difficult to argue that this makes much of a difference either.
+
+Okay. Let's change one more thing.
+
+Instead of drowning, the child is at risk of dying from a preventable disease. And instead of paying somebody to enter a pond, you're paying for the distribution of medication that could prevent the disease.
+
+At what point, exactly, did saving the child's life become optional?
+
+Because somewhere in that sequence of modifications, we've transitioned from an action that virtually everybody would consider morally obligatory to one that we generally consider an act of exceptional generosity.
+
+And yet, it's surprisingly difficult to identify the precise moment at which that transition should have occurred.
+
+This is the essence of Singer's argument.
+
+He challenges the conventional distinction between morality and charity. We generally condemn people who actively harm others, but regard people who go out of their way to help others as particularly admirable. Those who do neither occupy a comfortable middle ground that we associate with being a reasonably decent human being.
+
+Singer isn't entirely convinced that this middle ground exists.
+
+Now, something I find particularly interesting about the drowning child is that its persuasiveness depends considerably on our ability to imagine the child.
+
+And there's some fascinating psychological research on this subject.
+
+In 2007, researchers Deborah Small, George Loewenstein, and Paul Slovic published a series of experiments examining how people's willingness to donate money changed depending on the information they received about the people they were helping.
+
+In one experiment, participants were given information about widespread food shortages in Africa. They were then presented with the opportunity to donate some money.
+
+On average, they donated a dollar and fourteen cents.
+
+Another group received information about an individual seven-year-old girl from Mali named Rokia, who was experiencing extreme poverty.
+
+They donated an average of two dollars and thirty-eight cents.
+
+This phenomenon is known as the identifiable victim effect. We're often considerably more willing to help someone whose individual circumstances we can imagine than we are to help people represented by statistics.
+
+But the researchers did something particularly interesting with a third group of participants.
+
+They gave them both sets of information.
+
+Now, intuitively, you'd think this would be the most compelling appeal of the three. Not only do you understand Rokia's individual circumstances, but you've also been made aware of the tremendous scale of the problem.
+
+Instead, donations fell to an average of a dollar and forty-three cents.
+
+Providing people with additional information about human suffering actually diminished their willingness to help.
+
+Which makes me wonder whether one of the limitations of human empathy is that it doesn't scale particularly well.
+
+We can imagine what it's like for one person to lose their home. We can probably imagine what it's like for five people to lose their homes. But what does it actually feel like to contemplate a million people losing their homes?
+
+I can intellectually comprehend the number one million. I can't experience an emotional response a million times greater than the one I'd experience for a single person.
+
+And there's an interesting implication here for the way we consume news.
+
+A journalist attempting to communicate the severity of a humanitarian crisis might be more effective at eliciting a response from their audience by focusing on the experiences of one family than by conveying the experiences of thousands of families.
+
+The unfortunate consequence is that people whose stories are particularly accessible, compelling, or relatable to us might receive considerably more assistance than people whose circumstances are objectively worse.
+
+Our capacity for empathy, one of the things we tend to regard as fundamental to our morality, might also be responsible for some of its inconsistencies.
+
+But let's return to the pond for a moment, because I want to introduce a complication of my own.
+
+[The footsteps and park ambience from the opening return, with the same splashing sound.]
+
+You've just saved the child. Your shoes are ruined, you're soaking wet, and you've missed your friend's birthday party.
+
+The following morning, you walk past the pond again.
+
+And there's another child drowning in it.
+
+Naturally, you save that child as well.
+
+The next morning, there's another one.
+
+And another one the morning after that.
+
+At some point, your entire life begins to revolve around the fact that there's a child drowning in this pond every single morning.
+
+You can't go on vacation. You can't sleep in. You can't make plans that involve being anywhere else at that particular time of day.
+
+And interestingly, despite the considerable inconvenience this has collectively imposed upon your life, it's still very difficult to justify allowing any one of these children to drown.
+
+The argument that persuaded you to enter the pond on the first day applies equally well to the thousandth.
+
+This is where Singer's argument becomes considerably more unsettling.
+
+The problem with global poverty is that there isn't necessarily a point at which you've finished helping. After making one donation, there are still other people you could help with the money you have remaining.
+
+If I decide against buying a particularly expensive guitar and instead donate the money, why shouldn't I also give up going out to dinner? Or going on vacation? Or purchasing the slightly cheaper guitar I was planning on buying instead?
+
+Each of these individual sacrifices might appear insignificant when compared to the suffering they could prevent. Taken collectively, however, they could fundamentally alter the kind of life I'm able to lead.
+
+Philosophers refer to this general problem as the demandingness objection.
+
+And in 1982, a philosopher named Susan Wolf published an essay called Moral Saints, in which she approached the problem from a particularly interesting angle.
+
+Wolf asks us to imagine somebody whose every decision is informed by the desire to be as morally good as possible.
+
+What would such a person actually be like?
+
+Well, they probably wouldn't dedicate much of their life to becoming exceptionally good at playing the guitar. They probably wouldn't spend hours developing an encyclopedic knowledge of nineteenth-century literature, or attempting to perfect a particularly complicated pasta recipe.
+
+These are things that require considerable amounts of time, energy, and sometimes money, all of which could conceivably be put toward something more morally consequential.
+
+But these seemingly frivolous pursuits are also responsible for much of what we find interesting about other human beings.
+
+I mean, think about your closest friend. How many of the things you find particularly endearing about them have anything to do with their moral character?
+
+Perhaps they have an inexplicably extensive knowledge of obscure species of mushrooms. Perhaps they have a particularly terrible sense of humor. Perhaps they're really good at impersonating your math teacher.
+
+Wolf's argument is that there are aspects of a worthwhile human existence that aren't adequately captured by the pursuit of moral goodness. And that a life exclusively devoted to the latter might actually be a rather impoverished one.
+
+What I find fascinating about this objection is that it doesn't necessarily identify a logical flaw in Singer's reasoning. Rather, it challenges whether morality ought to have absolute authority over the way we live our lives in the first place.
+
+But there's another response to Singer that I find equally compelling.
+
+Suppose that, on your fifteenth consecutive morning of rescuing children from the pond, you notice that several other people have been walking past it without doing anything.
+
+You could spend the rest of your life compensating for their negligence. Or you could attempt to devise a system in which everyone collectively assumes some responsibility for what happens at the pond.
+
+The philosopher Liam Murphy has argued that we should understand our obligations to help others as part of a collective responsibility. Under his approach, the fact that other people fail to fulfill their responsibilities doesn't automatically mean that those who do comply should be expected to compensate indefinitely.
+
+And this raises a much larger question about how we've chosen to address humanitarian problems.
+
+Why is the distribution of lifesaving medication to a child in another country something that might depend on whether I happen to be feeling particularly generous while scrolling through my phone?
+
+We generally don't finance our local fire departments by showing residents photographs of burning houses and hoping they'll voluntarily contribute enough money to keep the firefighters employed.
+
+We've established institutions that distribute that responsibility across society.
+
+And perhaps part of addressing global poverty involves developing institutions that are capable of doing something similar. Institutions that don't rely quite so heavily on the rather inconsistent emotional responses of individual human beings.
+
+After all, if children keep falling into the same pond, at some point somebody should probably build a fence.
+
+Of course, the difficulty with appealing to collective responsibility is that the child who needs rescuing today can't necessarily afford to wait for everyone to agree on how the rescue should be financed.
+
+And so the individual dilemma remains.
+
+Interestingly, Singer himself has acknowledged the practical limitations of expecting people to adhere to an extraordinarily demanding moral standard. In his 2009 book The Life You Can Save, he proposed a more achievable system of charitable giving, in which people contribute a portion of their income according to what they can reasonably afford.
+
+A somewhat imperfect standard that millions of people actually follow might accomplish considerably more than a theoretically perfect standard that almost nobody follows.
+
+But there's one final aspect of the drowning child that I want to touch on.
+
+Imagine saving a child from that pond.
+
+The child's parents might eventually find you. You might receive a phone call thanking you. You'd go home with a pair of ruined shoes and a fairly extraordinary story to tell your family over dinner.
+
+You'd probably remember it for the rest of your life.
+
+Now imagine contributing money toward a highly effective disease prevention program.
+
+You might help finance the distribution of medication to hundreds of people. Somewhere among them might be a child who would otherwise have died.
+
+But you'll never know which one.
+
+More importantly, the child's family might never know either. From their perspective, nothing particularly extraordinary happened. Their child simply didn't get severely ill that year.
+
+There's no dramatic moment of rescue, no story to tell, and no particular reason for anybody to express gratitude toward you.
+
+The success of the intervention is characterized by the absence of an event.
+
+And I wonder how much of our willingness to do good is contingent upon our ability to actually witness ourselves doing it.
+
+[A brief reprise of the pond ambience. This time, there is no splashing. Just birds, wind, and passing footsteps.]
+
+I don't know how much of my life I'm willing to sacrifice in pursuit of being a morally better person. And I don't know that Singer has provided an entirely satisfactory answer to that question.
+
+What he has done, however, is made it considerably more difficult for me to accept my own moral intuitions without interrogating them.
+
+Because when I imagine myself walking past that pond, I'm absolutely certain that I'd save the child. I'd like to think that anybody would.
+
+It's only when the pond is replaced by something a little less tangible that I begin to find the question difficult.
+
+And I'm still not entirely sure why.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

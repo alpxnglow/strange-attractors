@@ -1,0 +1,317 @@
+[SFX: An alarm goes off. A weather forecast plays, followed by a camera shutter, the sound of a song beginning, a GPS navigation instruction, and a series of incoming messages. Allow the sounds to accumulate until they become slightly overwhelming.]
+
+Twenty-five years ago, the things you just heard would have required several different objects.
+
+An alarm clock, a radio, a camera, a portable music player, a navigation system, and a telephone.
+
+Today, I can do all of those things using an object that fits into the back pocket of my jeans.
+
+And while that in itself is a fairly extraordinary technological accomplishment, I think the more interesting consequences of the smartphone have relatively little to do with the things it's capable of doing.
+
+Consider the last time you agreed to meet a friend somewhere. Did you establish precisely where and when you were going to meet? Or did you agree on a relatively vague arrangement, operating under the assumption that you'd figure out the details when you got there?
+
+Interestingly enough, the invention of a piece of technology has altered the amount of information we consider necessary to make a promise to another human being.
+
+And I wonder how many other aspects of our behavior have been similarly influenced without us really noticing.
+
+I'm Sanjaya, and today I'll be attempting to imagine a world in which smartphones were never invented.
+
+Now, before we begin, I want to establish a few parameters for this hypothetical universe.
+
+Computers still exist. The internet still exists. We still have artificial intelligence, social media, digital cameras, and mobile phones capable of making calls and sending messages.
+
+The one thing that hasn't happened is the widespread convergence of all these technologies into a single portable device with constant access to the internet.
+
+Obviously, there's something a little implausible about this premise. Given the trajectory of technological development, somebody would presumably have attempted to combine these things eventually.
+
+But let's pretend that, for whatever reason, nobody did.
+
+What would the world actually look like?
+
+Well, to begin with, I don't think it would necessarily look particularly outdated.
+
+In fact, some technologies might be considerably more sophisticated than they are today.
+
+Take portable music players, for instance.
+
+Throughout the early two-thousands, technology companies were competing to develop increasingly sophisticated devices dedicated exclusively to playing music.
+
+Apple introduced the iPod in 2001, and within a few years, you could purchase a device capable of storing thousands of songs, complete with album artwork, playlists, and a relatively intuitive interface.
+
+Now imagine that the portable music player had remained a sufficiently profitable product category to justify another twenty years of intense competition.
+
+What might a modern iPod look like?
+
+Perhaps we'd have devices with extraordinarily sophisticated audio processors, tactile controls that allowed us to navigate enormous music libraries without looking at a screen, and batteries capable of lasting several weeks.
+
+And presumably, companies developing digital cameras, handheld gaming consoles, and portable navigation systems would have been competing for similarly lucrative markets.
+
+The world might be populated by considerably more specialized pieces of technology.
+
+And there's an interesting distinction between interacting with a collection of specialized objects and interacting with one object capable of performing virtually every function.
+
+If I pick up a camera, I'm probably going to take a photograph.
+
+If I pick up a guitar, I'm probably going to play music.
+
+But when I pick up my phone to change the song I'm listening to, there's a decent chance that I'll spend the next fifteen minutes doing something that has absolutely nothing to do with music.
+
+The object I've picked up doesn't necessarily afford me any indication of what I'm going to end up doing with it.
+
+And I think that fundamentally changes the psychology of interacting with an object.
+
+In January of 2007, when Steve Jobs introduced the original iPhone, he presented it as the combination of three products: an iPod, a telephone, and a device for accessing the internet.
+
+What interests me about this is that, nearly two decades later, those three activities have become remarkably difficult to separate from one another.
+
+I might discover a song through a video my friend sent me, listen to it while having a conversation with somebody else, look up the artist, and subsequently receive advertisements for their upcoming concert.
+
+What were once relatively distinct activities have become components of a single, continuous experience.
+
+And I wonder what the cultural consequences of keeping them separate might have been.
+
+Consider photography.
+
+If you were going on vacation before smartphones became commonplace, you might deliberately bring a camera with you. You'd already made a decision about the kinds of circumstances in which you anticipated wanting to take photographs.
+
+Today, that decision is largely unnecessary.
+
+I have a camera with me when I'm going somewhere interesting, when I'm sitting in class, when I'm buying groceries, and when I'm having a conversation with a friend.
+
+And the consequence is that an enormous number of events that previously wouldn't have been documented are now being documented.
+
+Some of those events are extraordinarily mundane.
+
+I don't imagine many people in 1995 were taking photographs of their parking spaces so they could remember where they'd left their cars.
+
+But some of them are enormously consequential.
+
+In 2021, the Pulitzer Prize Board awarded a special citation to Darnella Frazier, who, at seventeen years old, had recorded the murder of George Floyd using her phone.
+
+The footage became instrumental in bringing international attention to what had happened.
+
+And while citizen journalism existed considerably before smartphones, there's a fairly significant difference between a world in which ordinary people can acquire the equipment necessary to document an event and a world in which they're already carrying that equipment when the event unexpectedly occurs.
+
+In our hypothetical universe, how many events of enormous historical significance would never have been recorded?
+
+How many instances of misconduct would have gone undocumented? How many accounts of what had transpired would have remained dependent upon the testimony of the people involved?
+
+Of course, there's another side to that.
+
+Because in a world where everybody carries a camera, you also inhabit a world in which somebody else is almost always capable of recording you.
+
+An embarrassing thing you do in public can potentially become a permanent component of your online identity.
+
+And so, rather paradoxically, the same technology that has made it considerably easier to hold powerful institutions accountable has also made it considerably harder for ordinary people to be forgotten.
+
+But let's move on to something a little less dramatic.
+
+[SFX: The sound of walking through a busy city. A navigation voice says, “In two hundred feet, turn left.” After a few seconds, repeat with a different set of directions.]
+
+I want you to imagine visiting an unfamiliar city without a smartphone.
+
+You could still navigate using a dedicated GPS device. You could print out directions, purchase a map, or research the places you want to visit beforehand.
+
+But suppose you've done none of those things.
+
+You might actually have to ask somebody where you are.
+
+And while that might not strike you as a particularly consequential difference, I wonder how much of my experience of interacting with unfamiliar environments has been shaped by my ability to avoid doing precisely that.
+
+Before visiting a restaurant, I can look at photographs of its interior, examine its menu, read several hundred people's assessments of the food, and determine precisely how long it'll take me to get there.
+
+By the time I actually enter the restaurant, I've already developed a fairly elaborate conception of what the experience is supposed to be like.
+
+I find it interesting that we've become extraordinarily good at acquiring information about experiences before having them.
+
+And in doing so, we've become considerably better at avoiding disappointing experiences.
+
+But perhaps we've also become better at avoiding surprising ones.
+
+There's actually some interesting research into the way digital navigation influences our understanding of physical environments.
+
+In 2020, neuroscientists Louisa Dahmani and Véronique Bohbot published a study examining fifty regular drivers and their experiences using GPS navigation.
+
+They found that greater habitual GPS use was associated with poorer performance on tasks involving spatial memory and independent navigation.
+
+A small follow-up study conducted three years later found a similar relationship between continued GPS use and declining spatial memory performance.
+
+Now, this doesn't necessarily mean that GPS is making everybody worse at navigating. The study was relatively small, and establishing causation is difficult.
+
+But the underlying mechanism is fairly intuitive.
+
+If I'm following directions telling me exactly when to turn, I don't necessarily need to develop an understanding of the relationship between the street I'm currently on and the other streets surrounding it.
+
+I've successfully traveled through an environment without necessarily learning very much about it.
+
+And I wonder how many places I visit regularly would feel completely unfamiliar to me if I were suddenly deprived of the instructions telling me how to navigate them.
+
+Interestingly, though, I think some of the most substantial differences in a world without smartphones wouldn't involve the behaviors we'd have to relearn.
+
+They'd involve institutions having to reorganize themselves around the assumption that we didn't own one.
+
+Imagine you've arrived at a restaurant.
+
+Instead of handing you a menu, somebody directs you toward a little square printed onto the table. They expect you to own a camera, a screen, a computer, and a device capable of connecting to the internet.
+
+Now, from the perspective of the restaurant, this is extraordinarily convenient. They can modify their menu without reprinting anything. They don't need to maintain physical copies of it.
+
+But what's particularly interesting about this arrangement is that some of the infrastructure necessary to operate the restaurant is being supplied by you.
+
+And the same thing has happened in an enormous number of other industries.
+
+Airlines can issue digital boarding passes because they expect passengers to supply their own screens. Public transportation systems can communicate schedule changes through applications. Businesses can authenticate customers by sending information to devices those customers have already purchased.
+
+The smartphone has effectively become a little piece of privately owned public infrastructure.
+
+And this is part of what makes giving it up considerably more complicated than simply deciding you're tired of using it.
+
+In 2025, the Pew Research Center reported that sixteen percent of American adults owned a smartphone but didn't subscribe to a home broadband service.
+
+For many of these people, a smartphone isn't simply a more convenient alternative to another computer. It's their primary means of accessing the internet.
+
+And there are some particularly interesting examples of what mobile technology has accomplished outside the United States.
+
+In 2007, a mobile payment service called M-Pesa was launched in Kenya.
+
+It allowed people to deposit money with local agents and subsequently transfer that money using their mobile phones, even if they didn't have access to a conventional bank account.
+
+In 2016, economists Tavneet Suri and William Jack published research estimating that access to M-Pesa had helped lift approximately 194,000 Kenyan households out of poverty.
+
+And here's what's particularly interesting about M-Pesa in the context of our little thought experiment.
+
+It didn't originally require a smartphone.
+
+Its transactions could be conducted using the capabilities of relatively basic mobile phones.
+
+In other words, some of the most socially consequential applications of mobile technology might have developed in our hypothetical universe anyway.
+
+They just might have developed differently.
+
+Perhaps, instead of attempting to make every person carry a general-purpose computer, companies would have become considerably better at developing services accessible through ordinary text messages, physical terminals, and other inexpensive technologies.
+
+I find it interesting to contemplate the things we might have invented had we been unable to rely on the things we've already invented.
+
+But there's one aspect of the smartphone that I find considerably more difficult to imagine emerging in its absence.
+
+Our current relationship with time.
+
+[SFX: A bus stop. Passing vehicles, wind, and occasional footsteps. Allow the ambience to continue without music or narration for approximately eight seconds.]
+
+That was eight seconds.
+
+And if you were actually standing at a bus stop, eight seconds would constitute a fairly negligible portion of the time you'd spend waiting there.
+
+But I suspect some of you found that silence a little uncomfortable.
+
+One of the more interesting characteristics of the smartphone is that it's made virtually every moment of our lives potentially available for another activity.
+
+I can respond to an email while waiting for somebody to arrive. I can watch a video while waiting for food to cook. I can read an article while walking from one place to another.
+
+I've become remarkably efficient at eliminating the little intervals of time that would otherwise exist between the things I'm doing.
+
+But what exactly was happening during those intervals before we eliminated them?
+
+Perhaps I would've spent some of that time thinking about something that had happened earlier that day. Perhaps I would've initiated a conversation with somebody nearby. Perhaps I would've spent ten minutes developing an increasingly elaborate and completely useless hypothetical scenario in my head.
+
+And perhaps I would've just been bored.
+
+Now, there's a tendency to romanticize boredom as some extraordinarily productive mental state. I don't necessarily think that's warranted. Spending forty minutes waiting for a delayed bus is probably going to be unpleasant regardless of how much opportunity it affords you to contemplate your existence.
+
+Nevertheless, there's some interesting experimental evidence suggesting that our ability to access the internet at virtually any moment has psychological consequences.
+
+In 2025, researchers conducted a randomized experiment in which participants were asked to block internet access on their smartphones for two weeks.
+
+They could still make calls, send text messages, and use the internet on other devices.
+
+Interestingly enough, this is pretty close to the technological arrangement we've been imagining throughout this episode.
+
+The researchers found improvements in participants' reported well-being and mental health, as well as their performance on an objective test of sustained attention.
+
+But one of the statistics I find most interesting isn't actually related to any of those improvements.
+
+Of the 467 people who initially committed to blocking mobile internet for two weeks, only 119 successfully met the researchers' criteria for complying with the intervention.
+
+Roughly a quarter.
+
+And I don't think it's particularly useful to interpret this exclusively as evidence that the remaining participants lacked self-control.
+
+Because the technological environment they were attempting to withdraw from had already been designed around the assumption that they'd be participating in it.
+
+Their friends still expected them to receive messages. Their employers still expected them to access information. Their transportation systems, businesses, and social arrangements hadn't suddenly reorganized themselves.
+
+This is a fairly important distinction between a world in which I've decided not to own a smartphone and a world in which smartphones have never existed.
+
+In the former, I'm attempting to behave differently from virtually everybody around me.
+
+In the latter, there's no corresponding expectation of how I ought to behave in the first place.
+
+And I think that brings us to perhaps the most consequential thing the smartphone has changed.
+
+Our expectations of other people.
+
+Imagine sending somebody a letter in 1985 and not receiving a response for several days.
+
+You probably wouldn't find that particularly concerning.
+
+Now imagine sending somebody a message, seeing that they've read it, and not receiving a response for several days.
+
+The technological capabilities available to that person have fundamentally altered your interpretation of their behavior.
+
+Their failure to communicate can now be interpreted as a decision not to communicate.
+
+And what's interesting is that this process began before smartphones.
+
+Around the turn of the millennium, researchers Richard Ling and Birgitte Yttri studied the adoption of basic mobile phones in Norway.
+
+They described a phenomenon called micro-coordination: the ability to continuously modify the details of social arrangements through mobile communication.
+
+Rather than specifying exactly where and when to meet somebody, people could establish a provisional arrangement and refine it as circumstances changed.
+
+Smartphones have extended that process considerably.
+
+I can now share my precise location with a friend, observe how quickly they're approaching me, and estimate when they'll arrive without ever having a conversation with them.
+
+But in doing so, we've also acquired the ability to continuously evaluate one another's availability.
+
+And sometimes, I wonder whether the ability to be reached at any given moment has inadvertently become an obligation to be reachable.
+
+There's one final thing about our hypothetical universe that I find particularly fascinating.
+
+Imagine trying to explain the smartphone to somebody living in it.
+
+You tell them that you've invented a portable device capable of providing them with virtually any piece of information they could possibly want.
+
+It can translate languages, identify plants, compose music, communicate with people thousands of miles away, and guide them through unfamiliar environments.
+
+Naturally, they're quite impressed.
+
+But then you tell them that people regularly purchase little containers with electronic locks specifically designed to prevent themselves from accessing it.
+
+That there are applications dedicated to preventing people from using other applications.
+
+That some people pay considerable amounts of money to attend retreats whose principal appeal is the temporary absence of the device.
+
+I suspect they'd find our relationship with the technology rather difficult to understand.
+
+And frankly, I do too.
+
+I don't think I'd necessarily prefer to live in a world without smartphones. There are aspects of my life that have been profoundly enriched by the ability to access information and communicate with other people wherever I happen to be.
+
+But what interests me is that the smartphone has become so deeply embedded in our environment that it's difficult to distinguish the problems it solves from the problems that exist because everybody owns one.
+
+A digital boarding pass solves the problem of having to carry a piece of paper.
+
+An application that restricts my access to my phone solves a problem that didn't exist until I started carrying a computer everywhere.
+
+And a messaging application helps me accommodate a social expectation that the existence of messaging applications has partially created.
+
+I suppose what I find particularly fascinating about imagining a world without smartphones is that I can't really imagine myself existing within it.
+
+Not because I'd be incapable of functioning without my phone, but because so many aspects of my personality, my interests, my relationships, and the ways I acquired them are products of the technological environment in which I grew up.
+
+Take away that environment, and you haven't simply deprived me of an object.
+
+You've altered the circumstances responsible for producing the person who wants to own it.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

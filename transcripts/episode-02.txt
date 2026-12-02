@@ -1,0 +1,111 @@
+[A CD case opens, a disc is inserted, and a distorted Nirvana guitar riff begins playing. Just as the music builds toward a resolution, it begins skipping and abruptly cuts out.]
+
+Well, that's unfortunate.
+
+Imagine buying an album knowing that there's a pretty good chance you'll never hear the last song on it. In fact, imagine not knowing whether the album will play at all.
+
+For a generation of Chinese teenagers growing up in the 1990s, this was a fairly ordinary way of discovering music. And strangely enough, the reason for this had less to do with the music industry in China than it did with the garbage disposal practices of the music industry in America.
+
+I'm Sanjaya, and today I'll be talking about how a bunch of plastic waste helped give rise to an entirely new generation of Chinese musicians.
+
+Okay, so let's begin with a little bit of economics.
+
+If you're a record label in the 1990s, you have to predict how many copies of an album people are going to buy before you manufacture them. And, as you might imagine, human beings aren't particularly good at predicting what other human beings are going to like.
+
+Manufacture too few, and you miss out on potential sales. Manufacture too many, and you're left with warehouses full of music that nobody particularly wants to listen to.
+
+One way of getting rid of this excess stock was to physically damage it. A notch might be cut into the edge of a CD, or a hole punched through a cassette. Large quantities of these discarded recordings eventually made their way overseas, destined for plastic recycling in China.
+
+Except that there's a slight problem with this method of destroying a CD.
+
+Unlike a vinyl record, which is generally played from the outside in, a CD is read from the inside out. Its information is stored along a microscopic spiral that starts near the center of the disc and works its way toward the edge.
+
+So, if you were to cut a sufficiently small chunk out of the edge of a CD, you could effectively destroy the end of an album while leaving most of its contents completely intact.
+
+And cassettes? Depending on the extent of the damage, those could sometimes be repaired by taking them apart and splicing the magnetic tape back together.
+
+People working within the recycling industry in southern China caught on to this. Rather than processing all these recordings as plastic, businesses began sorting through them, separating the salvageable ones, repairing damaged tapes, and selling them to music dealers.
+
+These recordings became known as dakou, a Chinese term referring to the cut or gash characteristic of the damaged media.
+
+By the mid-1990s, dakou markets had sprung up in cities across China. You could sometimes get your hands on a Western album for as little as five or ten yuan.
+
+And for many young people, the appeal wasn't just the price. They were gaining access to music that was either restricted by Chinese authorities or simply considered too obscure to be worth distributing commercially.
+
+Now, to understand why this mattered so much, we need to rewind a few years.
+
+[Cassette rewinding, transitioning into a brief excerpt of Cui Jian's 1986 performance of “Nothing to My Name,”]
+
+In 1986, a musician named Cui Jian performed a song called “Nothing to My Name” at a concert in Beijing. It's widely regarded as a defining moment in the history of Chinese rock music.
+
+What was particularly significant about the song was its emphasis on the individual. In a society where much of the preceding decades' publicly promoted music had emphasized collective identity and national ideals, Cui Jian was singing about his own desires and frustrations.
+
+Chinese rock developed considerably over the next few years. However, following the Tiananmen Square crackdown in 1989, rock musicians faced increased restrictions on where they could perform and how their music could circulate.
+
+Dakou emerged amid this complicated cultural landscape.
+
+And here's where things get particularly interesting to me.
+
+Think about how you discover music today. If you listen to Nirvana on Spotify, you're probably going to be recommended something along the lines of Pearl Jam, Soundgarden, or Alice in Chains. These recommendations are informed by the characteristics of the music, the listening habits of other users, and decades of established associations between artists.
+
+Now imagine that your music recommendation algorithm is an international waste disposal system.
+
+The likelihood of you encountering an artist is partly determined by how many copies of their album a record company failed to sell several thousand miles away, whether those copies survived the recycling process, and whether somebody thought they were worth rescuing.
+
+In some cases, an album's commercial failure in one country might actually increase its chances of finding an audience in another.
+
+Pretty bizarre, right?
+
+There was also relatively little information accompanying some of this music. You might not know how influential a particular musician was, which artists had inspired them, or even what genre you were listening to.
+
+In a 2021 interview with Radiolab, Chinese musician Li Yang recalled that when he first discovered Nirvana, he didn't really know what category of music they belonged to. He just knew that he liked what he was hearing.
+
+And there's an interesting creative advantage to that.
+
+Let's say you're starting a punk band. If you've spent years immersing yourself in the history and culture of punk music, you've probably developed some expectations about what a punk song should sound like.
+
+A lengthy, technically elaborate heavy metal guitar solo, for instance, might feel a little out of place.
+
+[a short, three-chord punk progression with an elaborate harmonized metal guitar solo over it.]
+
+But why should it?
+
+Li Yang would eventually front a Chinese punk band called Demerit, whose music incorporates precisely that combination: aggressive punk instrumentation and intricate, metal-influenced guitar work.
+
+Without necessarily inheriting all the cultural distinctions that separated musical styles in their countries of origin, musicians had the opportunity to develop their own relationships between them.
+
+And soon, places began emerging where these musical experiments could actually take shape.
+
+One of the early Beijing punk bands, UnderBaby, established a rehearsal space in a small annex of the Gao brothers' parents' roast duck restaurant.
+
+Which, frankly, is a pretty fantastic place for a punk movement to develop.
+
+Musicians gathered there to practice, meet one another, and form bands. In 1996, UnderBaby released a song called “All the Same,” an early landmark in Chinese punk.
+
+[Brief excerpt of UnderBaby's “All the Same” (都一样)]
+
+By 1998, Beijing had a dedicated punk venue called the Scream Club. Independent record labels were emerging, music magazines were being established, and bands were developing increasingly distinct musical identities.
+
+Some musicians used rock as a vehicle for political expression. Others were more interested in fashion, experimentation, or simply having fun.
+
+The emergence of this new musical culture was so closely associated with these damaged recordings that the young people who grew up listening to them became collectively known as the dakou generation.
+
+As internet access expanded and digital music became more readily available, the practical appeal of dakou gradually diminished.
+
+But interestingly, some of these recordings have since become collectibles. The very cuts that once stripped them of their commercial value are now part of what makes them desirable.
+
+And that brings me to a question I've been thinking about.
+
+How much of our musical taste is actually our own?
+
+I mean, we tend to think of taste as something incredibly personal, something that distinguishes us from the people around us. But before we can decide whether we like a piece of music, somebody, or something, has to put it in front of us.
+
+For me, that might be a friend, a YouTube recommendation, or some obscure corner of the internet that I accidentally stumbled into at two in the morning.
+
+For someone growing up in Beijing in the 1990s, it might have been a recycling facility in Guangdong.
+
+Had Western record companies been slightly better at predicting consumer demand, or had CDs been designed to play from the outside in, I wonder how differently an entire generation of Chinese music might have developed.
+
+It's impossible to know. But I find it fascinating that something as seemingly insignificant as the direction in which a laser reads a piece of plastic could have cultural consequences on such a massive scale.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.

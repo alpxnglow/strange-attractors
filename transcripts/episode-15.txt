@@ -1,0 +1,331 @@
+[AUDIO: Record approximately ten seconds of Link walking through a quiet field in Breath of the Wild. Use a section with little or no music, allowing the footsteps, equipment, wind, and wildlife to be heard clearly.]
+
+I'd like you to make a mental note of everything you just heard.
+
+There were probably a few things you identified immediately. Footsteps, the wind, perhaps a bird somewhere in the distance.
+
+But depending on how closely you were listening, you might also have been able to discern the material of the surface somebody was walking on, the fact that they were carrying several metal objects, and roughly how quickly they were moving.
+
+And if you've spent enough time playing The Legend of Zelda: Breath of the Wild, there's a decent chance you could identify the game itself.
+
+What's particularly interesting is that, throughout the hundreds of hours people spend playing this game, they probably devote remarkably little conscious attention to these sounds.
+
+And that's precisely what makes them so fascinating to me.
+
+I'm Sanjaya, and today I'll be talking about the sound design of Breath of the Wild, and the extraordinary amount of work that goes into creating things we're not supposed to notice.
+
+Okay, so let's begin with a rather mundane question.
+
+What does walking sound like?
+
+In 2017, Nintendo published an article describing the process through which some of the sound effects in Breath of the Wild were produced.
+
+Working with a professional sound effects studio, the developers recorded more than ten thousand different sounds.
+
+To reproduce the sound of walking across different surfaces, they experimented with mixtures of sand, stepped repeatedly on blocks of ice that would gradually melt and fracture, and brought enough grass into the studio that the room began smelling like freshly cut vegetation.
+
+And somewhat amusingly, the person responsible for performing Link's footsteps was a woman.
+
+Now, you might wonder why a development team would expend such a considerable amount of effort on something as inconsequential as the sound of walking.
+
+But I'd argue that footsteps are actually among the most consequential sounds in an open-world video game.
+
+And to understand why, I want to introduce a distinction made by a researcher named William Gaver in 1993.
+
+Gaver distinguished between two different ways of listening to sounds.
+
+The first involves attending to the characteristics of the sound itself. Its pitch, its volume, its duration, and the particular frequencies that constitute it.
+
+This is something we frequently do when listening to music.
+
+The second involves attending to the events responsible for producing those sounds.
+
+For instance, when somebody drops a glass in another room, you probably don't spend much time contemplating the acoustic characteristics of the resulting noise.
+
+You think, oh, somebody just broke a glass.
+
+You've used a disturbance in the air to develop an understanding of a physical event that you didn't actually witness.
+
+And human beings are remarkably good at doing this.
+
+[AUDIO: Play three isolated recordings of footsteps — one on gravel, one on fresh snow, and one on a wooden floor. Leave a brief pause between each.]
+
+Without seeing any of those surfaces, you probably developed a fairly accurate conception of what they felt like to walk on.
+
+Which is particularly useful in the context of a video game, because there isn't actually anything beneath your feet.
+
+You're sitting on a couch, pressing a piece of plastic with your thumb.
+
+The developers somehow have to communicate the difference between walking through a field, climbing a mountain, and wading through shallow water, despite the physical experience of operating the controller remaining largely unchanged.
+
+Sound provides them with a rather effective way of accomplishing this.
+
+And there's some surprisingly interesting experimental evidence for just how much sound can influence our perception of physical materials.
+
+In 2004, psychologists Massimiliano Zampini and Charles Spence conducted an experiment in which participants were given potato chips to eat.
+
+The participants wore headphones through which they could hear the sound of themselves biting into the chips.
+
+The researchers then manipulated those sounds.
+
+When they amplified the higher frequencies associated with the crunching noise, participants tended to perceive the potato chips as being fresher and crispier.
+
+The physical characteristics of the chips hadn't been altered.
+
+Nevertheless, changing the sound associated with biting into them changed people's perception of what they were biting into.
+
+Now, I find this particularly interesting in relation to video games.
+
+If sound can alter our perception of the physical properties of something that actually exists, imagine what it can do for something that doesn't.
+
+A sword can feel heavier. A wooden structure can feel more fragile. A snowy landscape can feel colder.
+
+None of those sensations needs to be directly reproduced for us to develop some impression of experiencing them.
+
+But there's a further complication to the sound of Link walking, and it concerns all the things he's carrying.
+
+One of Nintendo's sound designers, Takuro Yasuda, described a problem he encountered while attempting to reproduce the movement of Link's equipment.
+
+If you've got a sword, a shield, and a collection of arrows attached to somebody's back, and you play the sounds of all three objects moving simultaneously, the individual sounds can become difficult to distinguish from one another.
+
+So, Yasuda came up with a rather elegant solution.
+
+When Link takes a step with his right foot, the shield produces a sound. When he takes a step with his left foot, the arrows produce a sound, followed shortly afterward by the sword.
+
+Rather than having all of the objects compete for your attention simultaneously, the sounds are distributed across the rhythm of Link's footsteps.
+
+It's almost like arranging a little piece of percussion music.
+
+And what I find amusing about this solution is that it's not necessarily a strictly accurate reproduction of how these objects would behave in reality.
+
+But it might actually communicate the physical characteristics of those objects more effectively than a perfectly accurate recording of them would.
+
+In other words, sometimes the most convincing representation of reality is one that has been deliberately manipulated.
+
+There's another detail concerning Link's equipment that I came across in a video by the sound designer and YouTuber Scruffy.
+
+When Link wears clothing that improves his stealth, the sounds associated with his movements become considerably quieter.
+
+But instead of simply reducing the volume of his ordinary equipment sounds, the game uses sounds resembling objects being handled more cautiously.
+
+And there's a fairly important difference between those two things.
+
+Imagine somebody slamming a door.
+
+Now imagine that same recording played at a lower volume.
+
+What you're hearing is still somebody slamming a door. They're just doing it farther away, or perhaps on the other side of a wall.
+
+The sound of somebody carefully closing a door is fundamentally different.
+
+By making that distinction, the game communicates something beyond the numerical value of Link's stealth statistic.
+
+It communicates a change in the character's behavior.
+
+And this brings me to something I find particularly fascinating about the relationship between sound design and animation.
+
+There's only so much information an animator can feasibly communicate through the physical movements of a character.
+
+But by altering the sounds associated with those movements, you can introduce an additional dimension of characterization without necessarily making substantial changes to the animation itself.
+
+A different sound can imply an entirely different intention.
+
+Now, so far, we've been talking about sounds that are attempting to represent events occurring within the game.
+
+But what about the music?
+
+One of the more controversial aspects of Breath of the Wild when it was released was its soundtrack.
+
+Previous Zelda games had become renowned for their elaborate, memorable musical themes. Traversing Hyrule Field in Ocarina of Time, for instance, was accompanied by music that made the experience feel like a fairly significant adventure.
+
+Breath of the Wild takes a considerably different approach.
+
+You can spend several minutes traversing an enormous landscape accompanied by little more than the sound of your footsteps and the occasional piano note.
+
+And I think the reason for this decision has quite a bit to do with the fundamental difference between telling somebody a story and allowing somebody to experience one.
+
+Imagine you're composing the soundtrack to a film.
+
+You know precisely what's going to happen. You know how long a particular scene will last, when a character is going to enter the room, and when the audience is supposed to realize something significant has happened.
+
+You can construct a piece of music around all of these events.
+
+But in Breath of the Wild, you don't know what the player is going to do.
+
+They might spend the next twenty minutes climbing an enormous mountain.
+
+Or they might spend the next twenty minutes attempting to propel themselves across a lake using a tree trunk.
+
+And a piece of music that seems entirely appropriate in the first situation might be completely ridiculous in the second.
+
+Sound director Hajime Wakai actually addressed this problem in an interview accompanying the game's soundtrack release.
+
+He explained that during development, he'd experimented with using music from Twilight Princess in the open world. The problem was that the emotional intensity of the music didn't necessarily correspond to what the player was doing.
+
+You could be listening to an enormously dramatic piece of orchestral music while performing some completely trivial action, like throwing away a mushroom.
+
+And I think this exposes a rather interesting limitation of conventional film scoring when it's applied to interactive environments.
+
+Music is extraordinarily effective at telling us how significant something is supposed to feel.
+
+But in a game predicated upon allowing players to determine for themselves what's worth doing, that can become somewhat counterproductive.
+
+If the entire landscape is accompanied by an enormous orchestral score, the distinction between an ordinary event and an extraordinary one becomes considerably more difficult to communicate.
+
+And, perhaps more importantly, the player's attention is being directed toward an emotional interpretation of the landscape rather than the landscape itself.
+
+Composer Manaka Kataoka compared this to the difference between going for a walk outdoors while listening to music through headphones and going for a walk while listening to your surroundings.
+
+Neither experience is necessarily inferior to the other. But the things you're paying attention to are considerably different.
+
+Nintendo wanted players to be able to hear rivers, distant animals, and other indications that something interesting might exist nearby.
+
+And in order to accomplish that, the music sometimes needed to get out of the way.
+
+But what I find particularly impressive is that the developers didn't simply eliminate music from these environments.
+
+They developed a considerably different way of composing it.
+
+According to Scruffy's analysis, the sparse piano music you encounter while exploring the game consists of separate collections of higher and lower piano phrases that can play at slightly different intervals.
+
+As those intervals change, different combinations of musical events emerge.
+
+To demonstrate this, I've put together a little piece of music operating according to a similar principle.
+
+[AUDIO: Compose two complementary, original piano layers. The lower layer consists of occasional chords or bass notes, while the higher layer contains short melodic fragments. First play them at fixed intervals, then let the two layers trigger independently at irregular intervals.]
+
+What's interesting about the second version is that I haven't necessarily composed every musical relationship you're hearing.
+
+I've composed a collection of musical fragments, and I've established some conditions under which they can occur.
+
+The particular sequence that emerges is partially a consequence of the playback system itself.
+
+This is a form of generative composition, and it's actually something musicians have been experimenting with for considerably longer than we've had video games.
+
+If you've listened to my episode on the Windows startup sound, you'll probably remember Brian Eno.
+
+On his 1978 album Music for Airports, Eno experimented with tape loops of different lengths. As those loops repeated, the relationships between the sounds they contained would gradually change.
+
+You could produce a piece of music whose development wasn't exclusively dependent upon a musician continually introducing new material.
+
+And I think this approach is particularly well suited to an environment like Breath of the Wild.
+
+Suppose you're wandering through a forest for forty minutes. If you hear the same two-minute composition repeat twenty times, the artificiality of the soundtrack becomes increasingly apparent.
+
+Real environments don't generally repeat themselves with that kind of mathematical precision.
+
+By introducing variation into the playback of the music, you can make it feel a little more like another natural phenomenon occurring within the environment.
+
+Something closer to the wind or the movement of wildlife than a recording playing on repeat.
+
+And there's another aspect of the game's composition that I find equally interesting.
+
+The village music.
+
+In several of the game's settlements, the music changes depending on whether it's daytime or nighttime. But rather than simply fading out one recording and fading in another, the game can use specially composed transitions to move between them.
+
+This is particularly complicated because the two versions of a theme might have different tempos.
+
+Imagine you've got an arrangement playing at a hundred and twenty beats per minute, and you want to transition into another arrangement playing at eighty.
+
+With a piece of music being produced by software in real time, you could potentially just reduce the tempo.
+
+But when you're working with prerecorded performances, particularly ones involving real musicians, a convincing transition requires considerably more preparation.
+
+And there's something particularly interesting about the way the game handles this.
+
+The transition doesn't necessarily happen at the precise moment the clock reaches nighttime. The system can wait until a musically appropriate point to introduce the change.
+
+Which means that, in a sense, the music is operating according to a slightly different conception of time than the rest of the game.
+
+The sun follows the game's clock.
+
+The musicians follow their own.
+
+And the developers have to find a way of reconciling those two systems without making their relationship apparent to the player.
+
+Something similar occurs during combat.
+
+When you strike an enemy, certain musical accents can be introduced into the soundtrack. But instead of playing immediately, like an ordinary sound effect would, they can be scheduled to occur on an appropriate beat.
+
+To understand how much of a difference this makes, listen to the following.
+
+[AUDIO: Create a short, rhythmic combat-style instrumental. Introduce three impact sounds at irregular moments. Then replay the sequence with immediate impact sounds unchanged, but add musical percussion or piano accents on the next appropriate beat.]
+
+In the second version, the physical events are still occurring independently of the music.
+
+But the music seems to be responding to them.
+
+And this creates a rather peculiar relationship between the player and the soundtrack.
+
+You're not consciously playing an instrument. You're not necessarily thinking about rhythm or even listening particularly closely to the music.
+
+But your actions are influencing the composition you're hearing.
+
+You've become, in a very limited sense, one of the performers.
+
+What's particularly fascinating to me is that the experience of interacting with these systems might involve a considerable amount of musical complexity without requiring the player to develop any explicit understanding of it.
+
+And that reminds me of something I discussed in my episode on emergence.
+
+In a system with sufficiently interesting rules governing its individual components, you don't necessarily need to explicitly construct every possible outcome.
+
+You can construct the conditions under which interesting outcomes arise.
+
+In a conventional film, the composer constructs a particular relationship between music and events.
+
+In an interactive game, the composer can instead construct a system capable of producing those relationships.
+
+And I think that's a fundamentally different kind of creative work.
+
+There's one final detail from Scruffy's video that I want to discuss, because I think it beautifully encapsulates the philosophy behind this game's sound design.
+
+At the summits of certain snowy mountains, there's a particular piece of music that occasionally plays.
+
+Scruffy noticed that during snowy weather, some of the lower frequencies of the music appear to be attenuated, as though the soundtrack is being passed through a high-pass filter.
+
+This leaves the music sounding thinner and more distant, while allowing the lower frequencies of the wind to occupy more space in the mix.
+
+But when the weather clears, the filter gradually dissipates.
+
+And suddenly, the piano sounds considerably fuller.
+
+[AUDIO: Reproduce this effect with an original piano composition and a layer of cold, low- frequency wind. Gradually remove the high-pass filter from the music as the wind subsides. Allow the full piano tone to linger before continuing.]
+
+What's particularly beautiful about this is that the emotional effect hasn't necessarily been produced by introducing any new notes.
+
+It's been produced by allowing you to hear more of the notes that were already there.
+
+And I find it interesting to contemplate how many players might have experienced this effect without ever realizing what had happened.
+
+Perhaps they were simply standing on a mountain, watching the weather clear, and found themselves feeling particularly moved by the experience.
+
+They might attribute that feeling to the scenery, to the satisfaction of reaching the summit, or to their own memories of being somewhere similar.
+
+And all the while, some programmer's decision about the frequency response of a piece of music was contributing to the emotional significance of that moment.
+
+I think there's something rather wonderful about that.
+
+Because ordinarily, when we evaluate a piece of art, we attempt to identify the things that its creator has done particularly well.
+
+We admire the complexity of a musical composition, the technical ability of a painter, or the ingenuity of a particular piece of engineering.
+
+But in Breath of the Wild, some of the most impressive manifestations of those abilities are the things we might never identify in the first place.
+
+The developers have constructed a system in which their artistic decisions become nearly indistinguishable from the environment in which we're experiencing them.
+
+And there's a somewhat unfortunate consequence of being particularly successful at this.
+
+If you've done a sufficiently good job of making something feel natural, the person experiencing it might never consider the possibility that somebody had to make it feel that way.
+
+They'll simply take it for granted.
+
+I think about how many thousands of hours have collectively been spent recording, composing, programming, mixing, and testing the sounds of Hyrule.
+
+And how much of that work ultimately manifests itself in something as ordinary as the experience of walking through a field.
+
+Perhaps one of the more interesting ways of appreciating a video game is to stop looking for the things that impress you.
+
+And to start paying attention to the things that never occurred to you to question.
+
+Once again, I'm Sanjaya, and that's all I have for you today. Thanks for listening.
