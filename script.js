@@ -236,6 +236,13 @@ const blogPosts = [
     title: "an interview with my host father",
     date: "2025",
     file: "blogs/blog-02.txt"
+  },
+
+  {
+    number: "03",
+    title: "mitumba",
+    date: "2026",
+    file: "blogs/blog-03.txt"
   }
 ];
 
