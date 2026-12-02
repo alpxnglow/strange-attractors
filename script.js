@@ -23,7 +23,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-02.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-02.txt"
   },
 
   {
@@ -32,7 +32,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-03.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-03.txt"
   },
   {
     number: "04",
@@ -40,7 +40,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-04.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-04.txt"
   },
 
   {
@@ -49,7 +49,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-05.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-05.txt"
   },
 
   {
@@ -58,7 +58,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-06.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-06.txt"
   },
   {
     number: "07",
@@ -66,7 +66,7 @@ const episodes = [
     date: "2024",
     audio: "audio/episode-07.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-07.txt"
   },
 
   {
@@ -75,7 +75,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-08.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-08.txt"
   },
 
   {
@@ -84,7 +84,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-09.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-09.txt"
   },
   {
     number: "10",
@@ -92,7 +92,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-10.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-10.txt"
   },
 
   {
@@ -101,7 +101,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-11.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-11.txt"
   },
 
   {
@@ -110,7 +110,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-12.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-12.txt"
   },
   {
     number: "13",
@@ -118,7 +118,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-13.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-13.txt"
   },
 
   {
@@ -127,7 +127,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-14.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-14.txt"
   },
 
   {
@@ -136,7 +136,7 @@ const episodes = [
     date: "2025",
     audio: "audio/episode-15.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-15.txt"
   },
   {
     number: "16",
@@ -144,7 +144,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-16.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-16.txt"
   },
 
   {
@@ -153,7 +153,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-17.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-17.txt"
   },
 
   {
@@ -162,7 +162,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-18.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-18.txt"
   },
   {
     number: "19",
@@ -170,7 +170,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-19.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-19.txt"
   },
 
   {
@@ -179,7 +179,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-20.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-20.txt"
   },
 
   {
@@ -188,7 +188,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-21.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-21.txt"
   },
   {
     number: "22",
@@ -196,7 +196,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-22.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-22.txt"
   },
 
   {
@@ -205,7 +205,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-23.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-22.txt"
   },
 
   {
@@ -214,7 +214,7 @@ const episodes = [
     date: "2026",
     audio: "audio/episode-24.mp3",
     artwork: "assets/cover.jpg",
-    transcript: "no"
+    transcript: "transcripts/episode-23.txt"
   }
 ];
 
